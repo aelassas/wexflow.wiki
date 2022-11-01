@@ -25,6 +25,8 @@ Here are the credentials to sign in from the backend or Wexflow Manager:
 * **Username**: admin
 * **Password**: wexflow2018
 
+Once logged in, you can change the password from the backend.
+
 You can host the backend on a web server if you want to.
 
 ## Windows (.NET Core)
