@@ -4,7 +4,7 @@ After installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are cre
 
 The folder C:\Wexflow\ is the main configuration folder of Wexflow and contains the following elements:
 
-- **[Wexflow.xml](https://github.com/aelassas/Wexflow/wiki/Wexflow.xml)** which is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
+- **[Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml)** which is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
 - **Database/** which contains the database of Wexflow workflow engine.
 - **Workflows/** which workflows hot folder if hot reloading is enabled through [EnableWorkflowsHotFolder](https://github.com/aelassas/wexflow/wiki/Configuration) setting.
 - **Temp/** which is the temporary folder of Wexflow.
