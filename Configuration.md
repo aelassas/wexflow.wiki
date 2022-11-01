@@ -1,0 +1,91 @@
+Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
+
+# .NET
+
+Below is the configuration file Wexflow.xml for the .NET version:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<Wexflow>
+  <Setting name="workflowsFolder" value="C:\Wexflow\Workflows" />
+  <Setting name="recordsFolder" value="C:\Wexflow\Records" />
+  <Setting name="recordsHotFolder" value="C:\Wexflow\Records\_HotFolder" />
+  <Setting name="tempFolder" value="C:\Wexflow\Temp" />
+  <Setting name="tasksFolder" value="C:\Wexflow\Tasks" />
+  <Setting name="approvalFolder" value="C:\Wexflow\Approval" />
+  <Setting name="xsd" value="C:\Wexflow\Workflow.xsd" />
+  <Setting name="tasksNamesFile" value="C:\Wexflow\TasksNames.json" />
+  <Setting name="tasksSettingsFile" value="C:\Wexflow\TasksSettings.json" />
+  <Setting name="globalVariablesFile" value="C:\Wexflow\GlobalVariables.xml" />
+  <Setting name="dbType" value="LiteDB" />
+  <Setting name="connectionString" value="Filename=C:\Wexflow\Database\Wexflow.db; Connection=direct" />
+</Wexflow>
+```
+
+# .NET Core
+
+## Windows
+
+Below is the configuration file Wexflow.xml for the .NET Core version:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<Wexflow>
+  <Setting name="workflowsFolder" value="C:\Wexflow-netcore\Workflows" />
+  <Setting name="recordsFolder" value="C:\Wexflow-netcore\Records" />
+  <Setting name="recordsHotFolder" value="C:\Wexflow-netcore\Records\_HotFolder" />
+  <Setting name="tempFolder" value="C:\Wexflow-netcore\Temp" />
+  <Setting name="tasksFolder" value="C:\Wexflow-netcore\Tasks" />
+  <Setting name="approvalFolder" value="C:\Wexflow-netcore\Approval" />
+  <Setting name="xsd" value="C:\Wexflow-netcore\Workflow.xsd" />
+  <Setting name="tasksNamesFile" value="C:\Wexflow-netcore\TasksNames.json" />
+  <Setting name="tasksSettingsFile" value="C:\Wexflow-netcore\TasksSettings.json" />
+  <Setting name="globalVariablesFile" value="C:\Wexflow-netcore\GlobalVariables.xml" />
+  <Setting name="dbType" value="LiteDB" />
+  <Setting name="connectionString" value="Filename=C:\Wexflow-netcore\Database\Wexflow.db; Connection=direct" />
+</Wexflow>
+```
+
+## Linux
+
+Below is the configuration file Wexflow.xml for the .NET Core version:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<Wexflow>
+  <Setting name="workflowsFolder" value="/opt/wexflow/Wexflow/Workflows" />
+  <Setting name="recordsFolder" value="/opt/wexflow/Wexflow/Records" />
+  <Setting name="recordsHotFolder" value="/opt/wexflow/Wexflow/Records/_HotFolder" />
+  <Setting name="tempFolder" value="/opt/wexflow/Wexflow/Temp" />
+  <Setting name="tasksFolder" value="/opt/wexflow/Wexflow/Tasks" />
+  <Setting name="approvalFolder" value="/opt/wexflow/Wexflow/Approval" />
+  <Setting name="xsd" value="/opt/wexflow/Wexflow/Workflow.xsd" />
+  <Setting name="tasksNamesFile" value="/opt/wexflow/Wexflow/TasksNames.json" />
+  <Setting name="tasksSettingsFile" value="/opt/wexflow/Wexflow/TasksSettings.json" />
+  <Setting name="globalVariablesFile" value="/opt/wexflow/Wexflow/GlobalVariables.xml" />
+  <Setting name="dbType" value="LiteDB" />
+  <Setting name="connectionString" value="Filename=/opt/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />
+</Wexflow>
+```
+
+## macOS
+
+Below is the configuration file Wexflow.xml for the .NET Core version:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<Wexflow>
+  <Setting name="workflowsFolder" value="/Applications/wexflow/Wexflow/Workflows" />
+  <Setting name="recordsFolder" value="/Applications/wexflow/Wexflow/Records" />
+  <Setting name="recordsHotFolder" value="/Applications/wexflow/Wexflow/Records/_HotFolder" />
+  <Setting name="tempFolder" value="/Applications/wexflow/Wexflow/Temp" />
+  <Setting name="tasksFolder" value="/Applications/wexflow/Wexflow/Tasks" />
+  <Setting name="approvalFolder" value="/Applications/wexflow/Wexflow/Approval" />
+  <Setting name="xsd" value="/Applications/wexflow/Wexflow/Workflow.xsd" />
+  <Setting name="tasksNamesFile" value="/Applications/wexflow/Wexflow/TasksNames.json" />
+  <Setting name="tasksSettingsFile" value="/Applications/wexflow/Wexflow/TasksSettings.json" />
+  <Setting name="globalVariablesFile" value="/Applications/wexflow/Wexflow/GlobalVariables.xml" />
+  <Setting name="dbType" value="LiteDB" />
+  <Setting name="connectionString" value="Filename=/Applications/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />
+</Wexflow>
+```
