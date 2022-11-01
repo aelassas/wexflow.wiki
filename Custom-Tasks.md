@@ -1,0 +1,264 @@
+Custom tasks are a must in a workflow engine and allow systems and applications to interact.
+
+# How to create a custom task?
+
+## General
+
+To create a custom task MyTask for example you will need to proceed as follows:
+
+1. Create a new class library project in Visual Studio and name it Wexflow.Tasks.MyTask. For .NET, you must target .NET 4.8. For .NET Core, you must target .NET Core 6.
+2. Reference Wexflow dependencies through nuget package manager:
+
+```
+PM> Install-Package Wexflow
+```
+
+Or by using .NET CLI (.NET Core version):
+
+```
+dotnet add package Wexflow
+```
+
+3. Create a public class MyTask that implements the abstract class Wexflow.Core.Task.
+
+Wexflow.Tasks.MyTask code should look like as follows:
+
+```csharp
+using System.Threading;
+using System.Xml.Linq;
+using Wexflow.Core;
+
+namespace Wexflow.Tasks.MyTask
+{
+    public class MyTask : Task
+    {
+        public MyTask(XElement xe, Workflow wf) : base(xe, wf)
+        {
+            // Task settings goes here
+        }
+
+        public override TaskStatus Run()
+        {
+            try
+            {
+                // Task logic goes here
+
+                return new TaskStatus(Status.Success);
+            }
+            catch (ThreadAbortException)
+            {
+                throw;
+            }
+        }
+    }
+}
+```
+
+Each task returns a TaskStatus object when it finishes performing its job. TaskStatus is composed of the following elements:
+
+```csharp
+public Status Status { get; set; }
+public bool Condition { get; set; }
+public string SwitchValue { get; set; }
+```
+
+The Status can be one of the followings:
+
+```csharp
+public enum Status
+{
+  Success,
+  Warning,
+  Error
+}
+```
+
+For example, if a task performs an opetation on a collection of files and if this operation succeeds for all the files then its Status should be Success. Otherwise if this operation succeeds for some files and fails for others then its Status should be Warning. Otherwise if this operation fails for all the files then its Status should be Error.
+
+The Condition property is designed for flowchart tasks. In addition to the Status of the task, a flowchart task returns either true or false after performing its operation.
+
+The Condition property should always be set to false for sequential tasks.
+
+The SwitchValue is designed to be used by Switch flowchart nodes. If you set a value in the SwitchValue property and use this task in a Switch flowchart node, the case corresponding to the value will be executed. Otherwise, if the Default case is set, it will be executed.
+
+You can use the TaskStatus constructor that suits your needs.
+
+To retrieve settings, you can use the following methods:
+
+```csharp
+string settingValue = this.GetSetting("settingName");
+string settingValue = this.GetSetting("settingName", defaultValue);
+string[] settingValues = this.GetSettings("settingName");
+```
+
+To load a file within a task, you can do it as follows:
+
+```csharp
+this.Files.Add(new FileInf(path, this.Id));
+```
+
+To load an entity within a task, you can do it as follows:
+
+```csharp
+this.Entities.Add(myEntity);
+```
+
+Finally if you finished coding your custom task, compile the class library project and copy the assembly Wexflow.Tasks.MyTask.dll in C:\Program Files\Wexflow\ or in C:\Wexflow\Tasks\. The path of the folder C:\Wexflow\Tasks\ can be configured through tasksFolder setting in the configuration file C:\Wexflow\Wexflow.xml.
+
+Your custom task is then ready to be used as follows:
+
+```xml
+<Task id="$int" name="MyTask" description="My task description" enabled="true">
+    <Setting name="settingName" value="settingValue" />
+</Task>
+```
+
+That's it. That's all the things you need to know to start coding your own custom tasks.
+
+To test the custom task, create a new workflow (new XML file) and put the configuration of the custom task in it as follows:
+
+```xml
+<Workflow xmlns="urn:wexflow-schema" id="99" name="Workflow_MyWorkflow" description="Workflow_MyWorkflow">
+	<Settings>
+		<Setting name="launchType" value="trigger" /> <!-- startup|trigger|periodic|cron -->
+		<Setting name="enabled" value="true" /> <!-- true|false -->
+	</Settings>
+	<Tasks>
+        <Task id="1" name="MyTask" description="My task description" enabled="true">
+            <Setting name="settingName" value="settingValue" />
+        </Task>
+	</Tasks>
+</Workflow>
+```
+
+Then, place that XML file in C:\Wexflow\Workflows\\.
+
+The workflow will then appear in the list of workflows in Wexflow Manager. You can then launch it from there.
+
+## Logging
+
+The following methods are available from the Task class for logging:
+
+```cs
+public void Info(string msg);
+public void InfoFormat(string msg, params object[] args);
+public void Debug(string msg);
+public void DebugFormat(string msg, params object[] args);
+public void Error(string msg);
+public void ErrorFormat(string msg, params object[] args);
+public void Error(string msg, Exception e);
+public void ErrorFormat(string msg, Exception e, params object[] args);
+```
+
+## Files
+
+Files can be loaded in a task by calling the methods Add or AddRange:
+
+```cs
+this.Files.Add(myFile);
+this.Files.AddRange(myFiles);
+```
+
+Then the files loaded can be selected in other tasks by their task Id as follows:
+
+```xml
+<Setting name="selectFiles" value="$taskId" />
+```
+
+To select the files loaded by the running instance of a workflow through the selectFiles settings option, you can do it as follows:
+
+```csharp
+FileInf[] files = this.SelectFiles();
+```
+
+## Entities
+
+Entity is an abstract class having the Id of the task as property:
+
+```cs
+namespace Wexflow.Core
+{
+    public abstract class Entity
+    {
+        public int TaskId { get; set; }
+    }
+}
+```
+
+The entity class is designed to be inherited by other classes such as objects retrieved from a database or a web service or an API or whatever. Then, these objects can be loaded in a task by calling the methods Add or AddRange:
+
+```cs
+this.Entities.Add(myEntity);
+this.Entities.AddRange(myEntities);
+```
+
+Then, the entities loaded can be selected in other tasks by their task Id as follows:
+
+```xml
+<Setting name="selectEntities" value="$taskId" />
+```
+
+Entities are designed to be used in custom tasks.
+
+To select entities loaded by the running instance of a workflow through the selectEntities settings option, you can do it as follows:
+
+```csharp
+Entity[] entities = this.SelectEntities();
+```
+
+The Entity class could be very useful when working with custom tasks that manipulate objects from a database or Web Services for example.
+
+## Shared memory
+
+Tasks contains a Hashtable that can be used as a shared memory between them. 
+
+To add an object to the Hashtable, simply proceed as follows:
+
+```cs
+this.Hashtable.Add("myKey", myObject);
+```
+
+To retrieve an object from the Hashtable, simply proceed as follows:
+
+```cs
+var myObject = this.Hashtable["myKey"];
+```
+
+To remove an object from the Hashtable, simply proceed as follows:
+
+```cs
+this.Hashtable.Remove("myKey");
+```
+
+## Designer
+
+To make your custom task MyTask appear in the dropdown of the designer, simply open the file C:\Wexflow\TasksNames.json and add "MyTask" in it as follows:
+
+```js
+[
+...
+"MyTask"
+]
+```
+
+You must also add the settings by opening the file C:\Wexflow\TasksSettings.json and adding your custom settings as follows:
+
+```js
+{
+...
+"MyTask": ["settingName"]
+}
+```
+
+That's it. MyTask will show up in the designer dropdowns and when selected its settings will show up too.
+
+## Debugging
+
+To debug custom tasks, you can use [logging](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#logging).
+
+You can also clone Wexflow's repository and open Wexflow.sln in Visual Studio and follow these [guidelines](https://github.com/aelassas/Wexflow/wiki/Debug) to debug Wexflow server. Then, you can create your custom task in the solution and debug it. To debug it you have to proceed as follows:
+
+1. Create your custom task
+2. Reference your custom task in Wexflow.Server
+3. Create a workflow using your custom task
+5. Open Wexflow Manager or the backend and trigger your workflow from there
