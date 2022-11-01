@@ -5,8 +5,8 @@ To run Wexflow from code on Windows, proceed as follows:
   git clone https://github.com/aelassas/wexflow.git
   ```
 - Install Visual Studio.
-- **.NET**: Copy the folders "Wexflow" and "WexflowTesting" in C:\\. You can download them from [here](https://wexflow.github.io/Wexflow.zip).
-- **.NET Core**: Copy the folders "Wexflow-dotnet-core" and "WexflowTesting" in C:\\. You can download them from [here](https://wexflow.github.io/WexflowTesting.zip).
+- **.NET**: Copy the folders "Wexflow" and "WexflowTesting" in C:\\. You can download them from [here](https://wexflow.github.io/net.zip).
+- **.NET Core**: Copy the folders "Wexflow-dotnet-core" and "WexflowTesting" in C:\\. You can download them from [here](https://wexflow.github.io/netcore.zip).
 - If you installed Wexflow, Make sure that Wexflow Windows Service is stopped.
 - Restore nuget packages through the following command:
   ```
