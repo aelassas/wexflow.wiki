@@ -1,5 +1,75 @@
 Wexflow needs zero-configuration. However, if you want to change the configuration you can read this page.
 
+# Wexflow Server
+
+# .NET
+
+You can configure Wexflow Server from C:\Program Files\Wexflow\Wexflow.Server.exe.config:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <configSections>
+    <section name="log4net" type="log4net.Config.Log4NetConfigurationSectionHandler,log4net"/>
+  </configSections>
+  <appSettings>
+    <add key="WexflowSettingsFile" value="C:\Wexflow\Wexflow.xml"/>
+    <add key="WexflowServicePort" value="8000"/>
+    <add key="SuperAdminUsername" value="admin"/>
+    <add key="EnableWorkflowsHotFolder" value="false"/>
+    <add key="EnableRecordsHotFolder" value="true"/>
+    <add key="EnableEmailNotifications" value="false"/>
+    <add key="DateTimeFormat" value="dd-MM-yyyy HH:mm:ss"/>
+    <add key="Smtp.Host" value="smtp.gmail.com"/>
+    <add key="Smtp.Port" value="587"/>
+    <add key="Smtp.EnableSsl" value="true"/>
+    <add key="Smtp.User" value="user"/>
+    <add key="Smtp.Password" value="password"/>
+    <add key="Smtp.From" value="user"/>
+    <add key="ClientSettingsProvider.ServiceUri" value=""/>
+  </appSettings>
+  <log4net>
+    <appender name="RollingFile" type="log4net.Appender.RollingFileAppender">
+      <file value="Wexflow.log"/>
+      <encoding value="utf-8"/>
+      <appendToFile value="true"/>
+      <rollingStyle value="Date"/>
+      <datePattern value="yyyyMMdd"/>
+      <layout type="log4net.Layout.PatternLayout">
+        <conversionPattern value="%date %5level [%thread] - %message%newline"/>
+      </layout>
+    </appender>
+    <root>
+      <level value="INFO"/>
+      <appender-ref ref="RollingFile"/>
+    </root>
+  </log4net>
+  ...
+</configuration>
+```
+
+# .NET Core
+
+You can configure Wexflow Server from Wexflow.Server/appsettings.json:
+
+```xml
+{
+  "WexflowSettingsFile": "C:\\Wexflow-netcore\\Wexflow.xml",
+  "WexflowServicePort": 8000,
+  "SuperAdminUsername": "admin",
+  "EnableWorkflowsHotFolder": false,
+  "EnableRecordsHotFolder": true,
+  "EnableEmailNotifications": false,
+  "DateTimeFormat": "dd-MM-yyyy HH:mm:ss", /* Date and time format in the backend. */
+  "Smtp.Host": "smtp.gmail.com",
+  "Smtp.Port": 587,
+  "Smtp.EnableSsl": true,
+  "Smtp.User": "user",
+  "Smtp.Password": "password",
+  "Smtp.From": "user"
+}
+```
+
 # Wexflow.xml
 
 Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
@@ -106,4 +176,4 @@ To change the setting option **DateTimeFormat** simply open the settings file C:
 
 ## .NET Core
 
-To change the setting option **DateTimeFormat** simply open the settings file Wexflow.Server\appsettings.json and edit the setting option.
+To change the setting option **DateTimeFormat** simply open the settings file Wexflow.Server/appsettings.json and edit the setting option.
