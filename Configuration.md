@@ -1,6 +1,10 @@
+Wexflow needs zero-configuration. However, if you want to change the configuration you can read this page.
+
+# Wexflow.xml
+
 Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
 
-# .NET
+## .NET
 
 Below is the configuration file Wexflow.xml for the .NET version:
 
@@ -22,9 +26,9 @@ Below is the configuration file Wexflow.xml for the .NET version:
 </Wexflow>
 ```
 
-# .NET Core
+## .NET Core
 
-## Windows
+### Windows
 
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
@@ -46,7 +50,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
 </Wexflow>
 ```
 
-## Linux
+### Linux
 
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
@@ -68,7 +72,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
 </Wexflow>
 ```
 
-## macOS
+### macOS
 
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
@@ -89,3 +93,17 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="connectionString" value="Filename=/Applications/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />
 </Wexflow>
 ```
+
+# Backend
+
+It is possible to format date and time in the backend through **DateTimeFormat** setting option. The date is local and can be formatted however the end user wants. The default format is **dd-MM-yyyy HH:mm:ss**. 
+
+If this setting option is modified, you must restart Wexflow server to take it into consideration.
+
+## .NET
+
+To change the setting option **DateTimeFormat** simply open the settings file C:\Program Files\Wexflow\Wexflow.Server.exe.config and edit the setting option.
+
+## .NET Core
+
+To change the setting option **DateTimeFormat** simply open the settings file Wexflow.Server\appsettings.json and edit the setting option.
