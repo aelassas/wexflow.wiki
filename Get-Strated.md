@@ -27,7 +27,7 @@ In the .NET Core version:
 
 # Designer 
 
-Workflows can be designed through the designer, XML or JSON editing by editing the definition of the workflow. However, it is highly recommended to understand Wexflow workflow syntax (XML/JSON) in order to become familiar with this workflow engine.
+Workflows can be Designed through the designer, XML or JSON. It is highly recommended to understand workflows syntax (XML/JSON) in order to become familiar with this workflow engine.
 
 Below is the configuration file of a workflow in XML:
 
