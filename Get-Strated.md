@@ -106,7 +106,7 @@ Local variables are explained [here](https://github.com/aelassas/Wexflow/wiki/Lo
 
 Global variables are explained [here](https://github.com/aelassas/Wexflow/wiki/Global-Variables).
 
-The name option of a Task must be one listed in Documentation folder of Wexflow.
+The name option of a Task must be one of the names listed in the following [documentation](https://github.com/aelassas/wexflow/wiki/Tasks). You can find the documentation of each task in the Documentation folder of Wexflow.
 
 The execution graph is explained in the [samples section](https://github.com/aelassas/Wexflow/wiki/Samples#execution-graph).
 
