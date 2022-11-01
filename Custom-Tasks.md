@@ -256,7 +256,7 @@ That's it. MyTask will show up in the designer dropdowns and when selected its s
 
 To debug custom tasks, you can use [logging](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#logging).
 
-You can also clone Wexflow's repository and open Wexflow.sln in Visual Studio and follow these [guidelines](https://github.com/aelassas/Wexflow/wiki/Debug) to debug Wexflow server. Then, you can create your custom task in the solution and debug it. To debug it you have to proceed as follows:
+You can also clone Wexflow's repository and open Wexflow.sln in Visual Studio and follow these [guidelines](https://github.com/aelassas/Wexflow/wiki/Run-From-Code) to run Wexflow server from code. Then, you can create your custom task in the solution and debug it. To debug it you have to proceed as follows:
 
 1. Create your custom task
 2. Reference your custom task in Wexflow.Server
