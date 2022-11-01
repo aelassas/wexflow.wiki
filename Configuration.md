@@ -52,7 +52,7 @@ You can configure Wexflow Server from C:\Program Files\Wexflow\Wexflow.Server.ex
 
 You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 
-```xml
+```js
 {
   "WexflowSettingsFile": "C:\\Wexflow-netcore\\Wexflow.xml",
   "WexflowServicePort": 8000,
