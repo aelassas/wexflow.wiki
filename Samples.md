@@ -1,10 +1,6 @@
-Wexflow is designed in a way to make things easy and straightforward for beginners in the world of workflows and automation.
+Workflows can be designed through the Designer, through XML or JSON. However, it is highly recommended to understand Wexflow workflows syntax in order to become familiar with this workflow engine.
 
-Workflows can be designed through the Designer or through XML editing by editing the configuration of the workflow or through JSON editing through the RESTful API. However, it is highly recommended to understand Wexflow workflow syntax in order to become familiar with this workflow engine.
-
-Each workflow in Wexflow has a [configuration](https://github.com/aelassas/wexflow/wiki/Get-Started) (XML/JSON).
-
-Each configuration contains a set of settings and tasks to do depending on a specified schedule and a specified configuration.
+Each workflow in Wexflow has a configuration (XML/JSON). Each configuration contains a set of settings and tasks to do depending on a specified schedule and a specified configuration.
 
 # Workflow samples
 
