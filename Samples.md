@@ -341,6 +341,8 @@ Two things are forbidden in the execution graph:
 - Infinite loops.
 - Parallel tasks.
 
+Here is an example of infinite loops:
+
 ```xml
 <ExecutionGraph>
   <Task id="1"><Parent id="-1" /></Task>
@@ -348,6 +350,8 @@ Two things are forbidden in the execution graph:
   <Task id="1"><Parent id="2"  /></Task>
 </ExecutionGraph>
 ```
+
+Here is an example of parallel tasks:
 
 ```xml
 <ExecutionGraph>
