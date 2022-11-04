@@ -1,6 +1,6 @@
 Wexflow is modular. A workflow executes a set of tasks. The user can choose between the built-in tasks that come with Wexflow or create his own custom [tasks](https://github.com/aelassas/Wexflow/wiki/Custom-Tasks).
 
-Every task is a module which can be enabled, disabled or replaced. Wexflow provides 104 built-in tasks for the .NET version and 72 built-in tasks for the .NET Core version. Every solution has its advantages. The .NET version provides more built-in tasks than the the .NET Core version and the .NET Core version provides some tasks that are available for .NET Core only such as YouTube tasks and Reddit tasks. Moreover, the .NET Core version allow to launch GUI processes through [ProcessLauncher](https://github.com/aelassas/Wexflow/wiki/ProcessLauncher) task and display their GUI whereas in the .NET version it is not possible because Wexflow server is hosted in a Windows service.
+Every task is a module which can be enabled, disabled or replaced. Wexflow provides 100+ built-in tasks.
 
 \*: The task is not available in the .NET Core version.
 
