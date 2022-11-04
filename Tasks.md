@@ -4,7 +4,7 @@ Every task is a module which can be enabled, disabled or replaced. Wexflow provi
 
 \*: The task is not available in the .NET Core version.
 
-\*\*: The task is available in the .NET Core version.
+\*\*: The task is available in the .NET Core version only.
 
 1. [File system tasks](https://github.com/aelassas/Wexflow/wiki/Tasks#file-system-tasks)
 2. [Encryption tasks](https://github.com/aelassas/Wexflow/wiki/Tasks#encryption-tasks)
