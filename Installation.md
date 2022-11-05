@@ -19,6 +19,22 @@ The following menus are added in the start menu:
 * The "Documentation" menu opens the documentation folder of Wexflow.
 * The "Logs" menu opens the log file of the day.
 * The "Manager" menu opens Wexflow Manager GUI.
+* The "Install SQLite samples" installs workflow samples in SQLite.
+* The "Install MongoDB samples" installs workflow samples in MongoDB.
+* The "Install SQL Server samples" installs workflow samples in SQL Server.
+
+You can choose from 3 database systems that Wexflow uses to store its data:
+
+* SQLite (Default)
+* MongoDB
+* SQL Server
+
+See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the database system.
+
+If you want to install MongoDB or SQL Server samples, you have to set the connection string:
+
+* MongoDB: C:\Program Files\Wexflow\Wexflow.Scripts.MongoDB\Wexflow.Scripts.MongoDB.exe.config
+* SQL Server: C:\Program Files\Wexflow\Wexflow.Scripts.SQLServer\Wexflow.Scripts.SQLServer.exe.config
 
 Here are the credentials to sign in from the backend or Wexflow Manager:
 
