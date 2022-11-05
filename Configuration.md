@@ -102,12 +102,10 @@ Below is the configuration file Wexflow.xml for the .NET version:
   <Setting name="tasksNamesFile" value="C:\Wexflow\TasksNames.json" />
   <Setting name="tasksSettingsFile" value="C:\Wexflow\TasksSettings.json" />
   <Setting name="globalVariablesFile" value="C:\Wexflow\GlobalVariables.xml" />
-  <!-- LiteDB or SQLite or MongoDB or SQLServer -->
-  <Setting name="dbType" value="LiteDB" />
-  <!-- LiteDB -->
-  <Setting name="connectionString" value="Filename=C:\Wexflow\Database\Wexflow.db; Connection=direct" />
+  <!-- SQLite or MongoDB or SQLServer -->
+  <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
-  <!--<Setting name="connectionString" value="Data Source=C:\Wexflow\Database\Wexflow.sqlite;Version=3;" />-->
+  <Setting name="connectionString" value="Data Source=C:\Wexflow\Database\Wexflow.sqlite;Version=3;" />
   <!-- MongoDB -->
   <!--<Setting name="connectionString" value="Database=wexflow;MongoUrl=mongodb://localhost:27017;EnabledSslProtocols=false;SslProtocols=None" />-->
   <!-- SQLServer -->
@@ -115,10 +113,9 @@ Below is the configuration file Wexflow.xml for the .NET version:
 </Wexflow>
 ```
 
-Wexflow supports 4 database systems for storing its data. You can choose from the following dbType options:
+Wexflow supports 3 database systems for storing its data. You can choose from the following dbType options:
 
-* LiteDB
-* SQLite
+* SQLite (Default)
 * MongoDB
 * SQLServer
 
@@ -143,12 +140,10 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="tasksNamesFile" value="C:\Wexflow-netcore\TasksNames.json" />
   <Setting name="tasksSettingsFile" value="C:\Wexflow-netcore\TasksSettings.json" />
   <Setting name="globalVariablesFile" value="C:\Wexflow-netcore\GlobalVariables.xml" />
-  <!-- LiteDB or SQLite or MongoDB or SQLServer -->
-  <Setting name="dbType" value="LiteDB" />
-  <!-- LiteDB -->
-  <Setting name="connectionString" value="Filename=C:\Wexflow-netcore\Database\Wexflow.db; Connection=direct" />
+  <!-- SQLite or MongoDB or SQLServer -->
+  <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
-  <!--<Setting name="connectionString" value="Data Source=C:\Wexflow-netcore\Database\Wexflow.sqlite;Version=3;" />-->
+  <Setting name="connectionString" value="Data Source=C:\Wexflow-netcore\Database\Wexflow.sqlite;Version=3;" />
   <!-- MongoDB -->
   <!--<Setting name="connectionString" value="Database=wexflow;MongoUrl=mongodb://localhost:27017;EnabledSslProtocols=false;SslProtocols=None" />-->
   <!-- SQLServer -->
@@ -173,12 +168,10 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="tasksNamesFile" value="/opt/wexflow/Wexflow/TasksNames.json" />
   <Setting name="tasksSettingsFile" value="/opt/wexflow/Wexflow/TasksSettings.json" />
   <Setting name="globalVariablesFile" value="/opt/wexflow/Wexflow/GlobalVariables.xml" />
-  <!-- LiteDB or SQLite or MongoDB or SQLServer -->
-  <Setting name="dbType" value="LiteDB" />
-  <!-- LiteDB -->
-  <Setting name="connectionString" value="Filename=/opt/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />
+  <!-- SQLite or MongoDB or SQLServer -->
+  <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
-  <!--<Setting name="connectionString" value="Data Source=/opt/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />-->
+  <Setting name="connectionString" value="Data Source=/opt/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />
   <!-- MongoDB -->
   <!--<Setting name="connectionString" value="Database=wexflow;MongoUrl=mongodb://localhost:27017;EnabledSslProtocols=false;SslProtocols=None" />-->
   <!-- SQLServer -->
@@ -203,12 +196,10 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="tasksNamesFile" value="/Applications/wexflow/Wexflow/TasksNames.json" />
   <Setting name="tasksSettingsFile" value="/Applications/wexflow/Wexflow/TasksSettings.json" />
   <Setting name="globalVariablesFile" value="/Applications/wexflow/Wexflow/GlobalVariables.xml" />
-  <!-- LiteDB or SQLite or MongoDB or SQLServer -->
-  <Setting name="dbType" value="LiteDB" />
-  <!-- LiteDB -->
-  <Setting name="connectionString" value="Filename=/Applications/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />
+  <!-- SQLite or MongoDB or SQLServer -->
+  <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
-  <!--<Setting name="connectionString" value="Data Source=/Applications/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />-->
+  <Setting name="connectionString" value="Data Source=/Applications/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />
   <!-- MongoDB -->
   <!--<Setting name="connectionString" value="Database=wexflow;MongoUrl=mongodb://localhost:27017;EnabledSslProtocols=false;SslProtocols=None" />-->
   <!-- SQLServer -->
