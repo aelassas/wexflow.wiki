@@ -36,6 +36,8 @@ If you want to install MongoDB or SQL Server samples, you have to set the connec
 * MongoDB: C:\Program Files\Wexflow\Wexflow.Scripts.MongoDB\Wexflow.Scripts.MongoDB.exe.config
 * SQL Server: C:\Program Files\Wexflow\Wexflow.Scripts.SQLServer\Wexflow.Scripts.SQLServer.exe.config
 
+And don't forget to restart Wexflow Windows Service if you install workflow samples.
+
 Here are the credentials to sign in from the backend or Wexflow Manager:
 
 * **Username**: admin
