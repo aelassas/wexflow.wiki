@@ -23,6 +23,15 @@ The following menus are added in the start menu:
 * The "Install MongoDB samples" installs workflow samples in MongoDB.
 * The "Install SQL Server samples" installs workflow samples in SQL Server.
 
+Here are the credentials to sign in from the backend or Wexflow Manager:
+
+* **Username**: admin
+* **Password**: wexflow2018
+
+Once logged in, you can change the password from the backend.
+
+You can host the backend on a web server if you want to.
+
 You can choose from 3 database systems that Wexflow uses to store its data:
 
 * SQLite (Default)
@@ -37,15 +46,6 @@ If you want to install MongoDB or SQL Server samples, you have to set the connec
 * SQL Server: C:\Program Files\Wexflow\Wexflow.Scripts.SQLServer\Wexflow.Scripts.SQLServer.exe.config
 
 And don't forget to restart Wexflow Windows Service if you install workflow samples.
-
-Here are the credentials to sign in from the backend or Wexflow Manager:
-
-* **Username**: admin
-* **Password**: wexflow2018
-
-Once logged in, you can change the password from the backend.
-
-You can host the backend on a web server if you want to.
 
 ## Windows (.NET Core)
 
