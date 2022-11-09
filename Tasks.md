@@ -56,6 +56,7 @@ These tasks allow to create, copy, move, rename or delete files and directories 
 - Mkdir: This task creates a collection of folders.
 - Rmdir: This task deletes a collection of folders.
 - Movedir: This task moves a folder and allows to overwrite the destination folder.
+- FileSystemWatcher: This task watches a hot folder and triggers tasks on file created, changed or deleted.
 
 # Encryption tasks
 
