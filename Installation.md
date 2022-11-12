@@ -47,6 +47,8 @@ If you want to install MongoDB or SQL Server samples, you have to set the connec
 
 And don't forget to restart Wexflow Windows Service if you install workflow samples.
 
+If you want to use SQL Server *Trusted_Connection=true* in the connection string, you have to run Wexflow Windows Service as a user who has privileges to connect to SQL Server.
+
 ## Windows (.NET Core)
 
 1. Download and install ASP.NET Core 6.0 Runtime
