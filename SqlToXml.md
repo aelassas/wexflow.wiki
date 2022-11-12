@@ -2,15 +2,25 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Tasks>
   <!--
-    SqlToXml is a sequential task that executes a collection of SQL scripts (select queries) and outputs the results in CSV files as follows:
+    SqlToXml is a sequential task that executes a collection of SQL scripts (select queries) and outputs the results in XML files as follows:
     
-    columnName;columnName;columnName;...
-    columnValue;columnValue;columnValue;...
-    ...
+    <Records>
+      <Record>
+        <Cell column="$string" value="$string" />
+        <Cell column="$string" value="$string" />
+        ...
+      </Record>
+      <Record>
+        <Cell column="$string" value="$string" />
+        <Cell column="$string" value="$string" />
+        ...
+      </Record>
+      ...
+    </Records>
     
     This task supports Microsoft SQL Server, Microsoft Access, Oracle, MySQL, SQLite, PostgreSQL, Teradata and Odbc.
     
-    The CSV files generated are loaded by this task so that other tasks can select them through the selectFiles setting.
+    The XML files generated are loaded by this task so that other tasks can select them through the selectFiles setting.
   -->
   <Task id="$int" name="SqlToXml" description="$string" enabled="true|false">
     <!-- 
@@ -26,17 +36,9 @@
     <Setting name="connectionString" value="$string" />
     <!-- Optional. It is possible to execute an SQL script through this option.-->
     <Setting name="sql" value="$string" />
-    <!-- Optional and defaults to ';'. The separtor character in the CSV files.-->
-    <Setting name="separator" value="$string" />
-    <!-- Optional and defaults to empty string. The quote character for the values. example: ' or &quot;-->
-    <Setting name="quote" value="$string" />
-    <!-- Optional and defaults to true. True to include the headers, False otherwise.-->
-    <Setting name="headers" value="$bool" />
-    <!-- Optional and defaults to \r\n. End of line string.-->
-    <Setting name="endline" value="$string" />
-    <!-- Optional and defaults to false. If set to true and the result set is empty, no file will be generated. If set to false, a file will be generated even if the result set is empty.-->
-    <Setting name="doNotGenerateFilesIfEmpty" value="$bool" />
-
+    <!-- Optional and defaults to false. If set to true value i empty or zero, dont include node. If set to false, all nodes is included.-->
+    <Setting name="excludeEmptyValues" value="$bool" />
+    
     <!-- Optional. Samba computer name. -->
     <Setting name="smbComputerName" value="$string" />
     <!-- Optional. Samba domain name. -->
