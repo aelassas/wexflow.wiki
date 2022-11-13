@@ -7,7 +7,7 @@ To run Wexflow from code on Windows, proceed as follows:
 - Install Visual Studio.
 - **.NET**: Copy the folders "Wexflow" and "WexflowTesting" in C:\\. You can download them from [here](https://wexflow.github.io/content/net.zip).
 - **.NET Core**: Copy the folders "Wexflow-dotnet-core" and "WexflowTesting" in C:\\. You can download them from [here](https://wexflow.github.io/content/netcore.zip).
-- If you installed Wexflow, Make sure that Wexflow Windows Service is stopped.
+- If you installed Wexflow, make sure that Wexflow Windows Service is stopped and that the port 8000 is available. Othewise, you can change the port from the settings.
 - Restore nuget packages through the following command:
   ```
   nuget restore Wexflow.sln
