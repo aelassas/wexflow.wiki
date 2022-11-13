@@ -22,7 +22,7 @@ Basic base64(admin:md5(wexflow2018))
 
 The default password of the user admin is wexflow2018. You can change it from the back end.
 
-You can access Swagger UI at http://localhost:8000.
+You can access Swagger UI from http://localhost:8000.
 
 ## Dashboard
 **GET** http://localhost:8000/wexflow/statusCount
