@@ -107,6 +107,8 @@ This workflow waits for files to arrive in C:\WexflowTesting\Watchfolder1\ and C
 
 First of all, the FilesLoader task loads all the files located in the folders C:\WexflowTesting\Watchfolder1\ and C:\WexflowTesting\Watchfolder2\ then the Ftp task loads the files and uploads them to the FTP server. Finally, the FilesMover task moves the files to the folder C:\WexflowTesting\Sent\.
 
+If you want to trigger tasks on file events, you should use [FileSystemWatcher](https://github.com/aelassas/wexflow/wiki/FileSystemWatcher) task to avoid having a lot of logs. [Here](https://github.com/aelassas/wexflow/blob/main/samples/net/Wexflow/Workflows/Workflow_FileSystemWatcher.xml) is a sample workflow.
+
 ### Workflow 3
 
 This workflow transcodes the WAV files located in C:\WexflowTesting\WAV\ to MP3 format through FFMPEG and moves the transcoded files to C:\WexflowTesting\MP3\.
