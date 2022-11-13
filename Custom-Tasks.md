@@ -6,7 +6,7 @@ Custom tasks are a must in a workflow engine and allow systems and applications
 
 To create a custom task MyTask for example you will need to proceed as follows:
 
-1. Create a new class library project in Visual Studio and name it Wexflow.Tasks.MyTask. For .NET, you must target .NET 4.8. For .NET Core, you must target .NET Core 6.
+1. Create a new class library project in Visual Studio and name it Wexflow.Tasks.MyTask. For .NET, you must target .NET 4.8. For .NET Core, you must target .NET 6.
 2. Reference Wexflow dependencies through nuget package manager:
 
 ```
@@ -250,7 +250,7 @@ You must also add the settings by opening the file C:\Wexflow\TasksSettings.json
 }
 ```
 
-That's it. MyTask will show up in the designer dropdowns and when selected its settings will show up too.
+That's it. MyTask will show up in the designer and when selected its settings will show up too.
 
 ## Debugging
 
