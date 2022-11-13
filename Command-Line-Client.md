@@ -5,7 +5,7 @@ Wexflow provides a command line client for querying Wexflow server. The command 
 
 The command line tool is located in C:\Program Files\Wexflow\Wexflow.Clients.CommandLine. To run the command line tool, just run the executable C:\Program Files\Wexflow\Wexflow.Clients.CommandLine\Wexflow.Clients.CommandLine.exe
 
-The configuration file C:\Program Files\Wexflow\Wexflow.Clients.CommandLine\Wexflow.Clients.CommandLine.exe.config contains WexflowWebServiceUri, Username and Password settings. The password must be in MD5 checksum format.
+The configuration file C:\Program Files\Wexflow\Wexflow.Clients.CommandLine\Wexflow.Clients.CommandLine.exe.config contains WexflowWebServiceUri, Username and Password settings.
 
 # Windows (.NET Core)
 
@@ -16,7 +16,7 @@ cd .\Wexflow.Clients.CommandLine
 dotnet Wexflow.Clients.CommandLine.dll
 ```
 
-The configuration file .\Wexflow.Clients.CommandLine\appsettings.json contains WexflowWebServiceUri, Username and Password settings. The password must be in MD5 checksum format.
+The configuration file .\Wexflow.Clients.CommandLine\appsettings.json contains WexflowWebServiceUri, Username and Password settings.
 
 # Linux
 
