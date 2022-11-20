@@ -51,7 +51,7 @@ If you want to use SQL Server *Trusted_Connection=true* in the connection string
 
 ## Windows (.NET Core)
 
-1. Download and install ASP.NET Core 6.0 Runtime
+1. Download and install ASP.NET Core 7.0 Runtime
 2. Download and extract Wexflow's .NET Core package
 3. Double-click on "install.bat" to install the configuration files of Wexflow
 
@@ -63,7 +63,7 @@ The credentials are the same listed in Windows .NET section.
 
 ## Linux (.NET Core)
 
-1. Download and install ASP.NET Core 6.0 Runtime
+1. Download and install ASP.NET Core 7.0 Runtime
 2. Download and extract the Wexflow's .NET Core package in /opt/
 3. Add permissions:
 
@@ -84,7 +84,7 @@ The credentials are the same listed in Windows .NET section.
 
 ## macOS (.NET Core)
 
-1. Download and install ASP.NET Core 6.0 Runtime
+1. Download and install ASP.NET Core 7.0 Runtime
 2. Download and extract the Wexflow's .NET Core package in /Applications/
 
 That's it. You can run Wexflow as follows:
@@ -97,8 +97,3 @@ dotnet Wexflow.Server.dll
 You can open the backend by opening /Applications/wexflow/Backend/index.html on a browser.
 
 The credentials are the same listed in Windows .NET section.
-
-
-
-
-
