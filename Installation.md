@@ -19,9 +19,9 @@ The following menus are added in the start menu:
 * The "Documentation" menu opens the documentation folder of Wexflow.
 * The "Logs" menu opens the log file of the day.
 * The "Manager" menu opens Wexflow Manager GUI.
-* The "Install SQLite samples" installs workflow samples in SQLite.
-* The "Install MongoDB samples" installs workflow samples in MongoDB.
-* The "Install SQL Server samples" installs workflow samples in SQL Server.
+* The "Install SQLite samples" menu installs workflow samples in SQLite.
+* The "Install MongoDB samples" menu installs workflow samples in MongoDB.
+* The "Install SQL Server samples" menu installs workflow samples in SQL Server.
 
 Here are the credentials to sign in from the backend or Wexflow Manager:
 
