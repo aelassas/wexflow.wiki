@@ -1,7 +1,7 @@
 1. [Installation](https://github.com/aelassas/wexflow/wiki/Installation)
 2. [Docker](https://github.com/aelassas/wexflow/wiki/Docker)
 3. [Configuration](https://github.com/aelassas/wexflow/wiki/Configuration)
-4. [Get Started](https://github.com/aelassas/wexflow/wiki/Get-Strated)
+4. [Get Started](https://github.com/aelassas/wexflow/wiki/Get-Started)
 5. [Samples](https://github.com/aelassas/wexflow/wiki/Samples)
 6. [Tasks](https://github.com/aelassas/wexflow/wiki/Tasks)
 7. [Local Variables](https://github.com/aelassas/wexflow/wiki/Local-Variables)
