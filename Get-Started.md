@@ -220,6 +220,8 @@ Furthermore, the "Designer" page allows to edit workflow files through its Web X
 
 Press Ctrl+S to save your workflow.
 
+Press Ctrl+Alt+H in XML or JSON view for keyboard shortcuts.
+
 ### Approval
 
 The "Approval" page will let you view all approval workflows and will let you approve or disapprove workflows.
