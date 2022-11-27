@@ -218,9 +218,9 @@ The "Designer" page will let you design your workflows. From this page you can c
 
 Furthermore, the "Designer" page allows to edit workflow files through its Web XML or JSON editor.
 
-Press Ctrl+S to save your workflow.
+Press **Ctrl+S** to save your workflow.
 
-Press Ctrl+Alt+H in XML or JSON view for keyboard shortcuts.
+Press **Ctrl+Alt+H** in XML or JSON view for keyboard shortcuts.
 
 ### Approval
 
