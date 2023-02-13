@@ -19,7 +19,7 @@ Here are some real life use cases:
 * Batch encrypting and decrypting large files
 * Batch converting, resizing and cropping images
 * Creating and sending reports and invoices by email
-* Connecting systems and applications via watch folders
+* Connecting systems and applications
 * Batch downloading files over FTP/FTPS/SFTP/HTTP/Torrent
 * Batch uploading files over FTP/FTPS/SFTP
 * Database administration and maintenance
