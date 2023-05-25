@@ -224,6 +224,7 @@ These tasks allow to take screenshots from urls and to download the HTML source 
 These tasks allow to execute C# and VB scripts.
 
 - [ExecCs*](https://github.com/aelassas/wexflow/wiki/ExecCs): This task executes C# scripts.
+- [ExecPython](https://github.com/aelassas/wexflow/wiki/ExecPython): This task executes Python scripts.
 - [ExecVb*](https://github.com/aelassas/wexflow/wiki/ExecVb): This task executes Visual Basic scripts.
 
 # JSON and YAML tasks
