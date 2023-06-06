@@ -7,7 +7,7 @@ Wexflow supports 6 database systems for storing its data. You can choose from th
 * MySQL
 * LiteDB
 
-If you want to change Wexflow's database system, you'll need to update dbType and connectionString settings in [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) configuration file.
+If you want to change Wexflow's database system, you'll need to update `dbType` and `connectionString` settings in [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) configuration file.
 
 Once you change the database system, you can install workflow samples:
 
