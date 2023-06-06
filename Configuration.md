@@ -136,7 +136,7 @@ If you change Wexflow's database system, don't forget to update connectionString
 
 ### Windows
 
-For the .NET Core version on Windows, Wexflow.xml is located in: c:\Wexflow-netcore\Wexflow.xml
+For the .NET Core version on Windows, Wexflow.xml is located in: C:\Wexflow-netcore\Wexflow.xml
 
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
