@@ -87,6 +87,8 @@ Wexflow.xml is the main configuration file of Wexflow server. Its path can be co
 
 ## .NET
 
+For the .NET version, Wexflow.xml is located in: C:\Wexflow\Wexflow.xml
+
 Below is the configuration file Wexflow.xml for the .NET version:
 
 ```xml
@@ -134,6 +136,8 @@ If you change Wexflow's database system, don't forget to update connectionString
 
 ### Windows
 
+For the .NET Core version on Windows, Wexflow.xml is located in: c:\Wexflow-netcore\Wexflow.xml
+
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
 ```xml
@@ -168,6 +172,8 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
 
 ### Linux
 
+For the .NET Core version on Linux, Wexflow.xml is located in: /opt/wexflow/Wexflow/Wexflow.xml
+
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
 ```xml
@@ -201,6 +207,8 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
 ```
 
 ### macOS
+
+For the .NET Core version on Linux, Wexflow.xml is located in: /Applications/wexflow/Wexflow/Wexflow.xml
 
 Below is the configuration file Wexflow.xml for the .NET Core version:
 
