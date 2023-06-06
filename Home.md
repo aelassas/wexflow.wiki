@@ -1,6 +1,8 @@
+<!--
 <p align="center">
   <img src="https://wexflow.github.io/content/wexflow.drawio.png" alt="" />
 </p>
+-->
 
 Wexflow is an open source and cross-platform workflow engine and automation platform that aims to automate recurring tasks. With the help of Wexflow, building automation and workflow processes become easy.
 
