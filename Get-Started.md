@@ -168,7 +168,7 @@ Wexflow Manager is a simple application that allows you to do the following thin
 - Suspend a workflow.
 - Resume a workflow.
 - Approve an approval workflow.
-- Disapprove an approval workflow.
+- Reject an approval workflow.
 - The "Backend" button opens the backend from which you can manage workflows, design workflows, track workfows and have real-time statistics on workflows.
 - The "Logs" button allows to view the logs of the day.
 - The "Refresh" button allows to reload the list of workflows.
