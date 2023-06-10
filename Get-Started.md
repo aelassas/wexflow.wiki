@@ -206,13 +206,19 @@ To allow the backend sending emails, the SMPT configuration must be set in the [
 
 ### Dashboard
 
+![Dashboard](https://wexflow.github.io/content/dashboard-6.1.0.png)
+
 After you sign in, you will arrive on the dashboard page. Wexflow gives you a beautiful dashboard to view real-time statistics on your workflows. Indeed, the "Dashboard" page gives you real-time statistics on workflows and will let you track your workflow server with ease and detail. From the dashboard, you can also filter the workflow entries by a keyword or by date. You can also order the workflow entries by date, by name, etc.
 
 ### Manager
 
+![Manager](https://wexflow.github.io/content/manager-6.1.0.png)
+
 The "Manager" page will let you manage your workflows. From this page you can start a workflow, suspend a running workflow, resume a suspended workflow, stop a running workflow and search for workflows.
 
 ### Designer
+
+![Designer](https://wexflow.github.io/content/designer-6.1.0.png)
 
 The "Designer" page will let you design your workflows. From this page you can create a new workflow, edit an existing workflow or delete a workflow. Using the "Designer" page, we get a nice visual overview of the dependency graph of the workflow. Each node represents a task which has to be run.
 
@@ -227,6 +233,8 @@ Press **Ctrl+Alt+H** in XML or JSON view for keyboard shortcuts.
 The "Approval" page will let you view all approval workflows and will let you approve or disapprove workflows.
 
 ### History
+
+![Logs](https://wexflow.github.io/content/history-6.1.0.png)
 
 The "History" page will let you track all your workflows and everything that happens on the workflow server.From this page you will have an overview of all the workflow instances executed on the workflow server. Furthermore, you can filter the entries by keywords or date. You can also order the entries by date, by name, etc.
 
