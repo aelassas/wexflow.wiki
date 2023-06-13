@@ -27,7 +27,9 @@ In the .NET Core version:
 
 # Designer 
 
-Workflows can be designed through the UI Designer, XML or JSON. It is highly recommended to understand workflows syntax (XML/JSON) in order to become familiar with this workflow engine.
+Workflows can be designed through the UI Designer, XML or JSON.
+
+It is recommended to understand workflows syntax (XML/JSON) in order to become familiar with this workflow engine.
 
 Below is the configuration file of a workflow in XML:
 
