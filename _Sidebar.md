@@ -13,4 +13,4 @@
 14. [Custom Tasks](https://github.com/aelassas/wexflow/wiki/Custom-Tasks)
 15. [Command Line Client](https://github.com/aelassas/wexflow/wiki/Command-Line-Client)
 16. [RESTful API](https://github.com/aelassas/wexflow/wiki/RESTful-API)
-17. [Run from Code](https://github.com/aelassas/wexflow/wiki/Run-From-Code)
+17. [Run from Source](https://github.com/aelassas/wexflow/wiki/Run-From-Source)
