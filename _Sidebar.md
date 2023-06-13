@@ -2,7 +2,7 @@
 2. [Docker](https://github.com/aelassas/wexflow/wiki/Docker)
 3. [Configuration](https://github.com/aelassas/wexflow/wiki/Configuration)
 4. [Supported Databases](https://github.com/aelassas/wexflow/wiki/Supported-Databases)
-5. [Get Started](https://github.com/aelassas/wexflow/wiki/Get-Started)
+5. [Getting Started](https://github.com/aelassas/wexflow/wiki/Getting-Started)
 7. [Android App](https://github.com/aelassas/wexflow/wiki/Android-App)
 8. [Samples](https://github.com/aelassas/wexflow/wiki/Samples)
 9. [Tasks](https://github.com/aelassas/wexflow/wiki/Tasks)
