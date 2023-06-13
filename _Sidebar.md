@@ -1,4 +1,4 @@
-1. [Installation](https://github.com/aelassas/wexflow/wiki/Installation)
+1. [Installing](https://github.com/aelassas/wexflow/wiki/Installing)
 2. [Docker](https://github.com/aelassas/wexflow/wiki/Docker)
 3. [Configuration](https://github.com/aelassas/wexflow/wiki/Configuration)
 4. [Supported Databases](https://github.com/aelassas/wexflow/wiki/Supported-Databases)
