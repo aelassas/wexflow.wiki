@@ -1,4 +1,4 @@
-Wexflow is easy to install and needs zero configuration. It can be installed and configured in few seconds.
+Wexflow is easy to install and needs zero configuration. It can be installed and configured in a few seconds.
 
 This section shows how to install the .NET version on Windows, and how to install the .NET Core version on Windows, Linux or macOS.
 
