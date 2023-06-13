@@ -1,10 +1,8 @@
-# Installation
-
-Wexflow is easy to install and needs zero configuration. It can be installed and configured quickly.
+Wexflow is easy to install and needs zero configuration. It can be installed and configured in few seconds.
 
 This section shows how to install the .NET version on Windows, and how to install the .NET Core version on Windows, Linux or macOS.
 
-## Windows (.NET)
+# Windows (.NET)
 
 1. Download the latest release of Wexflow
 2. Right click on the installer, click on properties, check unblock then click OK.
@@ -32,11 +30,14 @@ Once logged in, you can change the password from the backend.
 
 You can host the backend on a web server if you want to.
 
-You can choose from 3 database systems that Wexflow uses to store its data:
+You can choose from [6 database systems](https://github.com/aelassas/wexflow/wiki/Supported-Databases) that Wexflow uses to store its data:
 
 * SQLite (Default)
 * MongoDB
-* SQL Server
+* SQLServer
+* PostgreSQL
+* MySQL
+* LiteDB
 
 See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the database system.
 
@@ -49,7 +50,7 @@ And don't forget to restart Wexflow Windows Service if you install workflow samp
 
 If you want to use SQL Server *Trusted_Connection=true* in the connection string, you have to run Wexflow Windows Service as a user who has privileges to connect to SQL Server.
 
-## Windows (.NET Core)
+# Windows (.NET Core)
 
 1. Download and install ASP.NET Core 7.0 Runtime
 2. Download and extract Wexflow's .NET Core package
@@ -61,7 +62,7 @@ To open the backend, go to "Backend" folder and double-click on the file "index.
 
 The credentials are the same listed in Windows .NET section.
 
-## Linux (.NET Core)
+# Linux (.NET Core)
 
 1. Download and install ASP.NET Core 7.0 Runtime
 2. Download and extract the Wexflow's .NET Core package in /opt/
@@ -82,7 +83,7 @@ You can open the backend by opening /opt/wexflow/Backend/index.html on a browser
 
 The credentials are the same listed in Windows .NET section.
 
-## macOS (.NET Core)
+# macOS (.NET Core)
 
 1. Download and install ASP.NET Core 7.0 Runtime
 2. Download and extract the Wexflow's .NET Core package in /Applications/
