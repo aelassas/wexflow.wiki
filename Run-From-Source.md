@@ -1,4 +1,4 @@
-To run Wexflow from code on Windows, proceed as follows:
+To run Wexflow from source on Windows, proceed as follows:
 
 - Clone the source down to your machine:
   ```
