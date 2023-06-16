@@ -217,7 +217,7 @@ These tasks allow to take screenshots from urls and to download the HTML source 
 - [UglifyCss*](https://github.com/aelassas/wexflow/wiki/UglifyCss): This task compresses and minifies CSS files.
 - [UglifyHtml*](https://github.com/aelassas/wexflow/wiki/UglifyHtml): This task compresses and minifies HTML files.
 - [HtmlToText*](https://github.com/aelassas/wexflow/wiki/HtmlToText): This task extracts text from HTML files.
-- [ScssToCss*](https://github.com/aelassas/wexflow/wiki/ScssToCss): This task converts SCSS files to CSS files.
+- [ScssToCss**](https://github.com/aelassas/wexflow/wiki/ScssToCss): This task converts SCSS files to CSS files.
 
 # Script tasks
 
