@@ -1,7 +1,5 @@
 Custom tasks are a must in a workflow engine and allow systems and applications to interact.
 
-# How to create a custom task?
-
 ## General
 
 To create a custom task MyTask for example you will need to proceed as follows:
