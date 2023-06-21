@@ -25,54 +25,54 @@ The default password of the user admin is wexflow2018. You can change it from th
 You can access Swagger UI from: http://localhost:8000
 
 ## Dashboard
-**GET** http://localhost:8000/wexflow/status-count
+**GET** http://localhost:8000/api/v1/status-count
 <br>
 Returns status count.
 
 
-**GET** http://localhost:8000/wexflow/entries-count-by-date?s={keyword}&from={date}&to={date}
+**GET** http://localhost:8000/api/v1/entries-count-by-date?s={keyword}&from={date}&to={date}
 <br>
 Returns entries count by keyword and date filter.
 
 
-**GET** http://localhost:8000/wexflow/search-entries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
+**GET** http://localhost:8000/api/v1/search-entries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
 <br>
 Searches for entries.
 
 
-**GET** http://localhost:8000/wexflow/entry-status-date-min
+**GET** http://localhost:8000/api/v1/entry-status-date-min
 <br>
 Returns entry min date.
 
 
-**GET** http://localhost:8000/wexflow/entry-status-date-max
+**GET** http://localhost:8000/api/v1/entry-status-date-max
 <br>
 Returns entry max date.
 
 
 ## Manager
 
-**GET** http://localhost:8000/wexflow/search?s={keyword}
+**GET** http://localhost:8000/api/v1/search?s={keyword}
 <br>
 Search for workflows.
 
 
-**GET** http://localhost:8000/wexflow/search-approval-workflows?s={keyword}
+**GET** http://localhost:8000/api/v1/search-approval-workflows?s={keyword}
 <br>
 Search for approval workflows.
 
 
-**GET** http://localhost:8000/wexflow/workflow?w={id}
+**GET** http://localhost:8000/api/v1/workflow?w={id}
 <br>
 Returns a workflow from its id.
 
 
-**POST** http://localhost:8000/wexflow/start?w={id}
+**POST** http://localhost:8000/api/v1/start?w={id}
 <br>
 Starts a workflow.
 
 
-**POST** http://localhost:8000/wexflow/start-with-variables
+**POST** http://localhost:8000/api/v1/start-with-variables
 <br>
 Starts a workflow with variables.
 
@@ -113,172 +113,172 @@ Here is a sample workflow:
 </Workflow>
 ```
 
-**POST** http://localhost:8000/wexflow/stop?w={id}
+**POST** http://localhost:8000/api/v1/stop?w={id}
 <br>
 Stops a workflow.
 
 
-**POST** http://localhost:8000/wexflow/suspend?w={id}
+**POST** http://localhost:8000/api/v1/suspend?w={id}
 <br>
 Suspends a workflow.
 
 
-**POST** http://localhost:8000/wexflow/resume?w={id}
+**POST** http://localhost:8000/api/v1/resume?w={id}
 <br>
 Resumes a workflow.
 
 
-**POST** http://localhost:8000/wexflow/approve?w={id}
+**POST** http://localhost:8000/api/v1/approve?w={id}
 <br>
 Approves a workflow.
 
 
-**POST** http://localhost:8000/wexflow/disapprove?w={id}
+**POST** http://localhost:8000/api/v1/disapprove?w={id}
 <br>
 Disapproves a workflow.
 
 
 ## Designer
-**GET** http://localhost:8000/wexflow/tasks/{id}
+**GET** http://localhost:8000/api/v1/tasks/{id}
 <br>
 Returns workflow's tasks.
 
 
-**GET** http://localhost:8000/wexflow/xml/{id}
+**GET** http://localhost:8000/api/v1/xml/{id}
 <br>
 Returns a workflow as XML.
 
-**GET** http://localhost:8000/wexflow/json/{id}
+**GET** http://localhost:8000/api/v1/json/{id}
 <br>
 Returns a workflow as JSON.
 
-**GET** http://localhost:8000/wexflow/task-names
+**GET** http://localhost:8000/api/v1/task-names
 <br>
 Returns task names.
 
 
-**GET** http://localhost:8000/wexflow/settings/{taskName}
+**GET** http://localhost:8000/api/v1/settings/{taskName}
 <br>
 Returns task settings.
 
 
-**POST** http://localhost:8000/wexflow/task-to-xml
+**POST** http://localhost:8000/api/v1/task-to-xml
 <br>
 Returns a task as XML.
 
 
-**GET** http://localhost:8000/wexflow/is-workflow-id-valid/{id}
+**GET** http://localhost:8000/api/v1/is-workflow-id-valid/{id}
 <br>
 Checks if a workflow id is valid.
 
 
-**GET** http://localhost:8000/wexflow/is-cron-expression-valid?e={cronExpression}
+**GET** http://localhost:8000/api/v1/is-cron-expression-valid?e={cronExpression}
 <br>
 Checks if a cron expression is valid.
 
 
-**GET** http://localhost:8000/wexflow/is-period-valid/{period}
+**GET** http://localhost:8000/api/v1/is-period-valid/{period}
 <br>
 Checks if a period is valid.
 
 
-**POST** http://localhost:8000/wexflow/is-xml-workflow-valid
+**POST** http://localhost:8000/api/v1/is-xml-workflow-valid
 <br>
 Checks if the XML of a workflow is valid.
 
 
-**POST** http://localhost:8000/wexflow/save-xml
+**POST** http://localhost:8000/api/v1/save-xml
 <br>
 Saves a workflow from XML.
 
 
-**POST** http://localhost:8000/wexflow/save
+**POST** http://localhost:8000/api/v1/save
 <br>
 Saves a workflow from JSON.
 
 
-**POST** http://localhost:8000/wexflow/delete?w={id}
+**POST** http://localhost:8000/api/v1/delete?w={id}
 <br>
 Deletes a workflow.
 
 
-**POST** http://localhost:8000/wexflow/delete-workflows
+**POST** http://localhost:8000/api/v1/delete-workflows
 <br>
 Deletes workflows.
 
 
-**GET** http://localhost:8000/wexflow/graph/{id}
+**GET** http://localhost:8000/api/v1/graph/{id}
 <br>
 Returns the execution graph of the workflow.
 
 
 ## History
-**GET** http://localhost:8000/wexflow/historyEntriesCountByDate?s={keyword}&from={date}&to={date}
+**GET** http://localhost:8000/api/v1/historyEntriesCountByDate?s={keyword}&from={date}&to={date}
 <br>
 Returns history entries count by keyword and date filter.
 
 
-**GET** http://localhost:8000/wexflow/search-historyrntries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
+**GET** http://localhost:8000/api/v1/search-historyrntries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
 <br>
 Searches for history entries.
 
 
-**GET** http://localhost:8000/wexflow/history-entry-status-date-min
+**GET** http://localhost:8000/api/v1/history-entry-status-date-min
 <br>
 Returns history entry min date.
 
 
-**GET** http://localhost:8000/wexflow/history-entry-status-date-max
+**GET** http://localhost:8000/api/v1/history-entry-status-date-max
 <br>
 Returns history entry max date.
 
 
 ## Users
-**GET** http://localhost:8000/wexflow/user?username={username}
+**GET** http://localhost:8000/api/v1/user?username={username}
 <br>
 Returns a user from his username.
 
 
-**GET** http://localhost:8000/wexflow/search-users?keyword={keyword}&uo={orderBy}
+**GET** http://localhost:8000/api/v1/search-users?keyword={keyword}&uo={orderBy}
 <br>
 Searches for users.
 
 
-**POST** http://localhost:8000/wexflow/insert-user?username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/api/v1/insert-user?username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Inserts a user.
 
 
-**POST** http://localhost:8000/wexflow/update-user?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/api/v1/update-user?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Updates a user.
 
 
-**POST** http://localhost:8000/wexflow/update-username-and-email-and-user-profile?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/api/v1/update-username-and-email-and-user-profile?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Updates the username, the email and the user profile of a user.
 
 
-**POST** http://localhost:8000/wexflow/deleteUser?username={username}&password={password}
+**POST** http://localhost:8000/api/v1/deleteUser?username={username}&password={password}
 <br>
 Deletes a user.
 
 
-**POST** http://localhost:8000/wexflow/reset-password?username={username}
+**POST** http://localhost:8000/api/v1/reset-password?username={username}
 <br>
 Resets a password.
 
 
 ## Profiles
-**GET** http://localhost:8000/wexflow/search-admins?keyword={keyword}&uo={orderBy}
+**GET** http://localhost:8000/api/v1/search-admins?keyword={keyword}&uo={orderBy}
 <br>
 Searches for administrators.
 
-**GET** http://localhost:8000/wexflow/user-workflows?u={userId}
+**GET** http://localhost:8000/api/v1/user-workflows?u={userId}
 <br>
 Returns user workflows.
 <br>
 
-**POST** http://localhost:8000/wexflow/save-user-workflows
+**POST** http://localhost:8000/api/v1/save-user-workflows
 <br>
 Saves user workflow relations.
