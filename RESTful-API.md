@@ -213,7 +213,7 @@ Returns the execution graph of the workflow.
 
 
 ## History
-**GET** http://localhost:8000/api/v1/historyEntriesCountByDate?s={keyword}&from={date}&to={date}
+**GET** http://localhost:8000/api/v1/history-entries-count-by-date?s={keyword}&from={date}&to={date}
 <br>
 Returns history entries count by keyword and date filter.
 
