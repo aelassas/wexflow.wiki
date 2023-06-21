@@ -25,27 +25,27 @@ The default password of the user admin is wexflow2018. You can change it from th
 You can access Swagger UI from http://localhost:8000.
 
 ## Dashboard
-**GET** http://localhost:8000/wexflow/statusCount
+**GET** http://localhost:8000/wexflow/status-count
 <br>
 Returns status count.
 
 
-**GET** http://localhost:8000/wexflow/entriesCountByDate?s={keyword}&from={date}&to={date}
+**GET** http://localhost:8000/wexflow/entries-count-by-date?s={keyword}&from={date}&to={date}
 <br>
 Returns entries count by keyword and date filter.
 
 
-**GET** http://localhost:8000/wexflow/searchEntriesByPageOrderBy?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
+**GET** http://localhost:8000/wexflow/search-entries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
 <br>
 Searches for entries.
 
 
-**GET** http://localhost:8000/wexflow/entryStatusDateMin
+**GET** http://localhost:8000/wexflow/entry-status-date-min
 <br>
 Returns entry min date.
 
 
-**GET** http://localhost:8000/wexflow/entryStatusDateMax
+**GET** http://localhost:8000/wexflow/entry-status-date-max
 <br>
 Returns entry max date.
 
@@ -57,7 +57,7 @@ Returns entry max date.
 Search for workflows.
 
 
-**GET** http://localhost:8000/wexflow/searchApprovalWorkflows?s={keyword}
+**GET** http://localhost:8000/wexflow/search-approval-workflows?s={keyword}
 <br>
 Search for approval workflows.
 
@@ -72,7 +72,7 @@ Returns a workflow from its id.
 Starts a workflow.
 
 
-**POST** http://localhost:8000/wexflow/startWithVariables
+**POST** http://localhost:8000/wexflow/start-with-variables
 <br>
 Starts a workflow with variables.
 
@@ -152,7 +152,7 @@ Returns a workflow as XML.
 <br>
 Returns a workflow as JSON.
 
-**GET** http://localhost:8000/wexflow/taskNames
+**GET** http://localhost:8000/wexflow/task-names
 <br>
 Returns task names.
 
@@ -162,32 +162,32 @@ Returns task names.
 Returns task settings.
 
 
-**POST** http://localhost:8000/wexflow/taskToXml
+**POST** http://localhost:8000/wexflow/task-to-xml
 <br>
 Returns a task as XML.
 
 
-**GET** http://localhost:8000/wexflow/isWorkflowIdValid/{id}
+**GET** http://localhost:8000/wexflow/is-workflow-id-valid/{id}
 <br>
 Checks if a workflow id is valid.
 
 
-**GET** http://localhost:8000/wexflow/isCronExpressionValid?e={cronExpression}
+**GET** http://localhost:8000/wexflow/is-cron-expression-valid?e={cronExpression}
 <br>
 Checks if a cron expression is valid.
 
 
-**GET** http://localhost:8000/wexflow/isPeriodValid/{period}
+**GET** http://localhost:8000/wexflow/is-period-valid/{period}
 <br>
 Checks if a period is valid.
 
 
-**POST** http://localhost:8000/wexflow/isXmlWorkflowValid
+**POST** http://localhost:8000/wexflow/is-xml-workflow-valid
 <br>
 Checks if the XML of a workflow is valid.
 
 
-**POST** http://localhost:8000/wexflow/saveXml
+**POST** http://localhost:8000/wexflow/save-xml
 <br>
 Saves a workflow from XML.
 
@@ -202,7 +202,7 @@ Saves a workflow from JSON.
 Deletes a workflow.
 
 
-**POST** http://localhost:8000/wexflow/deleteWorkflows
+**POST** http://localhost:8000/wexflow/delete-workflows
 <br>
 Deletes workflows.
 
@@ -218,17 +218,17 @@ Returns the execution graph of the workflow.
 Returns history entries count by keyword and date filter.
 
 
-**GET** http://localhost:8000/wexflow/searchHistoryEntriesByPageOrderBy?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
+**GET** http://localhost:8000/wexflow/search-historyrntries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
 <br>
 Searches for history entries.
 
 
-**GET** http://localhost:8000/wexflow/historyEntryStatusDateMin
+**GET** http://localhost:8000/wexflow/history-entry-status-date-min
 <br>
 Returns history entry min date.
 
 
-**GET** http://localhost:8000/wexflow/historyEntryStatusDateMax
+**GET** http://localhost:8000/wexflow/history-entry-status-date-max
 <br>
 Returns history entry max date.
 
@@ -239,22 +239,22 @@ Returns history entry max date.
 Returns a user from his username.
 
 
-**GET** http://localhost:8000/wexflow/searchUsers?keyword={keyword}&uo={orderBy}
+**GET** http://localhost:8000/wexflow/search-users?keyword={keyword}&uo={orderBy}
 <br>
 Searches for users.
 
 
-**POST** http://localhost:8000/wexflow/insertUser?username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/wexflow/insert-user?username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Inserts a user.
 
 
-**POST** http://localhost:8000/wexflow/updateUser?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/wexflow/update-user?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Updates a user.
 
 
-**POST** http://localhost:8000/wexflow/updateUsernameAndEmailAndUserProfile?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/wexflow/update-username-and-email-and-user-profile?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Updates the username, the email and the user profile of a user.
 
@@ -264,21 +264,21 @@ Updates the username, the email and the user profile of a user.
 Deletes a user.
 
 
-**POST** http://localhost:8000/wexflow/resetPassword?username={username}
+**POST** http://localhost:8000/wexflow/reset-password?username={username}
 <br>
 Resets a password.
 
 
 ## Profiles
-**GET** http://localhost:8000/wexflow/searchAdmins?keyword={keyword}&uo={orderBy}
+**GET** http://localhost:8000/wexflow/search-admins?keyword={keyword}&uo={orderBy}
 <br>
 Searches for administrators.
 
-**GET** http://localhost:8000/wexflow/userWorkflows?u={userId}
+**GET** http://localhost:8000/wexflow/user-workflows?u={userId}
 <br>
 Returns user workflows.
 <br>
 
-**POST** http://localhost:8000/wexflow/saveUserWorkflows
+**POST** http://localhost:8000/wexflow/save-user-workflows
 <br>
 Saves user workflow relations.
