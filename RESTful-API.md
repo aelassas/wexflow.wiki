@@ -259,7 +259,7 @@ Updates a user.
 Updates the username, the email and the user profile of a user.
 
 
-**POST** http://localhost:8000/api/v1/deleteUser?username={username}&password={password}
+**POST** http://localhost:8000/api/v1/delete-user?username={username}&password={password}
 <br>
 Deletes a user.
 
