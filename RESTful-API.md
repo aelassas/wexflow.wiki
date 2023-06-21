@@ -254,7 +254,7 @@ Inserts a user.
 Updates a user.
 
 
-**POST** http://localhost:8000/api/v1/update-username-and-email-and-user-profile?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
+**POST** http://localhost:8000/api/v1/update-username-email-user-profile?userId={userId}&username={username}&password={password}&up={userProfile}&email={email}
 <br>
 Updates the username, the email and the user profile of a user.
 
