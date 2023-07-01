@@ -123,7 +123,7 @@ Below is the configuration file Wexflow.xml for the .NET version:
 </Wexflow>
 ```
 
-Wexflow supports 7 persistence providers. You can choose from the following `dbType` options:
+Wexflow ships with 7 persistence providers. You can choose from the following `dbType` options:
 
 * SQLite (Default)
 * MongoDB
