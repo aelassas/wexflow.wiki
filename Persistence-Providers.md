@@ -10,6 +10,8 @@ Wexflow supports 7 persistence providers. You can choose from the following opti
 
 If you want to change the persistence provider, you'll need to update `dbType` and `connectionString` settings in [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) configuration file.
 
+If you want to use SQL Server `Trusted_Connection=true` in the connection string, you have to run Wexflow Windows Service as a user who has privileges to connect to SQL Server.
+
 Once you change the database system, you can install workflow samples:
 
 * .NET: `Start > Wexflow > Install [dbType] Samples`
