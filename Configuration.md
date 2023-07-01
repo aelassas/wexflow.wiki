@@ -104,7 +104,7 @@ Below is the configuration file Wexflow.xml for the .NET version:
   <Setting name="tasksNamesFile" value="C:\Wexflow\TasksNames.json" />
   <Setting name="tasksSettingsFile" value="C:\Wexflow\TasksSettings.json" />
   <Setting name="globalVariablesFile" value="C:\Wexflow\GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=C:\Wexflow\Database\Wexflow.sqlite;Version=3;" />
@@ -118,10 +118,12 @@ Below is the configuration file Wexflow.xml for the .NET version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=C:\Wexflow\Database\Wexflow.db; Connection=direct" />-->
+  <!-- Oracle -->
+  <Setting name="connectionString" value="Data Source=localhost:1521/wexflow;User Id=SYSTEM;Password=pwd;" />
 </Wexflow>
 ```
 
-Wexflow supports 6 database systems for storing its data. You can choose from the following dbType options:
+Wexflow supports 7 persistence providers. You can choose from the following `dbType` options:
 
 * SQLite (Default)
 * MongoDB
@@ -129,8 +131,9 @@ Wexflow supports 6 database systems for storing its data. You can choose from th
 * PostgreSQL
 * MySQL
 * LiteDB
+* Oracle
 
-If you change Wexflow's database system, don't forget to update connectionString setting.
+If you change the persistence provider, don't forget to update `connectionString` setting.
 
 ## .NET Core
 
@@ -153,7 +156,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="tasksNamesFile" value="C:\Wexflow-netcore\TasksNames.json" />
   <Setting name="tasksSettingsFile" value="C:\Wexflow-netcore\TasksSettings.json" />
   <Setting name="globalVariablesFile" value="C:\Wexflow-netcore\GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=C:\Wexflow-netcore\Database\Wexflow.sqlite;Version=3;" />
@@ -167,6 +170,8 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow_netcore;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=C:\Wexflow-netcore\Database\Wexflow.db; Connection=direct" />-->
+  <!-- Oracle -->
+  <Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />
 </Wexflow>
 ```
 
@@ -189,7 +194,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="tasksNamesFile" value="/opt/wexflow/Wexflow/TasksNames.json" />
   <Setting name="tasksSettingsFile" value="/opt/wexflow/Wexflow/TasksSettings.json" />
   <Setting name="globalVariablesFile" value="/opt/wexflow/Wexflow/GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=/opt/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />
@@ -203,6 +208,8 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow_netcore;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=/opt/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />-->
+  <!-- Oracle -->
+  <Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />
 </Wexflow>
 ```
 
@@ -225,7 +232,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <Setting name="tasksNamesFile" value="/Applications/wexflow/Wexflow/TasksNames.json" />
   <Setting name="tasksSettingsFile" value="/Applications/wexflow/Wexflow/TasksSettings.json" />
   <Setting name="globalVariablesFile" value="/Applications/wexflow/Wexflow/GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=/Applications/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />
@@ -239,6 +246,8 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow_netcore;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=/Applications/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />-->
+  <!-- Oracle -->
+  <Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />
 </Wexflow>
 ```
 
