@@ -119,7 +119,7 @@ Below is the configuration file Wexflow.xml for the .NET version:
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=C:\Wexflow\Database\Wexflow.db; Connection=direct" />-->
   <!-- Oracle -->
-  <Setting name="connectionString" value="Data Source=localhost:1521/wexflow;User Id=SYSTEM;Password=pwd;" />
+  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflow;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
@@ -171,7 +171,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=C:\Wexflow-netcore\Database\Wexflow.db; Connection=direct" />-->
   <!-- Oracle -->
-  <Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />
+  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
@@ -209,7 +209,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=/opt/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />-->
   <!-- Oracle -->
-  <Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />
+  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
@@ -247,7 +247,7 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=/Applications/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />-->
   <!-- Oracle -->
-  <Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />
+  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
