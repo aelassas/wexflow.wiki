@@ -34,7 +34,7 @@ Once logged in, you can change the password from the backend.
 
 You can host the backend on a web server if you want to.
 
-You can choose from [7 persistence providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers) that Wexflow uses to store its data:
+You can choose from [7 persistence providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers):
 
 * SQLite (Default)
 * MongoDB
