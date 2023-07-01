@@ -44,7 +44,7 @@ You can choose from [7 persistence providers](https://github.com/aelassas/wexflo
 * LiteDB
 * Oracle
 
-See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the database system.
+See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
 
 If you want to install MongoDB or SQL Server samples, you have to set the connection string:
 
