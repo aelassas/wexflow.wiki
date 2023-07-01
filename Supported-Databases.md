@@ -1,4 +1,4 @@
-Wexflow supports 6 database systems for storing its data. You can choose from the following options:
+Wexflow supports 7 persistence providers. You can choose from the following options:
 
 * SQLite (Default)
 * MongoDB
@@ -6,6 +6,7 @@ Wexflow supports 6 database systems for storing its data. You can choose from th
 * PostgreSQL
 * MySQL
 * LiteDB
+* Oracle
 
 If you want to change Wexflow's database system, you'll need to update `dbType` and `connectionString` settings in [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) configuration file.
 
