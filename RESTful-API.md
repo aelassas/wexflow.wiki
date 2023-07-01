@@ -218,7 +218,7 @@ Returns the execution graph of the workflow.
 Returns history entries count by keyword and date filter.
 
 
-**GET** http://localhost:8000/api/v1/search-historyrntries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
+**GET** http://localhost:8000/api/v1/search-history-entries-by-page-order-by?s={keyword}&from={date}&to={date}&page={page}&entriesCount={entriesCount}&heo={orderBy}
 <br>
 Searches for history entries.
 
