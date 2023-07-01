@@ -23,6 +23,7 @@ The following menus are added in the start menu:
 * The "Install PostgreSQL samples" menu installs PostgreSQL workflow samples.
 * The "Install MySQL samples" menu installs MySQL workflow samples.
 * The "Install LiteDB samples" menu installs LiteDB workflow samples.
+* The "Install Oracle samples" menu installs Oracle workflow samples.
 
 Here are the credentials to sign in from the backend or Wexflow Manager:
 
@@ -33,7 +34,7 @@ Once logged in, you can change the password from the backend.
 
 You can host the backend on a web server if you want to.
 
-You can choose from [6 database systems](https://github.com/aelassas/wexflow/wiki/Supported-Databases) that Wexflow uses to store its data:
+You can choose from [7 persistence providers](https://github.com/aelassas/wexflow/wiki/Supported-Databases) that Wexflow uses to store its data:
 
 * SQLite (Default)
 * MongoDB
@@ -41,6 +42,7 @@ You can choose from [6 database systems](https://github.com/aelassas/wexflow/wik
 * PostgreSQL
 * MySQL
 * LiteDB
+* Oracle
 
 See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the database system.
 
