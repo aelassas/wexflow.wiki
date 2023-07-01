@@ -1,4 +1,4 @@
-Wexflow supports 7 persistence providers. You can choose from the following options:
+Wexflow ships with 7 persistence providers. You can choose from the following options:
 
 * SQLite (Default)
 * MongoDB
@@ -12,7 +12,7 @@ If you want to change the persistence provider, you'll need to update `dbType` a
 
 If you want to use SQL Server `Trusted_Connection=true` in the connection string, you have to run Wexflow Windows Service as a user who has privileges to connect to SQL Server.
 
-Once you change the database system, you can install workflow samples:
+Once you change the persistence provider, you can install workflow samples:
 
 * .NET: `Start > Wexflow > Install [dbType] Samples`
 * .NET Core Windows: `./install-[dbType].bat`
