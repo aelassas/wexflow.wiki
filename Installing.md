@@ -75,18 +75,41 @@ The credentials are the same listed in Windows .NET section.
 
 ```bash
 sudo chown -R $USER:$USER /opt/wexflow
+sudo chmod +x /opt/wexflow/install.sh
 ```
 
-That's it. You can run Wexflow as follows:
+4. Install wexflow systemd service:
 
 ```bash
-cd /opt/wexflow/Wexflow.Server
-dotnet Wexflow.Server.dll
+sudo /opt/wexflow/install.sh
 ```
 
-You can open the backend by opening /opt/wexflow/Backend/index.html on a browser.
+That's it. Wexflow is installed. You can open the backend by opening /opt/wexflow/Backend/index.html on a browser.
+
+You can host the backend `/opt/wexflow/Backend/` on web server if you want to.
 
 The credentials are the same listed in Windows .NET section.
+
+If you want to update wexflow to a newer version, proceed as follows:
+
+1. Backup /opt/wexflow/Wexflow
+2. Remove /opt/wexflow
+3. Download and extract the Wexflow's .NET Core package in /opt/
+4. Copy `Wexflow` folder that you have backuped in /opt/wexflow
+5. Add permissions:
+
+```bash
+sudo chown -R $USER:$USER /opt/wexflow
+sudo chmod +x /opt/wexflow/install.sh
+```
+
+6. Update and restart wexflow systemd service:
+
+```bash
+sudo /opt/wexflow/install.sh
+```
+
+That's it. Wexflow is updated. You can open the backend by opening /opt/wexflow/Backend/index.html on a browser.
 
 # macOS (.NET Core)
 
