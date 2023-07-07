@@ -57,8 +57,8 @@ If you want to use SQL Server *Trusted_Connection=true* in the connection string
 
 # Windows (.NET Core)
 
-1. Download and install ASP.NET Core 7.0 Runtime
-2. Download and extract Wexflow's .NET Core package
+1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+2. Download and extract the [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
 3. Double-click on "install.bat" to install the configuration files of Wexflow
 
 That's it. Double-click on "run.bat" to start Wexflow workflow server
@@ -69,8 +69,8 @@ The credentials are the same listed in Windows .NET section.
 
 # Linux (.NET Core)
 
-1. Download and install ASP.NET Core 7.0 Runtime
-2. Download and extract the Wexflow's .NET Core package in /opt/
+1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+2. Download and extract the [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 3. Add permissions:
 
 ```bash
@@ -113,8 +113,8 @@ That's it. Wexflow is updated. You can open the backend by opening /opt/wexflow/
 
 # macOS (.NET Core)
 
-1. Download and install ASP.NET Core 7.0 Runtime
-2. Download and extract the Wexflow's .NET Core package in /Applications/
+1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+2. Download and extract the [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
 
 That's it. You can run Wexflow as follows:
 
