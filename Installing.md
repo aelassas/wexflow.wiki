@@ -92,10 +92,10 @@ The credentials are the same listed in Windows .NET section.
 
 If you want to update wexflow to a newer version, proceed as follows:
 
-1. Backup /opt/wexflow/Wexflow
+1. Backup `Wexflow` folder `/opt/wexflow/Wexflow`
 2. Remove /opt/wexflow
 3. Download and extract the Wexflow's .NET Core package in /opt/
-4. Copy `Wexflow` folder that you have backuped in /opt/wexflow
+4. Copy `Wexflow` folder that you have saved in /opt/wexflow
 5. Add permissions:
 
 ```bash
