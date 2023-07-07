@@ -86,9 +86,9 @@ sudo /opt/wexflow/install.sh
 
 That's it. Wexflow is installed. You can open the backend by opening /opt/wexflow/Backend/index.html on a browser.
 
-You can host the backend `/opt/wexflow/Backend/` on web server if you want to.
-
 The credentials are the same listed in Windows .NET section.
+
+You can host the backend `/opt/wexflow/Backend/` on web server if you want to.
 
 If you want to update wexflow to a newer version, proceed as follows:
 
