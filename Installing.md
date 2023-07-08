@@ -58,7 +58,7 @@ If you want to use SQL Server *Trusted_Connection=true* in the connection string
 # Windows (.NET Core)
 
 1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
-2. Download and extract the [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
+2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
 3. Double-click on "install.bat" to install the configuration files of Wexflow
 
 That's it. Double-click on "run.bat" to start Wexflow workflow server
@@ -70,7 +70,7 @@ The credentials are the same listed in Windows .NET section.
 # Linux (.NET Core)
 
 1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
-2. Download and extract the [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
+2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 3. Add permissions:
 
 ```bash
@@ -94,7 +94,7 @@ If you want to update wexflow to a newer version, proceed as follows:
 
 1. Backup `Wexflow` folder `/opt/wexflow/Wexflow`
 2. Remove /opt/wexflow
-3. Download and extract the Wexflow's .NET Core package in /opt/
+3. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 4. Copy `Wexflow` folder that you have saved in /opt/wexflow
 5. Add permissions:
 
