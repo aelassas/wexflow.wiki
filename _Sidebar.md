@@ -1,4 +1,7 @@
 1. [Installing](https://github.com/aelassas/wexflow/wiki/Installing)
+    1. [Windows](https://github.com/aelassas/wexflow/wiki/Installing#windows-net)
+    2. [Linux](https://github.com/aelassas/wexflow/wiki/Installing#linux-net-core)
+    3. [macOS](https://github.com/aelassas/wexflow/wiki/Installing#macos-net-core)
 2. [Screenshots](https://github.com/aelassas/wexflow/wiki/Screenshots)
 3. [Docker](https://github.com/aelassas/wexflow/wiki/Docker)
 4. [Configuration](https://github.com/aelassas/wexflow/wiki/Configuration)
