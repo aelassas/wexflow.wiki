@@ -114,7 +114,7 @@ That's it. Wexflow is updated. You can open the backend by opening /opt/wexflow/
 # macOS (.NET Core)
 
 1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
-2. Download and extract the [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
+2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
 
 That's it. You can run Wexflow as follows:
 
