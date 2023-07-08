@@ -81,6 +81,24 @@ The credentials are the same listed in Windows .NET section.
 
 You can host the backend `/opt/wexflow/Backend/` on a web server if you want to.
 
+If you want to use MongoDB [persistence provider](https://github.com/aelassas/wexflow/wiki/Persistence-Providers), you must update `/opt/wexflow/wexflow.service` as follows:
+
+```
+[Unit]
+Description=wexflow
+Wants=mongod.service
+After=mongod.service
+
+[Service]
+ExecStart=/usr/bin/dotnet Wexflow.Server.dll
+WorkingDirectory=/opt/wexflow/Wexflow.Server
+
+[Install]
+WantedBy=multi-user.target
+```
+
+If you want to use SQLServer or MySQL or PostgreSQL or Oracle persistence provider, make sure to update `Wants=` and `After=` options with the matching service.
+
 If you want to update wexflow to a newer version, proceed as follows:
 
 1. Backup `Wexflow` folder `/opt/wexflow/Wexflow`
