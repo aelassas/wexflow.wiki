@@ -118,7 +118,7 @@ sudo chmod +x /opt/wexflow/install.sh
 sudo /opt/wexflow/install.sh
 ```
 
-That's it. Wexflow is updated. You can open the backend by opening /opt/wexflow/Backend/index.html on a browser.
+That's it. Wexflow is updated.
 
 # macOS (.NET Core)
 
