@@ -133,6 +133,14 @@ Then, place that XML file in C:\Wexflow\Workflows\\.
 
 The workflow will then appear in the list of workflows in Wexflow Manager. You can then launch it from there.
 
+## .NET Core
+
+If you use the .NET Core version of Wexflow, once you create your custom task Wexflow.Tasks.MyTask, place Wexflow.Tasks.MyTask.dll in:
+
+* **Windows**: `C:\Wexflow-netcore\Tasks`
+* **Linux**: `/opt/wexflow/Wexflow/Tasks`
+* **macOS**: `/Applications/wexflow/Wexflow/Tasks`
+
 ## Logging
 
 The following methods are available from the Task class for logging:
