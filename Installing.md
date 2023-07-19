@@ -143,7 +143,7 @@ WorkingDirectory=/opt/wexflow/Wexflow.Server
 WantedBy=multi-user.target
 ```
 
-Then, run install.sh again:
+Then, run `install.sh` again:
 
 ```bash
 sudo /opt/wexflow/install.sh
