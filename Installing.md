@@ -75,11 +75,57 @@ sudo chmod +x /opt/wexflow/install.sh
 sudo /opt/wexflow/install.sh
 ```
 
-That's it. Wexflow is installed. You can open the backend by opening /opt/wexflow/Backend/index.html on a browser.
+That's it. Wexflow is installed. Swagger is accessible from: http://\<hostname\>:8000
+
+Now, we will install the backend on NGINX. 
+
+First, install NGINX:
+
+```bash
+sudo apt update
+sudo apt install nginx-full
+```
+
+Then, add the backend to NGINX:
+
+```bash
+sudo nano /etc/nginx/sites-enabled/default
+```
+
+Add the following configuration:
+
+```
+server {
+    root /opt/wexflow/Backend;
+    listen 8011 default_server;
+    listen [::]:8011 default_server;
+    server_name _;
+
+    access_log /var/log/nginx/wexflow.access.log;
+    error_log /var/log/nginx/wexflow.error.log;
+
+    index index.html;
+
+    location / {
+      try_files $uri /index.html =404;
+    }
+
+    location ~ .(static)/(js|css|media)/(.+)$ {
+      try_files $uri $uri/ /$1/$2/$3;
+    }
+}
+```
+
+Check NGINX configuration and if it is successfull restart NGINX:
+
+```bash
+sudo nginx -t
+sudo systemctl restart nginx.service
+```
+
+That's it! the backend is installed and accessible from: http://\<hostname\>:8011
 
 The credentials are the same listed in Windows .NET section.
-
-You can host the backend `/opt/wexflow/Backend/` on a web server if you want to.
 
 If you want to use MongoDB [persistence provider](https://github.com/aelassas/wexflow/wiki/Persistence-Providers), you must update `/opt/wexflow/wexflow.service` as follows:
 
@@ -97,7 +143,13 @@ WorkingDirectory=/opt/wexflow/Wexflow.Server
 WantedBy=multi-user.target
 ```
 
-If you want to use SQLServer or MySQL or PostgreSQL or Oracle persistence provider, make sure to update `Wants=` and `After=` options with the matching service.
+Then, run install.sh again:
+
+```bash
+sudo /opt/wexflow/install.sh
+```
+
+If you want to use SQLServer, MySQL, PostgreSQL or Oracle persistence provider, make sure to update `Wants=` and `After=` options with the matching services.
 
 If you want to update wexflow to a newer version, proceed as follows:
 
