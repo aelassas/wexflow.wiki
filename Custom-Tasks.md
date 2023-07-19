@@ -17,6 +17,8 @@ Or by using .NET CLI (.NET Core version):
 dotnet add package Wexflow
 ```
 
+The class library project name must start with **Wexflow.Tasks.** and the DLL filename must also start with **Wexflow.Tasks.**.
+
 3. Create a public class MyTask that implements the abstract class Wexflow.Core.Task.
 
 Wexflow.Tasks.MyTask code should look like as follows:
