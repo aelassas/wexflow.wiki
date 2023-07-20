@@ -260,7 +260,7 @@ You must also add the settings by opening the file `C:\Wexflow\TasksSettings.jso
 ```js
 {
 ...
-"MyTask": [ {"settingName", "Required": true, "Type": "string", "List": [], "DefaultValue": ""} ],
+"MyTask": [ {"Name": "settingName", "Required": true, "Type": "string", "List": [], "DefaultValue": ""} ],
 }
 ```
 
