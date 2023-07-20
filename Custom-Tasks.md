@@ -216,7 +216,7 @@ Entity[] entities = this.SelectEntities();
 
 The Entity class could be very useful when working with custom tasks that manipulate objects from a database or Web Services for example.
 
-## Shared memory
+## Shared Memory
 
 Tasks contains a Hashtable that can be used as a shared memory between them. 
 
