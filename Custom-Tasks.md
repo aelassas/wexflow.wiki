@@ -240,21 +240,53 @@ this.Hashtable.Remove("myKey");
 
 ## Designer
 
-To make your custom task MyTask appear in the dropdown of the designer, simply open the file C:\Wexflow\TasksNames.json and add "MyTask" in it as follows:
+To make your custom task MyTask appear in the available tasks in the designer, simply open the file `C:\Wexflow\TasksNames.json` and add `MyTask` in it as follows:
 
 ```js
 [
 ...
-"MyTask"
+{ "Name": "MyTask", "Description": "MyTask description"},
 ]
 ```
 
-You must also add the settings by opening the file C:\Wexflow\TasksSettings.json and adding your custom settings as follows:
+If you use the .NET Core version of Wexflow, you need to edit this file:
+
+* **Windows**: `C:\Wexflow-netcore\TasksNames.json`
+* **Linux**: `/opt/wexflow/Wexflow/TasksNames.json`
+* **macOS**: `/Applications/wexflow/Wexflow/TasksNames.json`
+
+You must also add the settings by opening the file `C:\Wexflow\TasksSettings.json` and adding your custom settings as follows:
 
 ```js
 {
 ...
-"MyTask": ["settingName"]
+"MyTask": [ {"settingName", "Required": true, "Type": "string", "List": [], "DefaultValue": ""} ],
+}
+```
+
+If you use the .NET Core version of Wexflow, you need to edit this file:
+
+* **Windows**: `C:\Wexflow-netcore\TasksSettings.json`
+* **Linux**: `/opt/wexflow/Wexflow/TasksSettings.json`
+* **macOS**: `/Applications/wexflow/Wexflow/TasksSettings.json`
+
+The available types are:
+
+* `string`
+* `int`
+* `bool`
+* `password`
+* `list`
+* `user`
+
+`user` type refers to registered users in Wexflow.
+
+If you choose `list` type, you have to set the available list options. Here is an example:
+
+```js
+{
+...
+"MyTask": [ {"Name": "protocol", "Required": true, "Type": "list", "List": ["ftp", "ftps", "sftp"], "DefaultValue": ""} ],
 }
 ```
 
@@ -264,7 +296,7 @@ That's it. MyTask will show up in the designer and when selected its settings wi
 
 To debug custom tasks, you can use [logging](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#logging).
 
-You can also clone Wexflow's repository and open Wexflow.sln in Visual Studio and follow these [guidelines](https://github.com/aelassas/Wexflow/wiki/Run-From-Code) to run Wexflow server from code. Then, you can create your custom task in the solution and debug it. To debug it you have to proceed as follows:
+You can also clone Wexflow's repository and open Wexflow.sln in Visual Studio and follow these [guidelines](https://github.com/aelassas/wexflow/wiki/Run-From-Source) to run Wexflow server from source code. Then, you can create your custom task in the solution and debug it. To debug it you have to proceed as follows:
 
 1. Create your custom task
 2. Reference your custom task in Wexflow.Server
