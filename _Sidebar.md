@@ -20,7 +20,7 @@
     3. [Logging](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#logging)
     4. [Files](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#files)
     5. [Entities](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#entities)
-    6. [Shared Memory](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#shared-Memory)
+    6. [Shared Memory](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#shared-memory)
     7. [Designer](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#designer)
     8. [Debugging](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#debugging)
 15. [Command Line Client](https://github.com/aelassas/wexflow/wiki/Command-Line-Client)
