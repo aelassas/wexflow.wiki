@@ -249,22 +249,3 @@ A user who has restricted rights has only access to the "Dashboard" page and the
 ### Profiles
 
 The "Profiles" page allows to assign workflows to users. Once the workflow assigned, the user can run it, modify it and delete it.
-
-### Installation
-
-To install the backend on a web server, simply copy the content of the folder "C:\Program Files\Wexflow\Backend\" in the web server. Then, configure the workflow server URI if you want to install the backend on another machine. Simply edit the configuration file "js/settings.js":
-
-```js
-window.Settings = (function () {
-    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
-    const port = 8000;
-
-    return {
-        Hostname: hostname,
-        Port: port,
-        Uri: "http://" + hostname + ":" + port + "/api/v1/"
-    };
-})();
-```
-
-Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the port if Wexflow is running on a port different from 8000.
