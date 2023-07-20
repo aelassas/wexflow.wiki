@@ -245,7 +245,7 @@ To make your custom task MyTask appear in the available tasks in the designer, s
 ```js
 [
 ...
-{ "Name": "MyTask", "Description": "MyTask description"},
+{ "Name": "MyTask", "Description": "MyTask description."},
 ]
 ```
 
