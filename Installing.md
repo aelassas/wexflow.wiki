@@ -46,6 +46,23 @@ You can choose from [7 persistence providers](https://github.com/aelassas/wexflo
 
 See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
 
+To install the backend on a web server, simply copy the content of the folder `C:\Program Files\Wexflow\Backend\` in the web server. If you want to install the backend on another machine, simply edit the configuration file `js/settings.js`:
+
+```js
+window.Settings = (function () {
+    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
+    const port = 8000;
+
+    return {
+        Hostname: hostname,
+        Port: port,
+        Uri: "http://" + hostname + ":" + port + "/api/v1/"
+    };
+})();
+```
+
+Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the port if Wexflow is running on a port different from 8000.
+
 # Windows (.NET Core)
 
 1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
@@ -126,6 +143,23 @@ sudo systemctl restart nginx.service
 That's it! the backend is installed and accessible from: http://\<hostname\>:8011
 
 The credentials are the same listed in Windows .NET section.
+
+If you want to install the backend on another machine, you’ll need to edit the configuration file `js/settings.js`:
+
+```js
+window.Settings = (function () {
+    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
+    const port = 8000;
+
+    return {
+        Hostname: hostname,
+        Port: port,
+        Uri: "http://" + hostname + ":" + port + "/api/v1/"
+    };
+})();
+```
+
+Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the port if Wexflow is running on a port different from 8000.
 
 If you want to use MongoDB [persistence provider](https://github.com/aelassas/wexflow/wiki/Persistence-Providers), you must update `/opt/wexflow/wexflow.service` as follows:
 
