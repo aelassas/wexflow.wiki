@@ -153,7 +153,7 @@ If you use the .NET Core version, you must copy them in:
 * **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
 * **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
 
-## Update Custom Tasks
+## Update
 
 If you want to update a custom task, copy paste the custom task and its references as stated in the documentation then restart Wexflow server:
 
