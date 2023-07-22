@@ -103,7 +103,7 @@ To load an entity within a task, you can do it as follows:
 this.Entities.Add(myEntity);
 ```
 
-Finally if you finished coding your custom task, compile the class library project and copy the assembly Wexflow.Tasks.MyTask.dll in C:\Program Files\Wexflow\ or in C:\Wexflow\Tasks\. The path of the folder C:\Wexflow\Tasks\ can be configured from tasksFolder setting in the configuration file C:\Wexflow\Wexflow.xml.
+Finally if you finished coding your custom task, compile the class library project and copy the assembly Wexflow.Tasks.MyTask.dll in `C:\Program Files\Wexflow\` or in `C:\Wexflow\Tasks\`. The path of the folder `C:\Wexflow\Tasks\` can be configured from tasksFolder setting in the configuration file C:\Wexflow\Wexflow.xml.
 
 Your custom task is then ready to be used as follows:
 
@@ -139,9 +139,19 @@ The workflow will then appear in the list of workflows in Wexflow Manager. You c
 
 If you use the .NET Core version of Wexflow, once you create your custom task Wexflow.Tasks.MyTask, place Wexflow.Tasks.MyTask.dll in:
 
-* **Windows**: `C:\Wexflow-netcore\Tasks`
-* **Linux**: `/opt/wexflow/Wexflow/Tasks`
-* **macOS**: `/Applications/wexflow/Wexflow/Tasks`
+* **Windows**: `C:\Wexflow-netcore\Tasks` or `.\Wexflow.Server`
+* **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
+* **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
+
+## Referenced Assemblies
+
+If your custom task has referenced assemblies, you must copy them in `C:\Program Files\Wexflow\` if you use the .NET version.
+
+If you use the .NET Core version, you must copy them in:
+
+* **Windows**: `C:\Wexflow-netcore\Tasks` or `.\Wexflow.Server`
+* **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
+* **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
 
 ## Logging
 
