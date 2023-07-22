@@ -13,6 +13,6 @@ To run Wexflow from source on Windows, proceed as follows:
   nuget restore Wexflow.sln
   ```
 - Open Wexflow.sln in Visual Studio.
-- Make sure that all the projects are set to **Debug Any CPU**
+- Make sure that all the projects are set to **Debug Any CPU**.
 - Debug the project Wexflow.Server to start Wexflow Server in debug mode.
 - Debug the project Wexflow.Clients.Manager to start Wexflow Manager in debug mode or open the backend and trigger your workflows from there.
