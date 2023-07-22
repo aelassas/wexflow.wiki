@@ -61,7 +61,7 @@ window.Settings = (function () {
 })();
 ```
 
-Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the port if Wexflow is running on a port different from 8000.
+Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the `port` if Wexflow is running on a port different from 8000.
 
 # Windows (.NET Core)
 
