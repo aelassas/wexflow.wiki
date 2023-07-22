@@ -21,7 +21,7 @@
     1. [General](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#general)
     2. [.NET Core](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#net-core)
     3. [Referenced Assemblies](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#referenced-assemblies)
-    4. [Update Custom Tasks](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#update-custom-tasks)
+    4. [Update](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#update)
     5. [Logging](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#logging)
     6. [Files](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#files)
     7. [Entities](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#entities)
