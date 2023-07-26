@@ -103,7 +103,9 @@ To load an entity within a task, you can do it as follows:
 this.Entities.Add(myEntity);
 ```
 
-Finally if you finished coding your custom task, compile the class library project and copy the assembly Wexflow.Tasks.MyTask.dll in `C:\Program Files\Wexflow\` or in `C:\Wexflow\Tasks\`. The path of the folder `C:\Wexflow\Tasks\` can be configured from tasksFolder setting in the configuration file C:\Wexflow\Wexflow.xml.
+Finally if you finished coding your custom task, compile the class library project and copy the assembly Wexflow.Tasks.MyTask.dll in `C:\Program Files\Wexflow\` or in `C:\Wexflow\Tasks\` if you use the .NET version. The path of the folder `C:\Wexflow\Tasks\` can be configured from tasksFolder setting in the configuration file C:\Wexflow\Wexflow.xml. If you use the .NET Core version, check out the next section.
+
+The custom task namespace and filename must start with **Wexflow.Tasks**.
 
 Your custom task is then ready to be used as follows:
 
