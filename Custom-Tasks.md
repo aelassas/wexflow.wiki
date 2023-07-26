@@ -159,7 +159,7 @@ If you want to update a custom task, copy paste the custom task and its referenc
 
 * **.NET**: Restart Wexflow Windows Service
 * **.NET Core**:
-  * **Windows**: `./run.bat`
+  * **Windows**: `.\run.bat`
   * **Linux**: `sudo systemctl restart wexflow`
   * **macOS**: `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
 
