@@ -113,22 +113,17 @@ Add the following configuration:
 
 ```
 server {
+    listen 8011;
     root /opt/wexflow/Backend;
-    listen 8011 default_server;
-    listen [::]:8011 default_server;
-    server_name _;
+    index index.html;
 
     access_log /var/log/nginx/wexflow.access.log;
     error_log /var/log/nginx/wexflow.error.log;
 
-    index index.html;
-
     location / {
-      try_files $uri /index.html =404;
-    }
-
-    location ~ .(static)/(js|css|media)/(.+)$ {
-      try_files $uri $uri/ /$1/$2/$3;
+        # First attempt to serve request as file, then as directory,
+        # then as index.html, then fall back to displaying a 404.
+        try_files $uri $uri/ /index.html =404;
     }
 }
 ```
