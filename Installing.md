@@ -6,7 +6,7 @@ This section shows how to install the .NET version on Windows, and how to instal
 
 1. Install [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)
 1. Download the latest release of Wexflow
-2. Right click on the installer, click on properties, check **unblock** then click OK.
+2. Right click on the installer, click on properties, check **Unblock** then click OK.
 3. Launch the installer and follow the instructions
 
 After Wexflow is installed a Windows Service named Wexflow is installed and starts automatically.
