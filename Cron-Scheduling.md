@@ -79,6 +79,15 @@ Here are some examples:
 0 15 10 ? * 6#3	         Fire at 10:15am on the third Friday of every month.
 0 0 12 1/5 * ?	         Fire at 12pm (noon) every 5 days every month, starting on the first day of the month.
 0 11 11 11 11 ?	         Fire every November 11th at 11:11am.
+0 0 * ? * * *            Fire  the top of every hour of every day.
+*/10 * * * * ?           Fire every ten seconds.
+0 0 8-10 * * ? 2020      Fire at 8, 9 and 10 o'clock of every day during the year 2020.
+0 0 6,19 ? * *           Fire at 6:00 AM and 7:00 PM every day.
+0 0/30 8-10 ? * *        Fire at 8:00, 8:30, 9:00, 9:30, 10:00 and 10:30 every day.
+0 0 9-17 * * MON-FRI     Fire on the hour nine-to-five weekdays.
+0 0 0 25 12 ?            Fire at every Christmas Day at midnight, no matter what day of the week it is.
+0 15 10 ? * 6L 2022-2025 Fire at 10:15 AM on every Friday of every month during the years 2022, 2023, 2024 and 2025.
+0 30 11 ? * 6#2          Fire at 11:30 AM on the second Friday of every month.
 ```
 Pay attention to the effects of ‘?’ and ‘*’ in the day-of-week and day-of-month fields!
 
