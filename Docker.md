@@ -7,7 +7,7 @@ unzip wexflow-linux-netcore.zip
 ```
 The folder **./wexflow/** will be created on your current folder.
 
-* Download [Dockerfile and docker-compose.yml](https://github.com/aelassas/wexflow/tree/main/src/docker) files and copy them on your current folder.
+* Download [Dockerfile and docker-compose.yml](https://github.com/aelassas/wexflow/tree/main/src/docker) files and copy them on your current folder (next to wexflow folder).
 * Run the following command on your current folder:
 ```bash
 sudo docker compose up
