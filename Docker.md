@@ -19,6 +19,8 @@ The folder **./wexflow/** will be created on your current folder.
 docker compose up
 ```
 
+The folder **./wexflow/** will be mounted during the compose at runtime so you can have access to **./wexflow/Wexflow** configuration folder and add custom tasks and their references at runtime, access log files and change the configuration if you want.
+
 That's it Wexflow will start and the backend will be accessible from: http://localhost:8011/
 
 If you have already deployed Wexflow image and want to upgrade to another version, run the following commands to make sure you get all features updated:
