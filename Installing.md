@@ -66,7 +66,7 @@ Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server
 
 # Windows (.NET Core)
 
-1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+1. Download and install [ASP.NET Core 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
 3. Double-click on "install.bat" to install the configuration files of Wexflow
 
@@ -204,7 +204,7 @@ That's it. Wexflow is updated.
 
 # macOS (.NET Core)
 
-1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+1. Download and install [ASP.NET Core 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
 
 That's it. You can run Wexflow as follows:
