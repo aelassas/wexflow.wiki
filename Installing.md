@@ -78,7 +78,7 @@ The credentials are the same listed in Windows .NET section.
 
 # Linux (.NET Core)
 
-1. Download and install [ASP.NET Core 7.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+1. Download and install [ASP.NET Core 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 3. Add permissions:
 
