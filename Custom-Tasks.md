@@ -166,7 +166,7 @@ If you want to update a custom task, copy paste the custom task and its referenc
   * **macOS**: `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
 
 ## Suspend/Resume
-For .NET Core, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne()` in your custom task. Here is an example:
+For .NET Core, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne();` in your custom task. Here is an example:
 
 ```cs
 using System.Threading;
