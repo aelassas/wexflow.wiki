@@ -165,6 +165,43 @@ If you want to update a custom task, copy paste the custom task and its referenc
   * **Linux**: `sudo systemctl restart wexflow`
   * **macOS**: `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
 
+## Suspend/Resume
+For .NET Core, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne()` in your custom task. Here is an example:
+
+```cs
+using System.Threading;
+using System.Xml.Linq;
+using Wexflow.Core;
+
+namespace Wexflow.Tasks.MyTask
+{
+    public class MyTask : Task
+    {
+        public MyTask(XElement xe, Workflow wf) : base(xe, wf)
+        {
+            // Task settings goes here
+        }
+
+        public override TaskStatus Run()
+        {
+            try
+            {
+                foreach(var file in SelectFiles())
+                {
+                    // process file...
+                    WaitOne();
+                }
+
+                return new TaskStatus(Status.Success);
+            }
+            catch (ThreadAbortException)
+            {
+                throw;
+            }
+        }
+    }
+}
+```
 ## Logging
 
 The following methods are available from the Task class for logging:
