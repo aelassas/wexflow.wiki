@@ -349,7 +349,7 @@ If you choose `list` type, you have to set the available list options. Here is a
 }
 ```
 
-That's it. MyTask will show up in the designer and when selected its settings will show up too.
+That's it. MyTask will show up in the designer and when selected its settings will show up as well.
 
 ## Debugging
 
