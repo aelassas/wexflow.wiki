@@ -26,6 +26,7 @@ Wexflow automates the process of organizing, storing, manipulating files, provid
 * Multiple Language support
 * RESTful API
 * Extensible
+* Supported Platforms: macOS, Linux, Windows, Docker
 
 <!--
 Here are some real life use cases:
