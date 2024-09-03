@@ -1,3 +1,9 @@
+Local variables and global variables values are set before the workflow is started.
+
+With REST variables, you can set values at runtime when you start a workflow.
+
+REST variables cannot be set from the dashboard at the moment. You need to use Wexflow API from your application or through Swagger: http://localhost:8000/
+
 To send variables when starting a workflow, use the following endpoint:
 
 **POST** http://localhost:8000/api/v1/start-with-variables
