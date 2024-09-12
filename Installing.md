@@ -140,6 +140,66 @@ That's it! the backend is installed and accessible from: http://\<hostname\>:801
 
 The credentials are the same listed in Windows .NET section.
 
+If you want to use Apache instead of NGINX, install apache2:
+
+```bash
+sudo apt update
+sudo apt install apache2
+```
+
+Create a new site:
+```bash
+sudo nano /etc/apache2/sites-enabled/wexflow.conf
+```
+
+With the following content:
+```
+Listen 8011
+<VirtualHost *:8011>
+ # The ServerName directive sets the request scheme, hostname and port that
+ # the server uses to identify itself. This is used when creating
+ # redirection URLs. In the context of virtual hosts, the ServerName
+ # specifies what hostname must appear in the request's Host: header to
+ # match this virtual host. For the default virtual host (this file) this
+ # value is not decisive as it is used as a last resort host regardless.
+ # However, you must set it for any further virtual host explicitly.
+ #ServerName www.example.com
+
+ ServerAdmin webmaster@localhost
+ DocumentRoot /opt/wexflow/Backend
+
+ <Directory "/opt/wexflow/Backend">
+   DirectoryIndex index.html
+   AllowOverride All
+   Require all granted
+ </Directory>
+
+ # Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
+ # error, crit, alert, emerg.
+ # It is also possible to configure the loglevel for particular
+ # modules, e.g.
+ #LogLevel info ssl:warn
+
+ ErrorLog ${APACHE_LOG_DIR}/error.log
+ CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+ # For most configuration files from conf-available/, which are
+ # enabled or disabled at a global level, it is possible to
+ # include a line for only one particular virtual host. For example the
+ # following line enables the CGI configuration for this host only
+ # after it has been globally disabled with "a2disconf".
+ #Include conf-available/serve-cgi-bin.conf
+</VirtualHost>
+
+# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
+```
+
+Enable the new site and reload apache2:
+```bash
+sudo a2ensite wexflow.conf
+sudo systemctl reload apache2
+```
+
 If you want to install the backend on another machine, you’ll need to edit the configuration file `js/settings.js`:
 
 ```js
