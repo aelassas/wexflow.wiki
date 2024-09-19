@@ -17,7 +17,8 @@
     <!-- You can add as many selecteFiles as you want.-->
     <!-- Output file name pattern. Variables: $fileName|$fileNameWithoutExtension. Example: $fileNameWithoutExtension.png -->
     <Setting name="outputFilePattern" value="$string" />
-    <!-- Output format. Possible values: Bmp|Emf|Exif|Gif|Icon|Jpeg|Png|Tiff|Wmf. Example: Png-->
+    <!-- Output format. Possible values (.NET): Bmp|Emf|Exif|Gif|Icon|Jpeg|Png|Tiff|Wmf. Example: Png-->
+    <!-- Output format. Possible values (.NET Core): Bmp|Gif|Icon|Jpeg|Png. Example: Png-->
     <Setting name="outputFormat" value="Bmp|Emf|Exif|Gif|Icon|Jpeg|Png|Tiff|Wmf" />
 
     <!-- Optional. Samba computer name. -->
