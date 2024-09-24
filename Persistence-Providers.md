@@ -1,4 +1,4 @@
-Wexflow ships with 7 persistence providers. You can choose from the following options:
+Wexflow ships with 6 persistence providers. You can choose from the following options:
 
 * SQLite (Default)
 * MongoDB
@@ -6,7 +6,6 @@ Wexflow ships with 7 persistence providers. You can choose from the following op
 * PostgreSQL
 * MySQL
 * LiteDB
-* Oracle
 
 If you want to change the persistence provider, you'll need to update `dbType` and `connectionString` settings in [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) configuration file.
 
