@@ -32,4 +32,8 @@
     12. [Debugging](https://github.com/aelassas/wexflow/wiki/Custom-Tasks#debugging)
 16. [Command Line Client](https://github.com/aelassas/wexflow/wiki/Command-Line-Client)
 17. [RESTful API](https://github.com/aelassas/wexflow/wiki/RESTful-API)
+    1. [API](https://github.com/aelassas/wexflow/wiki/RESTful-API)
+    2. [C# client](https://github.com/aelassas/wexflow/wiki/C%23-Client)
+    3. [PHP client](https://github.com/aelassas/wexflow/wiki/PHP-client)
+
 18. [Run from Source](https://github.com/aelassas/wexflow/wiki/Run-From-Source)
