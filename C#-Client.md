@@ -1,3 +1,4 @@
+Here is a sample C# client:
 ```csharp
 using Newtonsoft.Json;
 using System;
