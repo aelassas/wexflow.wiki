@@ -246,6 +246,8 @@ These tasks can be used within flowchart workflows to perform specific jobs.
 
 - [FileExists](https://github.com/aelassas/wexflow/wiki/FileExists): This is a flowchart task that checks whether a given file exists on a file system or not.
 - [FileMatch](https://github.com/aelassas/wexflow/wiki/FileMatch): This is a flowchart task that checks whether a file exists or not in a directory by using a regex pattern.
+- [FileNotExist](https://github.com/aelassas/wexflow/wiki/FileNotExist): This is a flowchart task that checks whether a given file does not exist on a file system.
+- [FileNotMatch](https://github.com/aelassas/wexflow/wiki/FileNotMatch): This is a flowchart task that checks whether a file does not exist in a directory by using a regex pattern.
 - [Now](https://github.com/aelassas/wexflow/wiki/Now): This is a flowchart task that retrieves the current date in the specified format. This task is designed to be used in a Switch flowchart node.
 - [Ping](https://github.com/aelassas/wexflow/wiki/Ping): This is a flowchart task that checks whether a server responds to a ping request or not.
 - [EnvironmentVariable](https://github.com/aelassas/wexflow/wiki/EnvironmentVariable): This is a flowchart task that retrieves the value of an environment variable.
