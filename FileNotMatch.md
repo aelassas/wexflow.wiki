@@ -40,8 +40,7 @@ Here is a sample workflow:
     <Task id="1" name="Wait" description="Wait 3 seconds" enabled="true">
       <Setting name="duration" value="00:00:03" />
     </Task>
-    <Task id="2" name="FileNotMatch" description="Check if file-not-exist.txt does not exist"
-      enabled="true">
+    <Task id="2" name="FileNotMatch" description="Check if file-not-match.txt does not exist" enabled="true">
       <Setting name="dir" value="C:\WexflowTesting\" />
       <Setting name="pattern" value="file-not-match.txt" />
     </Task>
