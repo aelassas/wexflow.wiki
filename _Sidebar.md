@@ -54,6 +54,7 @@
 10. [Local Variables](https://github.com/aelassas/wexflow/wiki/Local-Variables)
 11. [Global Variables](https://github.com/aelassas/wexflow/wiki/Global-Variables)
 12. [REST Variables](https://github.com/aelassas/wexflow/wiki/REST-Variables)
+12. [Functions](https://github.com/aelassas/wexflow/wiki/Functions)
 13. [Cron Scheduling](https://github.com/aelassas/wexflow/wiki/Cron-Scheduling)
 14. [Logging](https://github.com/aelassas/wexflow/wiki/Logging)
 15. [Custom Tasks](https://github.com/aelassas/wexflow/wiki/Custom-Tasks)
