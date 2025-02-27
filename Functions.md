@@ -1,3 +1,5 @@
+> This feature will be available starting from version 8.6
+
 You can use the following functions in your workflow:
 * $DateTime(): returns the current Unix timestamp in milliseconds
 * $Guid(): returns a Guid
