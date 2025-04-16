@@ -1,8 +1,6 @@
-> This feature will be available starting from version 8.6
-
 You can use the following functions in your workflow:
-* $DateTime(): returns the current Unix timestamp in milliseconds
-* $Guid(): returns a new Guid
+* `$DateTime()`: returns the current Unix timestamp in milliseconds
+* `$Guid()`: returns a new Guid
 
 You can place these functions wherever you want in your workflow, in your local variables or in task settings.
 
