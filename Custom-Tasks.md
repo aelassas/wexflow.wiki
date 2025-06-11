@@ -279,22 +279,22 @@ The Entity class could be very useful when working with custom tasks that manipu
 
 Tasks contains a Hashtable that can be used as a shared memory between them. 
 
-To add an object to the Hashtable, simply proceed as follows:
+To add an object to the SharedMemory, simply proceed as follows:
 
 ```cs
-this.Hashtable.Add("myKey", myObject);
+this.SharedMemory.Add("myKey", myObject);
 ```
 
-To retrieve an object from the Hashtable, simply proceed as follows:
+To retrieve an object from the SharedMemory, simply proceed as follows:
 
 ```cs
-var myObject = this.Hashtable["myKey"];
+var myObject = this.SharedMemory["myKey"];
 ```
 
-To remove an object from the Hashtable, simply proceed as follows:
+To remove an object from the SharedMemory, simply proceed as follows:
 
 ```cs
-this.Hashtable.Remove("myKey");
+this.SharedMemory.Remove("myKey");
 ```
 
 ## Designer
