@@ -24,7 +24,7 @@ The default password of the user admin is wexflow2018. You can change it from th
 
 You can access Swagger UI from: http://localhost:8000
 
-Some api routes are not listed here like those for jobs, check Swagger UI for full list.
+Some api routes may not listed here, check Swagger UI for full list.
 
 ## Dashboard
 **GET** http://localhost:8000/api/v1/status-count
@@ -50,6 +50,35 @@ Returns entry min date.
 **GET** http://localhost:8000/api/v1/entry-status-date-max
 <br>
 Returns entry max date.
+
+**GET** http://localhost:8000/api/v1/entry?w={workflowId}&i={jobId}
+<br>
+Returns workflow job entry. If jobId is not specified, it returns the latest job entry of the workflow.
+
+Here is a sample response:
+```json
+{
+  "Id": "2",
+  "WorkflowId": 43,
+  "Name": "Workflow_ExecutionGraph",
+  "LaunchType": 1,
+  "Description": "Workflow_ExecutionGraph",
+  "Status": 1,
+  "StatusDate": "19-06-2025 18:23:54"
+}
+```
+
+Here are job statuses:
+| Status | Integer Value |
+|-------------|----------------|
+| Pending     | 0              |
+| Running     | 1              |
+| Done(success) | 2            |
+| Failed      | 3              |
+| Warning     | 4              |
+| Disabled    | 5              |
+| Stopped     | 6              |
+| Rejected    | 7              |
 
 
 ## Manager
@@ -139,6 +168,40 @@ Approves a workflow.
 <br>
 Disapproves a workflow.
 
+**GET** http://localhost:8000/api/v1/job?w={workflowId}&i={jobId}
+<br>
+Returns currently running workflow job. When job finishes, it gets removed from jobs queue which will result in an empty response but if it is the latest job it will always return the latest job status even if the job ended.
+
+Here is a sample response:
+```json
+{
+  "DbId": "16",
+  "Id": 43,
+  "InstanceId": "7d3e39df-2023-445f-9206-dfd8a4ab0a78",
+  "Name": "Workflow_ExecutionGraph",
+  "FilePath": null,
+  "LaunchType": 1,
+  "IsEnabled": true,
+  "IsApproval": false,
+  "EnableParallelJobs": true,
+  "IsWaitingForApproval": false,
+  "Description": "Workflow_ExecutionGraph",
+  "IsRunning": true,
+  "IsPaused": false,
+  "Period": "00.00:00:00",
+  "CronExpression": null,
+  "IsExecutionGraphEmpty": false,
+  "LocalVariables": [],
+  "StartedOn": "19-06-2025 18:23:54",
+  "RetryCount": 0,
+  "RetryTimeout": 1500,
+  "Status": "Running"
+}
+```
+
+**GET** http://localhost:8000/api/v1/jobs?w={workflowId}
+<br>
+Returns currently running workflow jobs.
 
 ## Designer
 **GET** http://localhost:8000/api/v1/tasks/{id}
