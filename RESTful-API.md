@@ -24,7 +24,7 @@ The default password of the user admin is wexflow2018. You can change it from th
 
 You can access Swagger UI from: http://localhost:8000
 
-Some api routes may not listed here, check Swagger UI for full list.
+Some api routes may not be listed here, check Swagger UI for full list.
 
 ## Dashboard
 **GET** http://localhost:8000/api/v1/status-count
