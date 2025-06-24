@@ -10,23 +10,32 @@ Wexflow is an open source and cross-platform workflow engine and automation plat
 
 Wexflow automates the process of organizing, storing, manipulating files, provides more than 100+ activities, and allows custom integration with other solutions through custom activities and Wexflow API.
 
-### Features
+## Features
 
+### ⚙️ Workflow Engine
 * Cross-platform workflow server
-* Powerful backend
-* HTML5 designer
-* Native Android App
-* Sequential workflows
-* Flowchart workflows
-* Approval workflows
-* 100+ activities
-* Cron scheduling
-* Extensive logging
-* Real-time stats
-* Multiple Language support
-* RESTful API
-* Extensible
-* Supported Platforms: macOS, Linux, Windows, Docker
+* Supports sequential, flowchart, and approval workflows
+* Cron-based scheduling
+* 100+ built-in activities
+* 6+ database engines supported
+* Extensible architecture for custom activities
+
+### 🖥️ UI & Visualization
+* Powerful web dashboard
+* Visual workflow designer with drag & drop interface
+* Real-time workflow statistics and monitoring
+* Extensive logging for transparency and debugging
+
+### 📱 Multi-Platform Support
+* Native Android app
+* Responsive web interface
+
+### 🌍 Internationalization & APIs
+* Multiple language support (English, French, Danish)
+* RESTful API for integration with external systems
+
+### 💻 Deployment & Compatibility
+* Runs on macOS, Linux, Windows, and Docker
 
 <!--
 Here are some real life use cases:
