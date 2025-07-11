@@ -23,7 +23,7 @@ Here is a sample PHP client:
                     CURLOPT_HTTPHEADER => array(
                         "Content-Type: application/json",
                         "Content-Length: 0",
-                        "Authorization: Basic ".base64_encode("admin".":".md5("wexflow2018"))
+                        "Authorization: Basic ".base64_encode("admin".":".hash("sha256", "wexflow2018"))
                     ),
                     ));
 
