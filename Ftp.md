@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Tasks>
   <!--
@@ -51,3 +52,4 @@
     <Setting name="smbPassword" value="$string" />
   </Task>
 </Tasks>
+```
