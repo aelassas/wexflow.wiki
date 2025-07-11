@@ -2,25 +2,25 @@ Wexflow Server is a standalone language-agnostic solution that can be integrated
 
 Basic access authentication is used for all API methods. Thus, Authorization header must be set in every API call.
 
-Passwords must be hashed using the MD5 algorithm. Starting from version 9.1, Wexflow will use SHA256 to hash passwords for improved security.
+Passwords must be hashed using the SHA256 algorithm. SHA256 is used for improved security.
 
 Here is a sample Authorization header for the user admin:
 
 ```
-Authorization Basic YWRtaW46ZWUwNWVhYWJhN2I3NmYxNmUyODVkOTgzZDYwNWM5YmY=
+Authorization Basic YWRtaW46MTdlNTc5OWRiODU4YzYyYmRhZTRhNmMwYmNkNzBiMGQzZTBlMDc2ODAyOTAyMmFhYWE1YmEzYTdhNmFjOTE1OA==
 ```
 
-which corresponds to username:md5(password) base64 encoded:
+which corresponds to `username:sha256(password)` base64 encoded:
 
 ```
-Basic base64(admin:ee05eaaba7b76f16e285d983d605c9bf)
+Basic base64(admin:17e5799db858c62bdae4a6c0bcd70b0d3e0e0768029022aaaa5ba3a7a6ac9158)
 ```
 
 ```
-Basic base64(admin:md5(wexflow2018))
+Basic base64(admin:sha256(wexflow2018))
 ```
 
-The default password of the user admin is wexflow2018. You can change it from the admin panel.
+The default password of the user admin is `wexflow2018`. You can change it from the admin panel.
 
 You can access Swagger UI from: http://localhost:8000
 
