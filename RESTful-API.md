@@ -4,7 +4,7 @@ Basic access authentication is used for all API methods. Thus, Authorization hea
 
 Passwords must be hashed using the SHA256 algorithm. SHA256 is used for improved security.
 
-Here is a sample Authorization header for the user admin:
+Here is a sample Authorization header for the user `admin`:
 
 ```
 Authorization Basic YWRtaW46MTdlNTc5OWRiODU4YzYyYmRhZTRhNmMwYmNkNzBiMGQzZTBlMDc2ODAyOTAyMmFhYWE1YmEzYTdhNmFjOTE1OA==
