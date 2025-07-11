@@ -26,6 +26,11 @@ You can access Swagger UI from: http://localhost:8000/
 
 Some api routes may not be listed here, check Swagger UI for full list.
 
+Here are some client samples:
+* [C# client](https://github.com/aelassas/wexflow/wiki/C%23-Client)
+* [JavaScript client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)
+* [PHP client](https://github.com/aelassas/wexflow/wiki/PHP-client)
+
 ## Dashboard
 **GET** http://localhost:8000/api/v1/status-count
 <br>
