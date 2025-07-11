@@ -2,7 +2,7 @@ Wexflow Server is a standalone language-agnostic solution that can be integrated
 
 Basic access authentication is used for all API methods. Thus, Authorization header must be set in every API call.
 
-Passwords must be hashed using the MD5 algorithm..
+Passwords must be hashed using the MD5 algorithm. Starting from version 9.1, Wexflow will use SHA256 to hash passwords for improved security.
 
 Here is a sample Authorization header for the user admin:
 
