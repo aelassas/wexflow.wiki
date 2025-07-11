@@ -20,9 +20,9 @@ Basic base64(admin:17e5799db858c62bdae4a6c0bcd70b0d3e0e0768029022aaaa5ba3a7a6ac9
 Basic base64(admin:sha256(wexflow2018))
 ```
 
-The default password of the user admin is `wexflow2018`. You can change it from the admin panel.
+The default password of the user `admin` is `wexflow2018`. You can change it from the admin panel.
 
-You can access Swagger UI from: http://localhost:8000
+You can access Swagger UI from: http://localhost:8000/
 
 Some api routes may not be listed here, check Swagger UI for full list.
 
