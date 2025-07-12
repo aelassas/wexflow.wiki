@@ -21,6 +21,22 @@ To generate a self-signed certificate for development:
 
 You can test with the following endpoint: https://localhost:8000/api/v1/hello
 
+# Backend
+
+Update Wexflow Service Uri in `Backend/js/settings.js` as follows:
+```js
+window.Settings = (function () {
+    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
+    const port = 8000;
+
+    return {
+        Hostname: hostname,
+        Port: port,
+        Uri: "https://" + hostname + ":" + port + "/api/v1/"
+    };
+})();
+```
+
 # Console App (.NET 9.0+)
 
 ## Prerequisites
