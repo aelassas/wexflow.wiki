@@ -59,15 +59,8 @@ openssl pkcs12 -export -out "$PFX" -inkey "$KEY" -in "$CRT" -password pass:"$PAS
 
 - **Self-signed certificate warning:**  
   If you're using a self-signed certificate, browsers will show a security warning unless the certificate is explicitly trusted on your system.  
-  - On Windows, install the `.crt` in **Trusted Root Certification Authorities (Local Computer)**.
-  - On macOS and Linux, you may need to import it into your system trust store.
 
-- **Thumbprint format:**  
-  When using a certificate thumbprint in the `netsh` command:
-  - Remove **all spaces**
-  - It is **case-insensitive**, but typically written in lowercase
-
-## Windows
+## Wexflow Server (Windows)
 Edit `.\Wexflow.Server\appsettings.json`:
 ```json
 {
@@ -79,7 +72,7 @@ Edit `.\Wexflow.Server\appsettings.json`:
 
 Then restart the server.
 
-## Linux
+## Wexflow Server (Linux)
 Place your PXF in `/opt/wexflow/Wexflow/wexflow.pfx`.
 
 Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
@@ -95,7 +88,7 @@ Open Terminal and run the following command to restart `wexflow` service:
 sudo systemctl restart wexflow
 ```
 
-## macOS
+## Wexflow Server (macOS)
 Place your PFX in `/Applications/wexflow/Wexflow/wexflow.pfx`.
 
 Edit `/Applications/Wexflow/Wexflow.Server/appsettings.json`:
