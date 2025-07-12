@@ -25,7 +25,6 @@ try {
     headers: {
       'Authorization': autHeader,
       'Content-Type': 'application/json',
-      'Content-Length': '0',
     }
   })
   if (!res.ok) {
