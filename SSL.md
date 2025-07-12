@@ -109,7 +109,7 @@ dotnet Wexflow.Server.dll
 
 ## Enable HTTPS for Wexflow Windows Service
 
-1. Set `HTTPS` option to true in `C:\Program Files\Wexflow\Wexflow.Server.exe.config`
+1. Set `HTTPS` option to `true` in `C:\Program Files\Wexflow\Wexflow.Server.exe.config`
 
 2. Restart Wexflow Windows Service
 
