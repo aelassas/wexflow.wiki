@@ -5,7 +5,7 @@ SSL support is available in Wexflow starting from version 9.2. You can enable it
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
 
 ## Windows Service (.NET 4.8)
-You can install Wexflow as a Windows Service using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest) (.NET 4.8)
+You can install Wexflow as a Windows Service using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-x64.exe (64-bit)
 * wexflow-x.x-windows-x86.exe (32-bit)
 
