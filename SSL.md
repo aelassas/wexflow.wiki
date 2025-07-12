@@ -12,7 +12,7 @@ Install Wexflow as a cross-platform console app on Windows, Linux, or macOS:
 * wexflow-x.x-linux-netcore.zip
 * wexflow-x.x-macos-netcore.zip
 
-## Dev
+# Dev
 
 To generate a self-signed certificate for development:
 
