@@ -47,6 +47,8 @@ Otherwise:
 * Linux: `/opt/wexflow/Backend/js/settings.js`
 * macOS: `/Applications/wexflow/Backend/js/settings.js`
 
+You need to install the backend on a web server (IIS for Windows, NGINX or APACHE for Linux) to use https.
+
 # Console App (.NET 9.0+)
 
 ## Prerequisites
