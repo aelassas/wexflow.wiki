@@ -1,13 +1,16 @@
 You can enable SSL for Wexflow server for both Windows Service (.NET 4.8) and the Console App (.NET 9.0+). This feature will be available in Wexflow 9.2 and above.
 
 # Installation Options
+
+You can find detailed instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
+
 ## Windows Service (.NET 4.8)
-You can install Wexflow as a Windows Service using one of the following installers (.NET 4.8)
+You can install Wexflow as a Windows Service using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest) (.NET 4.8)
 * wexflow-x.x-windows-x64.exe (64-bit)
 * wexflow-x.x-windows-x86.exe (32-bit)
 
 ## Console App (.NET 9.0+)
-You can install Wexflow as a cross-platform console app on Windows, Linux, or macOS:
+You can install Wexflow as a cross-platform console app on Windows, Linux, or macOS using one of the following [packages](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-netcore.zip
 * wexflow-x.x-linux-netcore.zip
 * wexflow-x.x-macos-netcore.zip
