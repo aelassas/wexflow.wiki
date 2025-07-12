@@ -103,9 +103,12 @@ dotnet Wexflow.Server.dll
 
 ## Install the certificate
 
+- Open the **MMC** console (`Win + R`, then type `mmc`)
 - Install `wexflow.crt` in **Trusted Root Certification Authorities** (Local Computer)  
-- Install `wexflow.pfx` in **Personal** store (Local Computer)  
-- Get the thumbprint of `wexflow.pfx`
+- Install `wexflow.pfx` in **Personal** store (Local Computer)
+- Locate your SSL certificate, double-click it
+- Go to the **Details** tab, find **Thumbprint**
+- Copy the thumbprint and **remove all spaces**
 
 ## Get private key path
 ```powershell
