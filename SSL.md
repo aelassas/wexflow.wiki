@@ -12,9 +12,7 @@ Install Wexflow as a cross-platform console app on Windows, Linux, or macOS:
 * wexflow-x.x-linux-netcore.zip
 * wexflow-x.x-macos-netcore.zip
 
-This section describes how to enable SSL on both the Windows Service version (.NET 4.8) and the Console App version (.NET 9.0+).
-
-# .NET 9.0+
+# Console App (.NET 9.0+)
 
 ## Prerequisites
 
@@ -95,7 +93,7 @@ cd /Applications/wexflow/Wexflow.Server
 dotnet Wexflow.Server.dll
 ```
 
-# .NET 4.8
+# Windows Service (.NET 4.8)
 
 ## Enable HTTPS for Wexflow Windows Service
 
