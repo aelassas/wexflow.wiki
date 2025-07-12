@@ -1,8 +1,99 @@
-// TODO intro
+You can enable SSL for Wexflow server for both Windows Service (.NET 4.8) and the Console App (.NET 9.0+). This feature will be available in Wexflow 9.2 and above.
+
+# Installation Options
+## Windows Service (.NET 4.8)
+Install Wexflow as a Windows Service using one of the following installers (.NET 4.8)
+* wexflow-x.x-windows-x64.exe (64-bit)
+* wexflow-x.x-windows-x86.exe (32-bit)
+
+## Console App (.NET 9.0+)
+Install Wexflow as a cross-platform console app on Windows, Linux, or macOS:
+* wexflow-x.x-windows-netcore.zip
+* wexflow-x.x-linux-netcore.zip
+* wexflow-x.x-macos-netcore.zip
+
+This section describes how to enable SSL on both the Windows Service version (.NET 4.8) and the Console App version (.NET 9.0+).
 
 # .NET 9.0+
 
-// TODO
+## Prerequisites
+
+Generate `.pfx` certificate file. 
+
+### Windows
+1. Install [Win64 OpenSSL](https://slproweb.com/products/Win32OpenSSL.html)
+2. Add `C:\Program Files\OpenSSL-Win64\bin` to your `Path` environment variable
+3. Open a PowerShell and run the following command to export your certificate to PFX:
+```powershell
+$KEY = "C:\Wexflow-netcore\wexflow.key"
+$CRT = "C:\Wexflow-netcore\wexflow.crt"
+$PFX = "C:\Wexflow-netcore\wexflow.pfx"
+$PASSWORD = "wexflow2018"
+openssl pkcs12 -export -out $PFX -inkey $KEY -in $CRT -password pass:$PASSWORD
+```
+
+### Linux
+```bash
+KEY="/opt/wexflow/Wexflow/wexflow.key"
+CRT="/opt/wexflow/Wexflow/wexflow.crt"
+PFX="/opt/wexflow/Wexflow/wexflow.pfx"
+PASSWORD="wexflow2018"
+openssl pkcs12 -export -out "$PFX" -inkey "$KEY" -in "$CRT" -password pass:"$PASSWORD"
+```
+
+### macOS
+```bash
+KEY="/Applications/wexflow/Wexflow/wexflow.key"
+CRT="/Applications/wexflow/Wexflow/wexflow.crt"
+PFX="/Applications/wexflow/Wexflow/wexflow.pfx"
+PASSWORD="wexflow2018"
+openssl pkcs12 -export -out "$PFX" -inkey "$KEY" -in "$CRT" -password pass:"$PASSWORD"
+```
+
+## Windows
+Edit `.\Wexflow.Server\appsettings.json`:
+```json
+{
+  "HTTPS": true,
+  "PfxFile": "C:\\Wexflow-netcore\\wexflow.pfx",
+  "PfxPassword": "wexflow2018"
+}
+```
+
+Then restart the server.
+
+## Linux
+Edit `/opt/wexflow/Wexflow/wexflow.pfx`.
+
+Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
+```json
+{
+  "HTTPS": true,
+  "PfxFile": "/opt/wexflow/Wexflow/wexflow.pfx",
+  "PfxPassword": "wexflow2018"
+}
+```
+Then restart `wexflow` service:
+```bash
+sudo systemctl restart wexflow
+```
+
+## macOS
+Place your PXF in `/Applications/wexflow/Wexflow/wexflow.pfx`.
+
+Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
+```json
+{
+  "HTTPS": true,
+  "PfxFile": "/Applications/wexflow/Wexflow/wexflow.pfx",
+  "PfxPassword": "wexflow2018"
+}
+```
+Then restart Wexflow:
+```bash
+cd /Applications/wexflow/Wexflow.Server
+dotnet Wexflow.Server.dll
+```
 
 # .NET 4.8
 
