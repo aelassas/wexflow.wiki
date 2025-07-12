@@ -19,6 +19,8 @@ To generate a self-signed certificate for development:
 - On **Windows**, use the [ssl.ps1](https://github.com/aelassas/wexflow/blob/main/src/netcore/Wexflow.Server/ssl.ps1) script  
 - On **Linux**, use the [ssl.sh](https://github.com/aelassas/wexflow/blob/main/src/netcore/Wexflow.Server/ssl.sh) script
 
+You can test with the following endpoint: https://localhost:8000/api/v1/hello
+
 # Console App (.NET 9.0+)
 
 ## Prerequisites
