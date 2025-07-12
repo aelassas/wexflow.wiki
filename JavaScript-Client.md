@@ -20,12 +20,9 @@ async function getAuthHeader(user, pass) {
 
 try {
   const autHeader = await getAuthHeader(username, password)
-  const res = await fetch(`http://localhost:8000/api/v1/start?w=${workflowId}`, {
+  const res = await fetch(`https://localhost:8000/api/v1/start?w=${workflowId}`, {
     method: 'POST',
-    headers: {
-      'Authorization': autHeader,
-      'Content-Type': 'application/json',
-    }
+    headers: { 'Authorization': autHeader }
   })
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} - ${res.statusText}`)
