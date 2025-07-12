@@ -37,6 +37,13 @@ window.Settings = (function () {
 })();
 ```
 
+If you installed Wexflow as a Windows Service, Backend is located here: `C:\Program Files\Wexflow\Backend\`
+
+Otherwise:
+* Windows: `Backend\js\settings.js`
+* Linux: `/opt/wexflow/Backend/js/settings.js`
+* macOS: `/Applications/wexflow/Backend/js/settings.js`
+
 # Console App (.NET 9.0+)
 
 ## Prerequisites
