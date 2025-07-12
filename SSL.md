@@ -27,7 +27,7 @@ Generate `.pfx` certificate file.
 
 ### Windows
 1. Install [Win64 OpenSSL](https://slproweb.com/products/Win32OpenSSL.html)
-2. Add `C:\Program Files\OpenSSL-Win64\bin` to your `Path` environment variable
+2. Add `C:\Program Files\OpenSSL-Win64\bin` to your `PATH` environment variable
 3. Open a PowerShell and run the following command to export your certificate to PFX:
 ```powershell
 $KEY = "C:\Wexflow-netcore\wexflow.key"
@@ -55,6 +55,18 @@ PASSWORD="wexflow2018"
 openssl pkcs12 -export -out "$PFX" -inkey "$KEY" -in "$CRT" -password pass:"$PASSWORD"
 ```
 
+### Notes
+
+- **Self-signed certificate warning:**  
+  If you're using a self-signed certificate, browsers will show a security warning unless the certificate is explicitly trusted on your system.  
+  - On Windows, install the `.crt` in **Trusted Root Certification Authorities (Local Computer)**.
+  - On macOS and Linux, you may need to import it into your system trust store.
+
+- **Thumbprint format:**  
+  When using a certificate thumbprint in the `netsh` command:
+  - Remove **all spaces**
+  - It is **case-insensitive**, but typically written in lowercase
+
 ## Windows
 Edit `.\Wexflow.Server\appsettings.json`:
 ```json
@@ -68,7 +80,7 @@ Edit `.\Wexflow.Server\appsettings.json`:
 Then restart the server.
 
 ## Linux
-Edit `/opt/wexflow/Wexflow/wexflow.pfx`.
+Place your PXF in `/opt/wexflow/Wexflow/wexflow.pfx`.
 
 Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
 ```json
@@ -78,15 +90,15 @@ Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
   "PfxPassword": "wexflow2018"
 }
 ```
-Then restart `wexflow` service:
+Open Terminal and run the following command to restart `wexflow` service:
 ```bash
 sudo systemctl restart wexflow
 ```
 
 ## macOS
-Place your PXF in `/Applications/wexflow/Wexflow/wexflow.pfx`.
+Place your PFX in `/Applications/wexflow/Wexflow/wexflow.pfx`.
 
-Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
+Edit `/Applications/Wexflow/Wexflow.Server/appsettings.json`:
 ```json
 {
   "HTTPS": true,
@@ -94,7 +106,7 @@ Edit `/opt/Wexflow/Wexflow.Server/appsettings.json`:
   "PfxPassword": "wexflow2018"
 }
 ```
-Then restart Wexflow:
+Open Terminal and run:
 ```bash
 cd /Applications/wexflow/Wexflow.Server
 dotnet Wexflow.Server.dll
