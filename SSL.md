@@ -1,4 +1,4 @@
-SSL support is available in Wexflow starting from version 9.2. You can enable it for both the Windows Service version (.NET 4.8) and the Console App version (.NET 9.0+).
+SSL support will be available in Wexflow starting from version 9.2. You can enable it for both the Windows Service version (.NET 4.8) and the Console App version (.NET 9.0+).
 
 # Installation Options
 
