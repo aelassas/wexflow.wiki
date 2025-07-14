@@ -135,6 +135,16 @@ This workflow illustrates the basics of Wexflow: defining a sequence of tasks, c
 
 It's a perfect starting point to understand how Wexflow automates file-based operations.
 
+If you don't define an `<ExecutionGraph>` in a workflow, the tasks will run sequentially in the order they are listed. To create a custom execution flow, you can define an `<ExecutionGraph>`. This allows you to:
+
+- Control the execution order of tasks.
+- Use flowchart logic nodes such as `If`, `While`, and `Switch`.
+- Nest flowchart nodes within each other to any depth.
+- Handle events like `OnSuccess`, `OnWarning`, and `OnError` to run specific flows when the workflow ends.
+
+These features let you build complex, dynamic workflows adapted to your specific requirements.  
+You can learn more about the Execution Graph [here](https://github.com/aelassas/Wexflow/wiki/Samples#execution-graph).
+
 ### Workflow Configuration
 
 Below are all the configuration options of a workflow (XML):
