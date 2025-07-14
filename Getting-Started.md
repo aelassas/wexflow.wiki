@@ -66,7 +66,9 @@ Workflows in Wexflow can be created using:
 
 ### Workflow Sample
 
-Understanding XML/JSON syntax is essential to mastering Wexflow. Here is a sample workflow configuration:
+Understanding XML/JSON syntax is essential to mastering Wexflow.
+
+Let's take a quick look at a simple example to understand how Wexflow works.
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -91,6 +93,42 @@ Understanding XML/JSON syntax is essential to mastering Wexflow. Here is a sampl
   </Tasks>
 </Workflow>
 ```
+
+This sample workflow is named **"Sample"** and is designed to **load files from a folder and move them to another folder**. It consists of two tasks and is triggered manually.
+
+#### Key Components
+
+- **Workflow ID**: `1`  
+- **Name**: `Sample`  
+- **Launch Type**: `trigger` — This means the workflow runs manually (e.g., from Wexflow Manager or API).  
+- **Enabled**: `true` — The workflow is active.  
+- **Approval**: `false` — No manual approval is required.  
+- **Parallel Jobs**: `true` — Workflow jobs can run in parallel.  
+- **Retry Count**: `0` — Tasks won’t be retried on failure.  
+- **Retry Timeout**: `1500ms` — Time to wait between retries (if retry was enabled). 
+
+#### Tasks
+
+1. **FilesLoader** (`id="1"`)  
+   - **Description**: Loads files.  
+   - **Action**: Reads all files from the folder `C:\Input\`.
+
+2. **FilesMover** (`id="2"`)  
+   - **Description**: Moves files.  
+   - **Action**: Moves the files loaded by the first task into the folder `C:\Output\`.  
+   - It uses the `selectFiles` setting to reference the output of Task 1.
+
+#### What This Workflow Does
+
+When triggered, Wexflow:
+
+1. Loads all files from `C:\Input\`.
+2. Passes them to the next task.
+3. Moves them into `C:\Output\`.
+
+This workflow illustrates the basics of Wexflow: defining a sequence of tasks, configuring settings, and running them in order.  
+
+It's a perfect starting point to understand how Wexflow automates file-based operations.
 
 ### Workflow Configuration
 
