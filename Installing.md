@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [Introduction](#introduction)  
-1. [Installing Wexflow as a Windows Service (.NET 4.8)](#installing-wexflow-as-a-windows-service-net-48)  
+1. [Windows (.NET 4.8)](#windows-net-48)  
    1. [Installation Instructions](#installation-instructions)  
    1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
 1. [Windows (.NET 9.0+)](#windows-net-90)  
@@ -22,7 +22,7 @@ Wexflow is easy to install and requires zero configuration. It can be installed 
 
 This section explains how to install Wexflow on Windows, Linux, and macOS.
 
-# Installing Wexflow as a Windows Service (.NET 4.8)
+# Windows (.NET 4.8)
 
 You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-x64.exe (64-bit)
