@@ -1,6 +1,6 @@
 Wexflow is easy to install and needs zero configuration. It can be installed and configured in a few seconds.
 
-This section shows how to install the .NET version on Windows, and how to install the .NET Core version on Windows, Linux or macOS.
+This section shows how to install the .NET version on Windows, and how to install the .NET version on Windows, Linux or macOS.
 
 # Installing Wexflow as a Windows Service (.NET 4.8)
 
@@ -78,12 +78,12 @@ window.Settings = (function () {
 5. If your Wexflow server uses a different port, update the port value accordingly. 
 6. If you're using HTTPS on your server, be sure to update the `Uri` value to use `https://` instead of `http://`.
 
-# Windows (.NET Core)
+# Windows (.NET 9.0+)
 
-Follow these steps to run Wexflow using the .NET Core (Console App) version on Windows:
+Follow these steps to run Wexflow using the .NET (Console App) version on Windows:
 
-1. Install [ASP.NET Core 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract the latest [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
+1. Install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+2. Download and extract the latest [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest)
 3. Double-click on "install.bat" to install the configuration files
 
 That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
@@ -101,12 +101,12 @@ You can sign in to the admin panel using the following credentials:
 
 You can find detailed instructions about configuration [here](https://github.com/aelassas/wexflow/wiki/Configuration#net-core).
 
-# Linux (.NET Core)
+# Linux (.NET)
 
-Follow these steps to run Wexflow using the .NET Core (Console App) version on Linux:
+Follow these steps to run Wexflow using the .NET (Console App) version on Linux:
 
-1. Download and install [ASP.NET Core 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
+1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 3. Add permissions:
    ```bash
    sudo chown -R $USER:$USER /opt/wexflow
@@ -119,6 +119,11 @@ Follow these steps to run Wexflow using the .NET Core (Console App) version on L
    ```
 
 Wexflow is now installed and the admin panel will be accessible at: http://localhost:8000/
+
+You can sign in to the admin panel using the following credentials:
+
+* **Username**: admin
+* **Password**: wexflow2018
 
 ## Installing the Admin Panel on NGINX
 
@@ -164,11 +169,6 @@ sudo systemctl restart nginx.service
 ```
 
 That's it! the admin panel is installed and accessible from: http://\<hostname\>:8011
-
-Use the same credentials listed in the Windows section:
-
-* **Username**: admin
-* **Password**: wexflow2018
 
 ## Installing the Admin Panel on Apache2
 
@@ -273,13 +273,13 @@ Then, run `install.sh` again:
 sudo /opt/wexflow/install.sh
 ```
 
-If you want to use SQLServer, MySQL, PostgreSQL or Oracle persistence provider, make sure to update `Wants=` and `After=` options with the matching services.
+If you want to use SQLServer, MySQL or PostgreSQL persistence provider, make sure to update `Wants=` and `After=` options with the matching services.
 
 If you want to update wexflow to a newer version, proceed as follows:
 
 1. Backup `Wexflow` folder `/opt/wexflow/Wexflow`
 2. Remove /opt/wexflow
-3. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
+3. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 4. Copy `Wexflow` folder that you have saved in /opt/wexflow
 5. Add permissions:
 
@@ -314,7 +314,7 @@ To update Wexflow to a newer version, follow these steps:
     sudo rm -rf /opt/wexflow
     ```
 
-3. **Download and extract the latest [Wexflow .NET Core Linux package](https://github.com/aelassas/wexflow/releases/latest) into `/opt/`:**
+3. **Download and extract the latest [Wexflow .NET Linux package](https://github.com/aelassas/wexflow/releases/latest) into `/opt/`:**
 
     ```bash
     cd /opt
@@ -342,12 +342,12 @@ To update Wexflow to a newer version, follow these steps:
 
 Wexflow is now updated and running.
 
-# macOS (.NET Core)
+# macOS (.NET)
 
-Follow these steps to run Wexflow using the .NET Core (Console App) version on macOS:
+Follow these steps to run Wexflow using the .NET (Console App) version on macOS:
 
-1. Download and install [ASP.NET Core 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
+1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
 
 That's it. You can run Wexflow as follows:
 
