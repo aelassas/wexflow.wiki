@@ -241,7 +241,7 @@ Wexflow supports hot reloading from a default folder called `Workflows` if you w
 
 ### How Tasks Communicate
 
-State is transferred between tasks through `selectFiles` and through ~selectEntities` settings.
+State is transferred between tasks through `selectFiles` and through `selectEntities` settings.
 
 This works the following way:
 
