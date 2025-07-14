@@ -6,16 +6,16 @@ Wexflow works out of the box with zero configuration. However, if you want to cu
 
 1. [Wexflow Server Configuration](#wexflow-server-configuration)  
    1. [.NET 4.8](#net-48)  
-   2. [.NET 9.0+](#net-90)  
-2. [Wexflow.xml Configuration File](#wexflowxml-configuration-file)  
+   1. [.NET 9.0+](#net-90)  
+1. [Wexflow.xml Configuration File](#wexflowxml-configuration-file)  
    1. [.NET 4.8](#net-48-1)  
-   2. [.NET 9.0+](#net-90-1)  
-      - [Windows](#windows)  
-      - [Linux](#linux)  
-      - [macOS](#macos)  
-3. [Backend Settings](#backend-settings)  
+   1. [.NET 9.0+](#net-90-1)  
+      1. [Windows](#windows)  
+      1. [Linux](#linux)  
+      1. [macOS](#macos)  
+1. [Admin Panel Configuration](#admin-panel-configuration)  
    1. [.NET 4.8](#net-48-2)  
-   2. [.NET 9.0+](#net-90-2)  
+   1. [.NET 9.0+](#net-90-2)  
 
 ## Wexflow Server Configuration 
 
@@ -270,7 +270,7 @@ Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
 </Wexflow>
 ```
 
-## Admin Panel
+## Admin Panel Configuration
 
 It is possible to format date and time in the backend through **DateTimeFormat** setting option. The date is local and can be formatted however you want. The default format is **dd-MM-yyyy HH:mm:ss**. 
 
