@@ -1,21 +1,50 @@
+# Table Of Contents
+- [Introduction](#introducation)
+- [Installation Options](#installation-options)
+  - [.NET 4.8](#net-48)
+  - [.NET 9.0+](#net-90)
+- [Development Certificates (Self-Signed)](#development-certificates-self-signed)
+- [Backend](#backend)
+- [.NET 9.0+](#net-90-1)
+  - [Prerequisites](#prerequisites)
+    - [Windows](#windows)
+    - [Linux](#linux)
+    - [macOS](#macos)
+    - [Notes](#notes)
+  - [Wexflow Server (Windows)](#wexflow-server-windows)
+  - [Wexflow Server (Linux)](#wexflow-server-linux)
+  - [Wexflow Server (macOS)](#wexflow-server-macos)
+- [.NET 4.8](#net-48-1)
+  - [Enable HTTPS for Wexflow Windows Service](#enable-https-for-wexflow-windows-service)
+  - [Install the certificate](#install-the-certificate)
+  - [Get private key path](#get-private-key-path)
+  - [Grant permissions to Network Service and SYSTEM](#grant-permissions-to-network-service-and-system)
+  - [Bind the certificate to port 8000](#bind-the-certificate-to-port-8000)
+
+
+# Introduction
 HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both the Windows Service version (.NET 4.8) and the Console App version (.NET 9.0+).
 
 # Installation Options
 
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
 
-## Windows Service (.NET 4.8)
-You can install Wexflow as a Windows Service using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
+## .NET 4.8
+You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-x64.exe (64-bit)
 * wexflow-x.x-windows-x86.exe (32-bit)
 
-## Console App (.NET 9.0+)
-You can install Wexflow as a cross-platform console app on Windows, Linux, or macOS using one of the following [packages](https://github.com/aelassas/wexflow/releases/latest):
+## .NET 9.0+
+You can install Wexflow as a cross-platform app/service on Windows, Linux, or macOS using one of the following [packages](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-netcore.zip
 * wexflow-x.x-linux-netcore.zip
 * wexflow-x.x-macos-netcore.zip
 
-# Dev
+> **Note:**  
+> Many of the operations in this guide — including installing services, managing certificates, and configuring firewalls or port bindings — require **Administrator (Windows)** or **root (Linux/macOS)** privileges.  
+> Be sure to run your terminal or PowerShell with elevated permissions where applicable.
+
+# Development Certificates (Self-Signed)
 
 To generate a self-signed certificate for development:
 
@@ -40,6 +69,9 @@ window.Settings = (function () {
 })();
 ```
 
+> **Important:**  
+> If your backend is using HTTPS (which is recommended in production), make sure to update the `Uri` value to use **`"https://"`** instead of `"http://"`.
+
 If you installed Wexflow as a Windows Service, Backend is located here: `C:\Program Files\Wexflow\Backend\`
 
 Otherwise:
@@ -49,7 +81,7 @@ Otherwise:
 
 You need to install the backend on a web server (IIS for Windows, NGINX or APACHE for Linux) to use https.
 
-# Console App (.NET 9.0+)
+# .NET 9.0+
 
 ## Prerequisites
 
@@ -135,7 +167,7 @@ cd /Applications/wexflow/Wexflow.Server
 dotnet Wexflow.Server.dll
 ```
 
-# Windows Service (.NET 4.8)
+# .NET 4.8
 
 ## Enable HTTPS for Wexflow Windows Service
 
