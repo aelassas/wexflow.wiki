@@ -167,7 +167,7 @@ Here are the credentials to sign in:
 - **Username**: admin
 - **Password**: wexflow2018
 
-You can change the password from the backend.
+You can change the password from the admin panel.
 
 Wexflow Manager is a simple application that allows you to do the following things:
 
@@ -179,7 +179,7 @@ Wexflow Manager is a simple application that allows you to do the following thin
 - Resume a workflow.
 - Approve an approval workflow.
 - Reject an approval workflow.
-- The "Backend" button opens the backend from which you can manage workflows, design workflows, track workfows and have real-time statistics on workflows.
+- The "Backend" button opens the admin panel from which you can manage workflows, design workflows, track workfows and have real-time statistics on workflows.
 - The "Logs" button allows to view the logs of the day.
 - The "Refresh" button allows to reload the list of workflows.
 - The "Restart server" button allows to restart Wexflow Server.
@@ -189,15 +189,15 @@ Wexflow Manager is a simple application that allows you to do the following thin
 
 To see what's going on in Wexflow, open the log file C:\Program Files\Wexflow\Wexflow.log in a text editor like [Notepad++](https://notepad-plus-plus.org/). Notepad ++ will update the log file as it fills up.
 
-## Backend
+## Admin Panel
 
-The backend is a website that you can host on IIS, Apache, NGINX or any other web server. The backend can also run locally.
+The admin panel is a website that you can host on IIS, Apache, NGINX or any other web server.
 
-The backend gives real-time statistics on workflows. It will let you manage, design and track your workflows with ease and flexibility. You can use the backend to access, configure, manage, administer, and develop your workflows with ease.
+The admin panel gives real-time statistics on workflows. It will let you manage, design and track your workflows with ease and flexibility. You can use the admin panel to access, configure, manage, administer, and develop your workflows with ease.
 
 ### Login
 
-When you open the backend for the first time, you will get a login window.
+When you open the admin panel for the first time, you will get a login window.
 
 Here are the credentials to sign in:
 
@@ -212,7 +212,7 @@ If a user forgot his password, he can click on "Forgot password?" link to reset 
 
 When the user clicks on "Submit" button, an email is sent to him with a temporary password that he can change after he signs in.
 
-To allow the backend sending emails, the SMPT configuration must be set in the [configuration](https://github.com/aelassas/wexflow/wiki/Configuration).
+To allow the admin panel sending emails, the SMPT configuration must be set in the [configuration](https://github.com/aelassas/wexflow/wiki/Configuration).
 
 ### Dashboard
 
