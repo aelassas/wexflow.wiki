@@ -88,7 +88,7 @@ Follow these steps to run Wexflow using the .NET (Console App) version on Window
 
 That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
 
-### Accessing the Admin Panel
+## Accessing the Admin Panel
 
 Once the server is running, the admin panel will be accessible at: http://localhost:8000/
 
@@ -97,9 +97,57 @@ You can sign in to the admin panel using the following credentials:
 * **Username**: admin
 * **Password**: wexflow2018
 
-### Configuration
+## Configuration
 
 You can find detailed instructions about configuration [here](https://github.com/aelassas/wexflow/wiki/Configuration#net-core).
+
+## Running Wexflow as a Windows Service using NSSM
+
+If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [NSSM (Non-Sucking Service Manager)](https://nssm.cc/), which provides better control over startup behavior and working directories.
+
+### Installing the Service
+
+1. [Download NSSM](https://nssm.cc/download), extract it to `C:\Program Files\nssm` and add `C:\Program Files\nssm\win64\` to your `PATH` environment variable
+2. [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`
+3. Open an elevated Command Prompt (Run as Administrator).
+4. Run the following command to install the service:
+```cmd
+nssm install WexflowServer
+```
+5. In the NSSM GUI:
+   - **Application path**: `C:\Program Files\dotnet\dotnet.exe`
+   - **Arguments**: `Wexflow.Server.dll`
+   - **Startup directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\`
+
+6. Click **Install service**.
+
+7. Set the service description (optional but recommended):
+```cmd
+sc description WexflowServer "Wexflow Workflow Automation Engine"
+```
+8. Start the service:
+```cmd
+nssm start WexflowServer
+```
+
+Once started, the Wexflow admin panel will be accessible at:
+
+- **URL**: http://localhost:8000/
+- **Username**: admin
+- **Password**: wexflow2018
+
+### Deleting the Wexflow Windows Service
+
+To remove the Wexflow Windows service installed with NSSM:
+
+1. Stop the service:
+```cmd
+nssm stop WexflowServer
+```
+2. Remove the service:
+```cmd
+nssm remove WexflowServer confirm
+```
 
 # Linux (.NET)
 
