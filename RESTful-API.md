@@ -1,6 +1,6 @@
 Wexflow Server is a standalone language-agnostic solution that can be integrated to an app that runs PHP, NodeJS, Ruby, Python, etc. via a RESTful API.
 
-Basic access authentication is used for all API methods. Thus, Authorization header must be set in every API call.
+Basic access authentication is used for all API endpoints. Thus, Authorization header must be set in every API call.
 
 Passwords must be hashed using the SHA256 algorithm. SHA256 is used for improved security.
 
