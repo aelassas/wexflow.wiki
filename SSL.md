@@ -53,9 +53,9 @@ To generate a self-signed certificate for development:
 
 You can test with the following endpoint: https://localhost:8000/api/v1/hello
 
-# Backend
+# Admin Panel
 
-Update Wexflow Service Uri in `Backend/js/settings.js` as follows:
+Update Wexflow Service Uri in `Admin/js/settings.js` as follows:
 ```js
 window.Settings = (function () {
     const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
@@ -72,14 +72,14 @@ window.Settings = (function () {
 > **Important:**  
 > If your backend is using HTTPS (which is recommended in production), make sure to update the `Uri` value to use **`"https://"`** instead of `"http://"`.
 
-If you installed Wexflow as a Windows Service, Backend is located here: `C:\Program Files\Wexflow\Backend\`
+If you installed Wexflow as a Windows Service, the admin panel is located here: `C:\Program Files\Wexflow\Admin\`
 
 Otherwise:
-* Windows: `Backend\js\settings.js`
-* Linux: `/opt/wexflow/Backend/js/settings.js`
-* macOS: `/Applications/wexflow/Backend/js/settings.js`
+* Windows: `Admin\js\settings.js`
+* Linux: `/opt/wexflow/Admin/js/settings.js`
+* macOS: `/Applications/wexflow/Admin/js/settings.js`
 
-You need to install the backend on a web server (IIS for Windows, NGINX or APACHE for Linux) to use https.
+The admin panel is accessible at: https://localhost:8000/
 
 # .NET 9.0+
 
