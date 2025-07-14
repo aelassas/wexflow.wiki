@@ -241,7 +241,7 @@ Wexflow supports hot reloading from a default folder called `Workflows` if you w
 
 ### How Tasks Communicate
 
-State is transferred between tasks through selectFiles and through selectEntities settings.
+State is transferred between tasks through `selectFiles` and through ~selectEntities` settings.
 
 This works the following way:
 
@@ -269,7 +269,7 @@ More visually (from the examples):
 </Workflow>
 ```
 
-selectEntities setting works the same way as selectFiles. The only difference is that selectEntities is designed to be used for tasks that manipulate custom objects from a database or from web services for example. To go further, read this [documentation](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#entities) regarding entities.
+`selectEntities` setting works the same way as `selectFiles`. The only difference is that `selectEntities` is designed to be used for tasks that manipulate custom objects from a database or from web services in customm tasks. To go further, read this [documentation](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#entities) regarding entities.
 
 ## Wexflow Manager
 
