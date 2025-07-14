@@ -29,7 +29,7 @@ You can find detailed installation instructions [here](https://github.com/aelass
 
 # .NET 4.8
 
-After installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
+In .NET 4.8 version, after installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
 
 The folder C:\Wexflow\ is the main configuration folder of Wexflow and contains the following elements:
 
