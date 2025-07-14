@@ -1,8 +1,9 @@
 # Table of Contents
 
 1. [Prerequisites](#prerequisites)
-1. [.NET 4.8](#net-48)
-1. [.NET 9.0+](#net-90)
+1. [Configuration](#configuration)
+   1. [.NET 4.8](#net-48)
+   1. [.NET 9.0+](#net-90)
 1. [Designer](#designer)
 1. [Workflow Syntax](#workflow-syntax)
    1. [Workflow Sample](#workflow-sample)
@@ -27,7 +28,11 @@ Before you begin, make sure Wexflow is installed on your system.
 
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
 
-# .NET 4.8
+# Configuration
+
+Wexflow works out of the box with zero configuration. However, it's helpful to know where the configuration files are located. The following sections explain their locations and purposes.
+
+## .NET 4.8
 
 In .NET 4.8 version, after installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
 
@@ -47,7 +52,7 @@ The folder C:\WexflowTesting\ contains data of testing scenarios.
 
 The logs are written in C:\Program Files\Wexflow\Wexflow.log. There is one log file per day. The old log files are saved in this format Wexflow.logyyyyMMdd.
 
-# .NET 9.0+
+## .NET 9.0+
 
 In the .NET 9.0+ version: 
 - **Windows**: The folders C:\Wexflow-dotnet-core\ and C:\WexflowTesting\ are created. The path of the main configuration file C:\Wexflow-dotnet-core\Wexflow.xml can be configured from Wexflow.Server\appsettings.json. The logs are written in Wexflow.Server\Wexflow.log.
