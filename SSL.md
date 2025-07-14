@@ -1,4 +1,4 @@
-HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both .NET 4.8 version and .NET 9.0+ version.
+HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both .NET 4.8 and .NET 9.0+ versions.
 
 # Table Of Contents
 1. [Installation Options](#installation-options)
