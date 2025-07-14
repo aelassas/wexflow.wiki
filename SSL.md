@@ -1,5 +1,5 @@
 # Table Of Contents
-- [Introduction](#introducation)
+- [Introduction](#introduction)
 - [Installation Options](#installation-options)
   - [.NET 4.8](#net-48)
   - [.NET 9.0+](#net-90)
