@@ -1,3 +1,23 @@
+# Table of Contents
+
+1. [Introduction](#introduction)  
+2. [Installing Wexflow as a Windows Service (.NET 4.8)](#installing-wexflow-as-a-windows-service-net-48)  
+   1. [Installation Instructions](#installation-instructions)  
+   2. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
+3. [Windows (.NET 9.0+)](#windows-net-90)  
+   1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
+   2. [Configuration](#configuration)  
+   3. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
+   4. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
+4. [Linux (.NET)](#linux-net)  
+   1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
+   2. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
+   3. [MongoDB Configuration](#mongodb-configuration)  
+   4. [Updating Wexflow](#updating-wexflow)  
+5. [macOS (.NET)](#macos-net)  
+
+# Introduction
+
 Wexflow is easy to install and requires zero configuration. It can be installed and configured in just a few minutes.
 
 This section explains how to install Wexflow on Windows, Linux, and macOS.
