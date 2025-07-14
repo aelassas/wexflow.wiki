@@ -9,12 +9,12 @@
    1. [Configuration](#configuration)  
    1. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
    1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
-1. [Linux (.NET)](#linux-net)  
+1. [Linux (.NET)](#linux-net-90)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
    1. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
    1. [MongoDB Configuration](#mongodb-configuration)  
    1. [Updating Wexflow](#updating-wexflow)  
-1. [macOS (.NET)](#macos-net)  
+1. [macOS (.NET)](#macos-net-90)  
 
 # Introduction
 
@@ -107,7 +107,7 @@ window.Settings = (function () {
 Follow these steps to run Wexflow using the .NET 9.0+ version on Windows:
 
 1. Install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-1. Download and extract the latest [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest)
+1. Download and extract the latest [Wexflow's .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip)
 1. Double-click on `install.bat` to install the configuration files (the database will **not** be overwritten).
 
 That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
@@ -175,14 +175,14 @@ nssm stop WexflowServer
 nssm remove WexflowServer confirm
 ```
 
-# Linux (.NET)
+# Linux (.NET 9.0+)
 
 > **Note:** Installing systemd services, modifying permissions, and firewall rules on Linux require root or sudo privileges. Use `sudo` as needed when running commands.
 
 Follow these steps to run Wexflow using the .NET 9.0+ version on Linux:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/opt/`
+1. Download and extract [Wexflow's .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-linux.zip) in `/opt/`
 1. Add permissions:
    ```bash
    sudo chown -R $USER:$USER /opt/wexflow
@@ -420,12 +420,12 @@ To update Wexflow to a newer version, follow these steps:
 
 Wexflow is now updated and running.
 
-# macOS (.NET)
+# macOS (.NET 9.0+)
 
 Follow these steps to run Wexflow using the .NET 9.0+ version on macOS:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/Applications/`
+1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-macos-netcore.zip) in `/Applications/`
 
 That's it. You can run Wexflow as follows:
 
