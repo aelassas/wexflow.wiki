@@ -1,20 +1,20 @@
 # Table of Contents
 
 1. [Introduction](#introduction)  
-2. [Installing Wexflow as a Windows Service (.NET 4.8)](#installing-wexflow-as-a-windows-service-net-48)  
+1. [Installing Wexflow as a Windows Service (.NET 4.8)](#installing-wexflow-as-a-windows-service-net-48)  
    1. [Installation Instructions](#installation-instructions)  
-   2. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
-3. [Windows (.NET 9.0+)](#windows-net-90)  
+   1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
+1. [Windows (.NET 9.0+)](#windows-net-90)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
-   2. [Configuration](#configuration)  
-   3. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
-   4. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
-4. [Linux (.NET)](#linux-net)  
+   1. [Configuration](#configuration)  
+   1. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
+   1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
+1. [Linux (.NET)](#linux-net)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
-   2. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
-   3. [MongoDB Configuration](#mongodb-configuration)  
-   4. [Updating Wexflow](#updating-wexflow)  
-5. [macOS (.NET)](#macos-net)  
+   1. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
+   1. [MongoDB Configuration](#mongodb-configuration)  
+   1. [Updating Wexflow](#updating-wexflow)  
+1. [macOS (.NET)](#macos-net)  
 
 # Introduction
 
@@ -32,10 +32,10 @@ You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) usin
 
 1. Install [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)
 1. Download the latest release of Wexflow
-2. Right click on the installer, click on properties, check **Unblock** then click OK.
-3. Launch the installer and follow the instructions
+1. Right click on the installer, click on properties, check **Unblock** then click OK.
+1. Launch the installer and follow the instructions
 
-After Wexflow is installed a Windows Service named Wexflow is installed and starts automatically.
+After installation, a Windows Service named Wexflow is installed and starts automatically.
 
 The following menus are added in the start menu:
 
@@ -70,7 +70,7 @@ You can choose from [6 persistence providers](https://github.com/aelassas/wexflo
 * MySQL
 * LiteDB
 
-See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
+See [configuration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
 
 ## Installing the Admin Panel on a Web Server
 
@@ -78,7 +78,7 @@ You can also host Wexflow Admin Panel on any web server.
 
 To install the admin panel on a web server: 
 1. Copy the contents of the folder `C:\Program Files\Wexflow\Admin\` to your web server's root or desired directory.
-2. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
+1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
 
 ```js
 window.Settings = (function () {
@@ -93,18 +93,18 @@ window.Settings = (function () {
 })();
 ```
 
-3. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
-4. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
-5. If your Wexflow server uses a different port, update the port value accordingly. 
-6. If you're using HTTPS on your server, be sure to update the `Uri` value to use `https://` instead of `http://`.
+1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
+1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
+1. If your Wexflow server uses a different port, update the `port` value accordingly. 
+1. If you're using HTTPS on your server, be sure to update the `Uri` value to use `https://` instead of `http://`.
 
 # Windows (.NET 9.0+)
 
 Follow these steps to run Wexflow using the .NET (Console App) version on Windows:
 
 1. Install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract the latest [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest)
-3. Double-click on `install.bat` to install the configuration files (the database will **not** be overwritten).
+1. Download and extract the latest [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest)
+1. Double-click on `install.bat` to install the configuration files (the database will **not** be overwritten).
 
 That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
 
@@ -128,24 +128,24 @@ If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended t
 ### Installing the Service
 
 1. [Download NSSM](https://nssm.cc/download), extract it to `C:\Program Files\nssm` and add `C:\Program Files\nssm\win64\` to your `PATH` environment variable
-2. [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`
-3. Open an elevated Command Prompt (Run as Administrator).
-4. Run the following command to install the service:
+1. [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`
+1. Open an elevated Command Prompt (Run as Administrator).
+1. Run the following command to install the service:
 ```cmd
 nssm install WexflowServer
 ```
-5. In the NSSM GUI:
+1. In the NSSM GUI:
    - **Application path**: `C:\Program Files\dotnet\dotnet.exe`
    - **Arguments**: `Wexflow.Server.dll`
    - **Startup directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\`
 
-6. Click **Install service**.
+1. Click **Install service**.
 
-7. Set the service description (optional but recommended):
+1. Set the service description (optional but recommended):
 ```cmd
 sc description WexflowServer "Wexflow Workflow Automation Engine"
 ```
-8. Start the service:
+1. Start the service:
 ```cmd
 nssm start WexflowServer
 ```
@@ -164,7 +164,7 @@ To remove the Wexflow Windows service installed with NSSM:
 ```cmd
 nssm stop WexflowServer
 ```
-2. Remove the service:
+1. Remove the service:
 ```cmd
 nssm remove WexflowServer confirm
 ```
@@ -174,14 +174,14 @@ nssm remove WexflowServer confirm
 Follow these steps to run Wexflow using the .NET (Console App) version on Linux:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/opt/`
-3. Add permissions:
+1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/opt/`
+1. Add permissions:
    ```bash
    sudo chown -R $USER:$USER /opt/wexflow
    sudo chmod +x /opt/wexflow/install.sh
    ```
 
-4. Install wexflow systemd service:
+1. Install wexflow systemd service:
    ```bash
    sudo /opt/wexflow/install.sh
    ```
@@ -343,20 +343,20 @@ sudo /opt/wexflow/install.sh
 
 If you want to use SQLServer, MySQL or PostgreSQL persistence provider, make sure to update `Wants=` and `After=` options with the matching services.
 
-If you want to update wexflow to a newer version, proceed as follows:
+If you want to update Wexflow to a newer version, proceed as follows:
 
 1. Backup `Wexflow` folder `/opt/wexflow/Wexflow`
-2. Remove /opt/wexflow
-3. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
-4. Copy `Wexflow` folder that you have saved in /opt/wexflow
-5. Add permissions:
+1. Remove /opt/wexflow
+1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
+1. Copy `Wexflow` folder that you have saved in /opt/wexflow
+1. Add permissions:
 
 ```bash
 sudo chown -R $USER:$USER /opt/wexflow
 sudo chmod +x /opt/wexflow/install.sh
 ```
 
-6. Update and restart wexflow systemd service:
+1. Update and restart wexflow systemd service:
 
 ```bash
 sudo /opt/wexflow/install.sh
@@ -376,33 +376,33 @@ To update Wexflow to a newer version, follow these steps:
     cp -r /opt/wexflow/Wexflow ~/Wexflow-backup
     ```
 
-2. **Remove the current Wexflow installation:**
+1. **Remove the current Wexflow installation:**
 
     ```bash
     sudo rm -rf /opt/wexflow
     ```
 
-3. **Download and extract the latest [Wexflow .NET Linux package](https://github.com/aelassas/wexflow/releases/latest) into `/opt/`:**
+1. **Download and extract the latest [Wexflow .NET Linux package](https://github.com/aelassas/wexflow/releases/latest) into `/opt/`:**
 
     ```bash
     cd /opt
     # download and extract wexflow-x.x-linux-netcore.zip
     ```
 
-4. **Restore the backed-up `Wexflow` folder:**
+1. **Restore the backed-up `Wexflow` folder:**
 
     ```bash
     mv ~/Wexflow-backup /opt/wexflow/Wexflow
     ```
 
-5. **Set the correct permissions:**
+1. **Set the correct permissions:**
 
     ```bash
     sudo chown -R $USER:$USER /opt/wexflow
     sudo chmod +x /opt/wexflow/install.sh
     ```
 
-6. **Reinstall and restart the systemd service:**
+1. **Reinstall and restart the systemd service:**
 
     ```bash
     sudo /opt/wexflow/install.sh
@@ -415,7 +415,7 @@ Wexflow is now updated and running.
 Follow these steps to run Wexflow using the .NET (Console App) version on macOS:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/Applications/`
+1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/Applications/`
 
 That's it. You can run Wexflow as follows:
 
