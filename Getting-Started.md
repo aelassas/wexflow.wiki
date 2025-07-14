@@ -235,7 +235,7 @@ To disable a workflow, set:
 <Setting name="enabled" value="false" />
 ```
 
-Wexflow supports hot reloading from a default folder called `Workflows` if you want to work with XML files without using the Designer. If the setting `EnableWorkflowsHotFolder` is enabled in the configuration file, any XML placed in the `Workflows` folder will be automatically picked up by Wexflow. This allows you to create, update, or remove workflows on the fly by simply editing files in that folder — no need to restart the service or reload manually.
+Wexflow supports hot reloading from a default folder called `Workflows` if you want to work with XML files without using the Designer. If the setting [EnableWorkflowsHotFolder](https://github.com/aelassas/wexflow/wiki/Configuration) is enabled in the configuration file, any XML placed in the `Workflows` folder will be automatically picked up by Wexflow. This allows you to create, update, or remove workflows on the fly by simply editing files in that folder — no need to restart the service or reload manually.
 
 ### How tasks communicate between each other?
 
