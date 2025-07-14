@@ -28,6 +28,8 @@ You can configure Wexflow Server from C:\Program Files\Wexflow\Wexflow.Server.ex
     <add key="Smtp.User" value="user"/>
     <add key="Smtp.Password" value="password"/>
     <add key="Smtp.From" value="user"/>
+    <add key="HTTPS" value="false"/>
+    <add key="AdminFolder" value=".\Admin"/>
     <add key="ClientSettingsProvider.ServiceUri" value=""/>
   </appSettings>
   <log4net>
@@ -77,7 +79,11 @@ You can configure Wexflow Server from Wexflow.Server/appsettings.json:
   "Smtp.EnableSsl": true,
   "Smtp.User": "user",
   "Smtp.Password": "password",
-  "Smtp.From": "user"
+  "Smtp.From": "user",
+  "AdminFolder": "..\\Admin",
+  "HTTPS": false,
+  "PfxFile": "C:\\Wexflow-netcore\\wexflow.pfx",
+  "PfxPassword": "wexflow2018"
 }
 ```
 
