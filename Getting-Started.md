@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 1. [Prerequisites](#prerequisites)
 1. [.NET 4.8](#net-48)
