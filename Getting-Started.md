@@ -158,6 +158,8 @@ selectEntities setting works the same way as selectFiles. The only difference is
 
 ## Wexflow Manager
 
+![Wexflow Manager](https://wexflow.github.io/content/manager.png)
+
 When you open Wexflow Manager for the first time, you will get a login window.
 
 Here are the credentials to sign in:
