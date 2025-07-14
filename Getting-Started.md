@@ -1,3 +1,25 @@
+## Table of Contents
+
+1. [.NET 4.8](#net-48)
+1. [.NET 9.0+](#net-90)
+1. [Designer](#designer)
+1. [Workflow Syntax](#workflow-syntax)
+   1. [Workflow Sample](#workflow-sample)
+   1. [Workflow Configuration](#workflow-configuration)
+   1. [Hot Reloading](#hot-reloading)
+   1. [How tasks communicate between each other?](#how-tasks-communicate-between-each-other)
+1. [Wexflow Manager](#wexflow-manager)
+1. [Admin Panel](#admin-panel)
+   1. [Login](#login)
+   1. [Password reset](#password-reset)
+   1. [Dashboard](#dashboard)
+   1. [Manager](#manager)
+   1. [Designer](#designer-1)
+   1. [Approval](#approval)
+   1. [History](#history)
+   1. [Users](#users)
+   1. [Profiles](#profiles)
+
 # .NET 4.8
 
 After installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
@@ -25,8 +47,6 @@ In the .NET Core version:
 - **Linux**: The folders /opt/wexflow/Wexflow/ and /opt/wexflow/WexflowTesting/ are created. The path of the main configuration file /opt/wexflow/Wexflow/Wexflow.xml can be configured from /opt/wexflow/Wexflow.Server/appsettings.json. The logs are written in /opt/wexflow/Wexflow.Server/Wexflow.log.
 - **macOS**: The folders /Applications/wexflow/Wexflow/ and /Applications/wexflow/WexflowTesting/ are created. The path of the main configuration file /Applications/wexflow/Wexflow/Wexflow.xml can be configured from /Applications/wexflow/Wexflow.Server/appsettings.json. The logs are written in /Applications/wexflow/Wexflow.Server/Wexflow.log.
 
-
-
 # Designer 
 
 Workflows in Wexflow can be created using:
@@ -35,7 +55,9 @@ Workflows in Wexflow can be created using:
 * XML
 * JSON
 
-# XML Workflow
+# Workflow Syntax
+
+### Workflow Sample
 
 Understanding XML/JSON syntax is essential to mastering Wexflow. Here is a sample workflow configuration:
 
@@ -62,6 +84,8 @@ Understanding XML/JSON syntax is essential to mastering Wexflow. Here is a sampl
   </Tasks>
 </Workflow>
 ```
+
+### Workflow Configuration
 
 Below are all the configuration options of a workflow (XML):
 
