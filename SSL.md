@@ -70,7 +70,7 @@ window.Settings = (function () {
 ```
 
 > **Important:**  
-> If your backend is using HTTPS (which is recommended in production), make sure to update the `Uri` value to use **`"https://"`** instead of `"http://"`.
+> Make sure to update the `Uri` value to use **`"https://"`** instead of `"http://"`.
 
 If you installed Wexflow as a Windows Service, the admin panel is located here: `C:\Program Files\Wexflow\Admin\`
 
