@@ -1,4 +1,4 @@
-# .NET
+# .NET 4.8
 
 After installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
 
@@ -18,7 +18,7 @@ The folder C:\WexflowTesting\ contains data of testing scenarios.
 
 The logs are written in C:\Program Files\Wexflow\Wexflow.log. There is one log file per day. The old log files are saved in this format Wexflow.logyyyyMMdd.
 
-# .NET Core
+# .NET 9.0+
 
 In the .NET Core version: 
 - **Windows**: The folders C:\Wexflow-dotnet-core\ and C:\WexflowTesting\ are created. The path of the main configuration file C:\Wexflow-dotnet-core\Wexflow.xml can be configured from Wexflow.Server\appsettings.json. The logs are written in Wexflow.Server\Wexflow.log.
