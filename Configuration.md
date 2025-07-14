@@ -2,7 +2,7 @@ Wexflow needs zero-configuration. However, if you want to change the configurati
 
 # Wexflow Server
 
-# .NET
+# .NET 4.8 (Windows Service)
 
 You can configure Wexflow Server from C:\Program Files\Wexflow\Wexflow.Server.exe.config:
 
@@ -60,7 +60,7 @@ LogLevel options:
 * Minimum: Only last workflow log.
 * None: No logs.
 
-# .NET Core
+# .NET 9.0+
 
 You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 
@@ -89,11 +89,11 @@ You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 
 # Wexflow.xml
 
-Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
+Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET 9.0+ version.
 
-## .NET
+## .NET 4.8 (Windows Service)
 
-For the .NET version, Wexflow.xml is located in: C:\Wexflow\Wexflow.xml
+Wexflow.xml is located in: C:\Wexflow\Wexflow.xml
 
 Below is the configuration file Wexflow.xml for the .NET version:
 
@@ -140,13 +140,13 @@ Wexflow ships with 6 persistence providers. You can choose from the following `d
 
 If you change the persistence provider, don't forget to update `connectionString` setting.
 
-## .NET Core
+## .NET 9.0+
 
 ### Windows
 
-For the .NET Core version on Windows, Wexflow.xml is located in: C:\Wexflow-netcore\Wexflow.xml
+For the .NET 9.0+ version on Windows, Wexflow.xml is located in: C:\Wexflow-netcore\Wexflow.xml
 
-Below is the configuration file Wexflow.xml for the .NET Core version:
+Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -182,9 +182,9 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
 
 ### Linux
 
-For the .NET Core version on Linux, Wexflow.xml is located in: /opt/wexflow/Wexflow/Wexflow.xml
+For the .NET 9.0+ version on Linux, Wexflow.xml is located in: /opt/wexflow/Wexflow/Wexflow.xml
 
-Below is the configuration file Wexflow.xml for the .NET Core version:
+Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -220,9 +220,9 @@ Below is the configuration file Wexflow.xml for the .NET Core version:
 
 ### macOS
 
-For the .NET Core version on Linux, Wexflow.xml is located in: /Applications/wexflow/Wexflow/Wexflow.xml
+For the .NET 9.0+ version on Linux, Wexflow.xml is located in: /Applications/wexflow/Wexflow/Wexflow.xml
 
-Below is the configuration file Wexflow.xml for the .NET Core version:
+Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -262,10 +262,10 @@ It is possible to format date and time in the backend through **DateTimeFormat**
 
 If this setting option is modified, you must restart Wexflow server to take it into consideration.
 
-## .NET
+## .NET 4.8 (Windows Service)
 
 To change the setting option **DateTimeFormat** simply open the settings file C:\Program Files\Wexflow\Wexflow.Server.exe.config and edit the setting option.
 
-## .NET Core
+## .NET 9.0+
 
 To change the setting option **DateTimeFormat** simply open the settings file Wexflow.Server/appsettings.json and edit the setting option.
