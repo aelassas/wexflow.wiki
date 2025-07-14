@@ -1,5 +1,6 @@
+HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both .NET 4.8 version and .NET 9.0+ version.
+
 # Table Of Contents
-1. [Introduction](#introduction)
 1. [Installation Options](#installation-options)
    1. [.NET 4.8](#net-48)
    1. [.NET 9.0+](#net-90)
@@ -20,10 +21,6 @@
    1. [Get private key path](#get-private-key-path)
    1. [Grant permissions to Network Service and SYSTEM](#grant-permissions-to-network-service-and-system)
    1. [Bind the certificate to port 8000](#bind-the-certificate-to-port-8000)
-
-
-# Introduction
-HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both .NET 4.8 version and .NET 9.0+ version.
 
 # Installation Options
 
