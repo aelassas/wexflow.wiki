@@ -257,7 +257,7 @@ To see what's going on in Wexflow, open the log file C:\Program Files\Wexflow\We
 
 ## Admin Panel
 
-The admin panel is a website that you can host on IIS, Apache, NGINX or any other web server.
+The admin panel is accessible at: http://localhost:8000
 
 The admin panel gives real-time statistics on workflows. It will let you manage, design and track your workflows with ease and flexibility. You can use the admin panel to access, configure, manage, administer, and develop your workflows with ease.
 
