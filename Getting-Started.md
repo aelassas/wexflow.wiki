@@ -1,9 +1,6 @@
 # Table of Contents
 
 1. [Prerequisites](#prerequisites)
-1. [Configuration](#configuration)
-   1. [.NET 4.8](#net-48)
-   1. [.NET 9.0+](#net-90)
 1. [Designer](#designer)
 1. [Workflow Syntax](#workflow-syntax)
    1. [Workflow Sample](#workflow-sample)
@@ -21,43 +18,15 @@
    1. [History](#history)
    1. [Users](#users)
    1. [Profiles](#profiles)
+1. [Configuration](#configuration)
+   1. [.NET 4.8](#net-48)
+   1. [.NET 9.0+](#net-90)
 
 # Prerequisites
 
 Before you begin, make sure Wexflow is installed on your system.  
 
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
-
-# Configuration
-
-Wexflow works out of the box with zero configuration. However, it's helpful to know where the configuration files are located. The following sections explain their locations and purposes.
-
-## .NET 4.8
-
-In the .NET 4.8 version, after installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
-
-The folder C:\Wexflow\ is the main configuration folder of Wexflow and contains the following elements:
-
-- **[Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml)** which is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config.
-- **Database/** which contains the database of Wexflow workflow engine.
-- **Workflows/** which is workflows hot folder if hot reloading is enabled through [EnableWorkflowsHotFolder](https://github.com/aelassas/wexflow/wiki/Configuration) setting.
-- **Temp/** which is the temporary folder of Wexflow.
-- **Tasks/** which is an optional folder that can contain the dlls of [custom tasks](https://github.com/aelassas/Wexflow/wiki/Custom-tasks).
-- **Workflow.xsd** which is the XML Schema Definition of a workflow.
-- **GlobalVariables.xml** which contains the [global variables](https://github.com/aelassas/Wexflow/wiki/Global-variables) for workflows.
-- **TasksNames.json** which contains the names of the [tasks](https://github.com/aelassas/Wexflow/wiki/Tasks-documentation). This configuration file is used by the designer.
-- **TasksSettings.json** which contains the settings of the [tasks](https://github.com/aelassas/Wexflow/wiki/Tasks-documentation). This configuration file is used by the designer.
-
-The folder C:\WexflowTesting\ contains data of testing scenarios.
-
-The logs are written in C:\Program Files\Wexflow\Wexflow.log. There is one log file per day. The old log files are saved in this format Wexflow.logyyyyMMdd.
-
-## .NET 9.0+
-
-In the .NET 9.0+ version: 
-- **Windows**: The folders C:\Wexflow-dotnet-core\ and C:\WexflowTesting\ are created. The path of the main configuration file C:\Wexflow-dotnet-core\Wexflow.xml can be configured from Wexflow.Server\appsettings.json. The logs are written in Wexflow.Server\Wexflow.log.
-- **Linux**: The folders /opt/wexflow/Wexflow/ and /opt/wexflow/WexflowTesting/ are created. The path of the main configuration file /opt/wexflow/Wexflow/Wexflow.xml can be configured from /opt/wexflow/Wexflow.Server/appsettings.json. The logs are written in /opt/wexflow/Wexflow.Server/Wexflow.log.
-- **macOS**: The folders /Applications/wexflow/Wexflow/ and /Applications/wexflow/WexflowTesting/ are created. The path of the main configuration file /Applications/wexflow/Wexflow/Wexflow.xml can be configured from /Applications/wexflow/Wexflow.Server/appsettings.json. The logs are written in /Applications/wexflow/Wexflow.Server/Wexflow.log.
 
 # Designer 
 
@@ -390,3 +359,96 @@ A user who has restricted rights has only access to the "Dashboard" page and the
 ### Profiles
 
 The "Profiles" page allows to assign workflows to users. Once the workflow assigned, the user can run it, modify it and delete it.
+
+# Configuration
+
+Wexflow works out of the box with **zero configuration**. You can install it and start running workflows immediately.
+
+However, if you want to customize the behavior of the engine or environment, it’s helpful to know where the configuration files are and what they do. Below is an overview for both .NET 4.8 and .NET 9.0+ versions.
+
+## .NET 4.8
+
+When installing Wexflow on .NET 4.8, the following folders are created:
+
+- `C:\Wexflow\` — Main configuration folder
+- `C:\WexflowTesting\` — Contains test data for workflows
+
+Contents of `C:\Wexflow\`:
+
+- **[Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml)**  
+  Main configuration file of the Wexflow server. Its path can be customized in  
+  `C:\Program Files\Wexflow\Wexflow.Server.exe.config`.
+
+- **Database/**  
+  Contains the internal database used by the Wexflow engine.
+
+- **Workflows/**  
+  Default folder for workflows. Used for hot reloading if  
+  [`EnableWorkflowsHotFolder`](https://github.com/aelassas/wexflow/wiki/Configuration) is enabled.
+
+- **Temp/**  
+  Temporary working directory.
+
+- **Tasks/** *(optional)*  
+  Can contain `.dll` files for [custom tasks](https://github.com/aelassas/Wexflow/wiki/Custom-tasks).
+
+- **Workflow.xsd**  
+  XML Schema Definition file for validating workflows.
+
+- **GlobalVariables.xml**  
+  Stores [global variables](https://github.com/aelassas/Wexflow/wiki/Global-variables) accessible across workflows.
+
+- **TasksNames.json**  
+  Maps task names for use in the Designer interface. Refer to  
+  [Tasks documentation](https://github.com/aelassas/Wexflow/wiki/Tasks-documentation).
+
+- **TasksSettings.json**  
+  Defines default task settings used by the Designer.
+
+Log files:
+- Daily logs are written to `C:\Program Files\Wexflow\Wexflow.log`.
+- Archived logs follow this pattern: `Wexflow.logyyyyMMdd`.
+
+
+
+## .NET 9.0+
+
+On .NET 9.0+, Wexflow supports **cross-platform configuration**:
+
+### Windows
+- Folders:  
+  `C:\Wexflow-dotnet-core\` and `C:\WexflowTesting\`
+
+- Main config:  
+  `C:\Wexflow-dotnet-core\Wexflow.xml` (configured via `Wexflow.Server\appsettings.json`)
+
+- Logs:  
+  Written to `Wexflow.Server\Wexflow.log`
+
+
+
+### Linux
+- Folders:  
+  `/opt/wexflow/Wexflow/` and `/opt/wexflow/WexflowTesting/`
+
+- Main config:  
+  `/opt/wexflow/Wexflow/Wexflow.xml` (configured via `/opt/wexflow/Wexflow.Server/appsettings.json`)
+
+- Logs:  
+  Written to `/opt/wexflow/Wexflow.Server/Wexflow.log`
+
+
+
+### macOS
+- Folders:  
+  `/Applications/wexflow/Wexflow/` and `/Applications/wexflow/WexflowTesting/`
+
+- Main config:  
+  `/Applications/wexflow/Wexflow/Wexflow.xml` (configured via `/Applications/wexflow/Wexflow.Server/appsettings.json`)
+
+- Logs:  
+  Written to `/Applications/wexflow/Wexflow.Server/Wexflow.log`
+
+
+
+For advanced setup, see the full [Configuration documentation](https://github.com/aelassas/Wexflow/wiki/Configuration).
