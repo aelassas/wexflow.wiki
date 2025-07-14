@@ -2,7 +2,7 @@ Wexflow needs zero-configuration. However, if you want to change the configurati
 
 # Wexflow Server
 
-# .NET 4.8 (Windows Service)
+# .NET 4.8
 
 You can configure Wexflow Server from C:\Program Files\Wexflow\Wexflow.Server.exe.config:
 
@@ -91,7 +91,7 @@ You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 
 Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET 9.0+ version.
 
-## .NET 4.8 (Windows Service)
+## .NET 4.8
 
 Wexflow.xml is located in: C:\Wexflow\Wexflow.xml
 
@@ -262,7 +262,7 @@ It is possible to format date and time in the backend through **DateTimeFormat**
 
 If this setting option is modified, you must restart Wexflow server to take it into consideration.
 
-## .NET 4.8 (Windows Service)
+## .NET 4.8
 
 To change the setting option **DateTimeFormat** simply open the settings file C:\Program Files\Wexflow\Wexflow.Server.exe.config and edit the setting option.
 
