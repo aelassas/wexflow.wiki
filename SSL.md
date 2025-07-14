@@ -4,7 +4,7 @@
    1. [.NET 4.8](#net-48)
    1. [.NET 9.0+](#net-90)
 1. [Development Certificates (Self-Signed)](#development-certificates-self-signed)
-1. [Backend](#backend)
+1. [Admin Panel](#admin-panel)
 1. [.NET 9.0+](#net-90-1)
    1. [Prerequisites](#prerequisites)
      1. [Windows](#windows)
