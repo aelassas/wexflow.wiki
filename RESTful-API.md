@@ -22,14 +22,33 @@ Basic base64(admin:sha256(wexflow2018))
 
 The default password of the user `admin` is `wexflow2018`. You can change it from the admin panel.
 
-You can access Swagger UI from: http://localhost:8000/
+You can access Swagger UI from: http://localhost:8000/swagger/
 
 Some api routes may not be listed here, check Swagger UI for full list.
 
-Here are some client samples:
-* [C# client](https://github.com/aelassas/wexflow/wiki/C%23-Client)
-* [JavaScript client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)
-* [PHP client](https://github.com/aelassas/wexflow/wiki/PHP-client)
+## Security Considerations
+
+For production environments, it is strongly recommended to use [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL) to encrypt all communication between clients and the Wexflow server.
+
+Currently, Wexflow RESTful API uses **Basic Access Authentication** with **SHA-256 hashed passwords**. While this provides minimal protection, it has several security limitations.
+
+To address these issues, a future update will introduce a more secure authentication mechanism based on **JWT (JSON Web Tokens)** and **PBKDF2-encrypted passwords**. This migration aims to significantly improve security by:
+
+- Eliminating the exposure risks of basic authentication headers
+- Introducing token expiration and refresh handling
+- Using stronger password hashing with salting and key stretching (PBKDF2)
+
+Until this update is released, securing Wexflow behind **HTTPS** and using strong credentials is essential for reducing potential vulnerabilities.
+
+## Sample Clients
+
+You can use the Wexflow RESTful API from any language that supports HTTP. Below are example clients provided for reference:
+
+- [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)
+- [JavaScript Client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)
+- [PHP Client](https://github.com/aelassas/wexflow/wiki/PHP-client)
+
+These samples demonstrate how to authenticate, trigger workflows, and interact with the Wexflow API.
 
 ## Dashboard
 **GET** http://localhost:8000/api/v1/status-count
