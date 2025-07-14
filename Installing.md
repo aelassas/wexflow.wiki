@@ -174,7 +174,7 @@ nssm remove WexflowServer confirm
 Follow these steps to run Wexflow using the .NET (Console App) version on Linux:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
+2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/opt/`
 3. Add permissions:
    ```bash
    sudo chown -R $USER:$USER /opt/wexflow
@@ -415,7 +415,7 @@ Wexflow is now updated and running.
 Follow these steps to run Wexflow using the .NET (Console App) version on macOS:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
+2. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/Applications/`
 
 That's it. You can run Wexflow as follows:
 
@@ -426,7 +426,7 @@ dotnet Wexflow.Server.dll
 
 You can open the admin panel at: http://localhost:8000/
 
-You can sign in to the admin panel using the following credentials:
+You can sign in using the following credentials:
 
 * **Username**: admin
 * **Password**: wexflow2018
