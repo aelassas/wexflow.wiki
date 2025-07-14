@@ -84,7 +84,7 @@ Follow these steps to run Wexflow using the .NET (Console App) version on Window
 
 1. Install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 2. Download and extract the latest [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest)
-3. Double-click on "install.bat" to install the configuration files
+3. Double-click on `install.bat` to install the configuration files (the database will **not** be overwritten).
 
 That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
 
