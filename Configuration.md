@@ -1,8 +1,25 @@
-Wexflow needs zero-configuration. However, if you want to change the configuration you can read this page.
+# Wexflow Configuration Guide
 
-# Wexflow Server
+Wexflow works out of the box with zero configuration. However, if you want to customize settings, this page explains how to configure Wexflow server and its main configuration files.
 
-# .NET 4.8
+## Table of Contents
+
+1. [Wexflow Server Configuration](#wexflow-server-configuration)  
+   1. [.NET 4.8](#net-48)  
+   2. [.NET 9.0+](#net-90)  
+2. [Wexflow.xml Configuration File](#wexflowxml-configuration-file)  
+   1. [.NET 4.8](#net-48-1)  
+   2. [.NET 9.0+](#net-90-1)  
+      - [Windows](#windows)  
+      - [Linux](#linux)  
+      - [macOS](#macos)  
+3. [Backend Settings](#backend-settings)  
+   1. [.NET 4.8](#net-48-2)  
+   2. [.NET 9.0+](#net-90-2)  
+
+## Wexflow Server Configuration 
+
+### .NET 4.8
 
 You can configure Wexflow Server from C:\Program Files\Wexflow\Wexflow.Server.exe.config:
 
@@ -60,7 +77,7 @@ LogLevel options:
 * Minimum: Only last workflow log.
 * None: No logs.
 
-# .NET 9.0+
+### .NET 9.0+
 
 You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 
@@ -87,11 +104,14 @@ You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 }
 ```
 
-# Wexflow.xml
+## Wexflow.xml Configuration File
 
-Wexflow.xml is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET 9.0+ version.
+Wexflow.xml is the main configuration file of Wexflow server. Its path is configured from:
 
-## .NET 4.8
+* .NET 4.8 — in `C:\Program Files\Wexflow\Wexflow.Server.exe.config`
+* .NET 9.0+ — in `Wexflow.Server/appsettings.json`
+
+### .NET 4.8
 
 Wexflow.xml is located in: C:\Wexflow\Wexflow.xml
 
@@ -110,7 +130,7 @@ Below is the configuration file Wexflow.xml for the .NET version:
   <Setting name="tasksNamesFile" value="C:\Wexflow\TasksNames.json" />
   <Setting name="tasksSettingsFile" value="C:\Wexflow\TasksSettings.json" />
   <Setting name="globalVariablesFile" value="C:\Wexflow\GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=C:\Wexflow\Database\Wexflow.sqlite;Version=3;" />
@@ -124,8 +144,6 @@ Below is the configuration file Wexflow.xml for the .NET version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=C:\Wexflow\Database\Wexflow.db; Connection=direct" />-->
-  <!-- Oracle -->
-  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflow;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
@@ -140,9 +158,9 @@ Wexflow ships with 6 persistence providers. You can choose from the following `d
 
 If you change the persistence provider, don't forget to update `connectionString` setting.
 
-## .NET 9.0+
+### .NET 9.0+
 
-### Windows
+#### Windows
 
 For the .NET 9.0+ version on Windows, Wexflow.xml is located in: C:\Wexflow-netcore\Wexflow.xml
 
@@ -161,7 +179,7 @@ Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
   <Setting name="tasksNamesFile" value="C:\Wexflow-netcore\TasksNames.json" />
   <Setting name="tasksSettingsFile" value="C:\Wexflow-netcore\TasksSettings.json" />
   <Setting name="globalVariablesFile" value="C:\Wexflow-netcore\GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=C:\Wexflow-netcore\Database\Wexflow.sqlite;Version=3;" />
@@ -175,12 +193,10 @@ Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow_netcore;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=C:\Wexflow-netcore\Database\Wexflow.db; Connection=direct" />-->
-  <!-- Oracle -->
-  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
-### Linux
+#### Linux
 
 For the .NET 9.0+ version on Linux, Wexflow.xml is located in: /opt/wexflow/Wexflow/Wexflow.xml
 
@@ -218,7 +234,7 @@ Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
 </Wexflow>
 ```
 
-### macOS
+#### macOS
 
 For the .NET 9.0+ version on Linux, Wexflow.xml is located in: /Applications/wexflow/Wexflow/Wexflow.xml
 
@@ -237,7 +253,7 @@ Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
   <Setting name="tasksNamesFile" value="/Applications/wexflow/Wexflow/TasksNames.json" />
   <Setting name="tasksSettingsFile" value="/Applications/wexflow/Wexflow/TasksSettings.json" />
   <Setting name="globalVariablesFile" value="/Applications/wexflow/Wexflow/GlobalVariables.xml" />
-  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB or Oracle -->
+  <!-- SQLite or MongoDB or SQLServer or PostgreSQL or MySQL or LiteDB -->
   <Setting name="dbType" value="SQLite" />
   <!-- SQLite -->
   <Setting name="connectionString" value="Data Source=/Applications/wexflow/Wexflow/Database/Wexflow.sqlite;Version=3;" />
@@ -251,21 +267,19 @@ Below is the configuration file Wexflow.xml for the .NET 9.0+ version:
   <!--<Setting name="connectionString" value="Server=localhost;Database=wexflow_netcore;Uid=root;Pwd=pwd;Port=3306" />-->
   <!-- LiteDB -->
   <!--<Setting name="connectionString" value="Filename=/Applications/wexflow/Wexflow/Database/Wexflow.db; Connection=direct" />-->
-  <!-- Oracle -->
-  <!--<Setting name="connectionString" value="Data Source=localhost:1521/wexflownetcore;User Id=SYSTEM;Password=pwd;" />-->
 </Wexflow>
 ```
 
-# Backend
+## Admin Panel
 
 It is possible to format date and time in the backend through **DateTimeFormat** setting option. The date is local and can be formatted however you want. The default format is **dd-MM-yyyy HH:mm:ss**. 
 
-If this setting option is modified, you must restart Wexflow server to take it into consideration.
+If you modify this setting, you must restart the Wexflow server to apply changes.
 
-## .NET 4.8
+### .NET 4.8
 
 To change the setting option **DateTimeFormat** simply open the settings file C:\Program Files\Wexflow\Wexflow.Server.exe.config and edit the setting option.
 
-## .NET 9.0+
+### .NET 9.0+
 
 To change the setting option **DateTimeFormat** simply open the settings file Wexflow.Server/appsettings.json and edit the setting option.
