@@ -241,12 +241,12 @@ Wexflow supports hot reloading from a default folder called `Workflows` if you w
 
 ### How Tasks Communicate
 
-State is transferred between tasks through `selectFiles` and through `selectEntities` settings.
+State is transferred between tasks through `selectFiles` and `selectEntities` settings.
 
 This works the following way:
 
 1. A task in a workflow does its job and produces files which it stores in a collection.
-2. Another task (must be in the same workflow) can afterwards reference those files with the selectFiles XML property, specifying the ID of the task that produced the required files. It then can use these files to do its own job.
+2. Another task (must be in the same workflow) can afterwards reference those files with the `selectFiles` XML property, specifying the ID of the task that produced the required files. It then can use these files to do its own job.
 
 More visually (from the examples):
 
@@ -268,6 +268,8 @@ More visually (from the examples):
     </Tasks>
 </Workflow>
 ```
+
+`selectFiles` can also load files through custom tags. Refer to [Xslt](https://github.com/aelassas/wexflow/wiki/Xslt) task for this.
 
 `selectEntities` setting works the same way as `selectFiles`. The only difference is that `selectEntities` is designed to be used for tasks that manipulate custom objects from a database or from web services in customm tasks. To go further, read this [documentation](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#entities) regarding entities.
 
