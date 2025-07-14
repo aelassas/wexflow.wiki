@@ -123,7 +123,6 @@ If you're building [custom tasks](https://github.com/aelassas/wexflow/wiki/Custo
 
 > Tip: Use the `TasksNames.json` and `TasksSettings.json` files in the Wexflow configuration folder to customize task metadata used by the Designer UI.
 
-
 #### What This Workflow Does
 
 When triggered, Wexflow:
@@ -271,7 +270,7 @@ More visually (from the examples):
 
 `selectFiles` can also load files through custom tags. Refer to [Xslt](https://github.com/aelassas/wexflow/wiki/Xslt) task for this.
 
-`selectEntities` setting works the same way as `selectFiles`. The only difference is that `selectEntities` is designed to be used for tasks that manipulate custom objects from a database or from web services in customm tasks. To go further, read this [documentation](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#entities) regarding entities.
+`selectEntities` setting works the same way as `selectFiles`. The only difference is that `selectEntities` is designed to be used for tasks that manipulate custom objects from a database or web services in custom tasks. To go further, read this [documentation](https://github.com/aelassas/Wexflow/wiki/Custom-tasks#entities) regarding entities.
 
 ## Wexflow Manager
 
