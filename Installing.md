@@ -9,12 +9,12 @@
    1. [Configuration](#configuration)  
    1. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
    1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
-1. [Linux (.NET)](#linux-net-90)  
+1. [Linux (.NET 9.0+)](#linux-net-90)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
    1. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
    1. [MongoDB Configuration](#mongodb-configuration)  
    1. [Updating Wexflow](#updating-wexflow)  
-1. [macOS (.NET)](#macos-net-90)  
+1. [macOS (.NET 9.0+)](#macos-net-90)  
 
 # Introduction
 
