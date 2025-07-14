@@ -1,4 +1,4 @@
-Wexflow Server is a standalone language-agnostic solution that can be integrated to an app that runs PHP, NodeJS, Ruby, Python, etc. via a RESTful API.
+Wexflow Server is a standalone language-agnostic solution that can be integrated to an app that runs PHP, NodeJS, .NET, Ruby, Python, etc. via a RESTful API.
 
 Basic access authentication is used for all API endpoints. Thus, Authorization header must be set in every API call.
 
