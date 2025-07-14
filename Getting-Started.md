@@ -1,4 +1,10 @@
-# Table of Contents
+# Getting Started Guide
+
+Welcome to Wexflow! This guide will help you quickly understand how to start using Wexflow for workflow automation. Whether you are new to Wexflow or workflow automation in general, this guide will walk you through the basics step by step.
+
+Wexflow is a powerful and flexible workflow engine that lets you create automated workflows easily. You can design workflows using a visual designer, write them in XML or JSON, and run them on your computer or server.
+
+## Table of Contents
 
 1. [Prerequisites](#prerequisites)
 1. [Designer Overview](#designer-overview)
@@ -22,13 +28,13 @@
    1. [.NET 4.8](#net-48)
    1. [.NET 9.0+](#net-90)
 
-# Prerequisites
+## Prerequisites
 
 Before you begin, make sure Wexflow is installed on your system.  
 
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
 
-# Designer Overview
+## Designer Overview
 
 Wexflow makes it easy to create automated workflows using different methods, depending on your preference or technical level.
 
@@ -45,7 +51,7 @@ You can design workflows in the following ways:
 
 Whether you choose the UI Designer or go with XML/JSON files, all workflows follow the same structure and logic. If you're just getting started, the UI Designer is a great place to begin!
 
-# Workflow Syntax
+## Workflow Syntax
 
 ### Workflow Sample
 
@@ -237,7 +243,7 @@ To disable a workflow, set:
 
 Wexflow supports hot reloading from a default folder called `Workflows` if you want to work with XML files without using the Designer. If the setting [EnableWorkflowsHotFolder](https://github.com/aelassas/wexflow/wiki/Configuration) is enabled in the configuration file, any XML placed in the `Workflows` folder will be automatically picked up by Wexflow. This allows you to create, update, or remove workflows on the fly by simply editing files in that folder — no need to restart the service or reload manually.
 
-### How tasks communicate between each other?
+### How Tasks Communicate
 
 State is transferred between tasks through selectFiles and through selectEntities settings.
 
@@ -371,13 +377,13 @@ A user who has restricted rights has only access to the "Dashboard" page and the
 
 The "Profiles" page allows to assign workflows to users. Once the workflow assigned, the user can run it, modify it and delete it.
 
-# Configuration
+## Configuration
 
 Wexflow works out of the box with **zero configuration**. You can install it and start running workflows immediately.
 
 However, if you want to customize the behavior of the engine or environment, it’s helpful to know where the configuration files are and what they do. Below is an overview for both .NET 4.8 and .NET 9.0+ versions.
 
-## .NET 4.8
+### .NET 4.8
 
 When installing Wexflow on .NET 4.8, the following folders are created:
 
@@ -422,11 +428,11 @@ Log files:
 
 
 
-## .NET 9.0+
+### .NET 9.0+
 
 On .NET 9.0+, Wexflow supports **cross-platform configuration**:
 
-### Windows
+#### Windows
 - Folders:  
   `C:\Wexflow-dotnet-core\` and `C:\WexflowTesting\`
 
@@ -438,7 +444,7 @@ On .NET 9.0+, Wexflow supports **cross-platform configuration**:
 
 
 
-### Linux
+#### Linux
 - Folders:  
   `/opt/wexflow/Wexflow/` and `/opt/wexflow/WexflowTesting/`
 
@@ -450,7 +456,7 @@ On .NET 9.0+, Wexflow supports **cross-platform configuration**:
 
 
 
-### macOS
+#### macOS
 - Folders:  
   `/Applications/wexflow/Wexflow/` and `/Applications/wexflow/WexflowTesting/`
 
