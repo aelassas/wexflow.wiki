@@ -23,7 +23,7 @@
 
 
 # Introduction
-HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both the Windows Service version (.NET 4.8) and the Console App version (.NET 9.0+).
+HTTPS/SSL support is available in Wexflow starting from version 9.2. You can enable it for both .NET 4.8 version and .NET 9.0+ version.
 
 # Installation Options
 
@@ -35,7 +35,7 @@ You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) usin
 * wexflow-x.x-windows-x86.exe (32-bit)
 
 ## .NET 9.0+
-You can install Wexflow as a cross-platform app/service on Windows, Linux, or macOS using one of the following [packages](https://github.com/aelassas/wexflow/releases/latest):
+You can install Wexflow as a cross-platform app/service (targeting .NET 9.0+) on Windows, Linux, or macOS using one of the following [packages](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-netcore.zip
 * wexflow-x.x-linux-netcore.zip
 * wexflow-x.x-macos-netcore.zip
