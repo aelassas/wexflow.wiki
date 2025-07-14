@@ -253,7 +253,7 @@ sudo nano /etc/apache2/sites-enabled/wexflow.conf
 ```
 
 With the following content:
-```
+```apache
 Listen 8011
 <VirtualHost *:8011>
  # The ServerName directive sets the request scheme, hostname and port that
