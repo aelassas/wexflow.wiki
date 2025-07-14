@@ -2,7 +2,13 @@ Wexflow is easy to install and needs zero configuration. It can be installed and
 
 This section shows how to install the .NET version on Windows, and how to install the .NET Core version on Windows, Linux or macOS.
 
-# Windows (.NET)
+# Installing Wexflow as a Windows Service (.NET 4.8)
+
+You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
+* wexflow-x.x-windows-x64.exe (64-bit)
+* wexflow-x.x-windows-x86.exe (32-bit)
+
+### Installation Instructions
 
 1. Install [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)
 1. Download the latest release of Wexflow
@@ -13,7 +19,7 @@ After Wexflow is installed a Windows Service named Wexflow is installed and star
 
 The following menus are added in the start menu:
 
-* The "Backend" menu opens the backend.
+* The "Admin Panel" menu opens the Admin Panel.
 * The "Configuration" menu opens the configuration folder of Wexflow.
 * The "Documentation" menu opens the documentation folder of Wexflow.
 * The "Logs" menu opens the log file of the day.
@@ -26,16 +32,16 @@ The following menus are added in the start menu:
 * The "Install LiteDB samples" menu installs LiteDB workflow samples.
 * The "Install Oracle samples" menu installs Oracle workflow samples.
 
-Here are the credentials to sign in from the backend or Wexflow Manager:
+The admin panel is accessible at: http://localhost:8000/
+
+You can sign in to the admin panel or **Wexflow Manager** using the following credentials:
 
 * **Username**: admin
 * **Password**: wexflow2018
 
-Once logged in, you can change the password from the backend.
+Once logged in, you can change the password from the admin panel.
 
-You can host the backend on a web server if you want to.
-
-You can choose from [7 persistence providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers):
+You can choose from [6 persistence providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers):
 
 * SQLite (Default)
 * MongoDB
@@ -43,11 +49,16 @@ You can choose from [7 persistence providers](https://github.com/aelassas/wexflo
 * PostgreSQL
 * MySQL
 * LiteDB
-* Oracle
 
 See [configration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
 
-To install the backend on a web server, simply copy the content of the folder `C:\Program Files\Wexflow\Backend\` in the web server. If you want to install the backend on another machine, simply edit the configuration file `js/settings.js`:
+## Installing the Admin Panel on a Web Server
+
+You can also host Wexflow Admin Panel on any web server.
+
+To install the admin panel on a web server: 
+1. Copy the contents of the folder `C:\Program Files\Wexflow\Admin\` to your web server's root or desired directory.
+2. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
 
 ```js
 window.Settings = (function () {
@@ -62,40 +73,56 @@ window.Settings = (function () {
 })();
 ```
 
-Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the `port` if Wexflow is running on a port different from 8000.
+3. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
+4. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
+5. If your Wexflow server uses a different port, update the port value accordingly. 
+6. If you're using HTTPS on your server, be sure to update the `Uri` value to use `https://` instead of `http://`.
 
 # Windows (.NET Core)
 
-1. Download and install [ASP.NET Core 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
-3. Double-click on "install.bat" to install the configuration files of Wexflow
+Follow these steps to run Wexflow using the .NET Core (Console App) version on Windows:
 
-That's it. Double-click on "run.bat" to start Wexflow workflow server
+1. Install [ASP.NET Core 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+2. Download and extract the latest [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest)
+3. Double-click on "install.bat" to install the configuration files
 
-To open the backend, go to "Backend" folder and double-click on the file "index.html".
+That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
 
-The credentials are the same listed in Windows .NET section.
+### Accessing the Admin Panel
+
+Once the server is running, the admin panel will be accessible at: http://localhost:8000/
+
+You can sign in to the admin panel using the following credentials:
+
+* **Username**: admin
+* **Password**: wexflow2018
+
+### Configuration
+
+You can find detailed instructions about configuration [here](https://github.com/aelassas/wexflow/wiki/Configuration#net-core).
 
 # Linux (.NET Core)
 
-1. Download and install [ASP.NET Core 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+Follow these steps to run Wexflow using the .NET Core (Console App) version on Linux:
+
+1. Download and install [ASP.NET Core 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /opt/
 3. Add permissions:
-
-```bash
-sudo chown -R $USER:$USER /opt/wexflow
-sudo chmod +x /opt/wexflow/install.sh
-```
+   ```bash
+   sudo chown -R $USER:$USER /opt/wexflow
+   sudo chmod +x /opt/wexflow/install.sh
+   ```
 
 4. Install wexflow systemd service:
+   ```bash
+   sudo /opt/wexflow/install.sh
+   ```
 
-```bash
-sudo /opt/wexflow/install.sh
-```
+Wexflow is now installed and the admin panel will be accessible at: http://localhost:8000/
 
-That's it. Wexflow is installed. Swagger is accessible from: http://\<hostname\>:8000
+## Installing the Admin Panel on NGINX
 
-Now, we will install the backend on NGINX. 
+To install the admin panel on NGINX, follow these steps:
 
 First, install NGINX:
 
@@ -104,7 +131,7 @@ sudo apt update
 sudo apt install nginx-full
 ```
 
-Then, add the backend to NGINX:
+Then, add the admin panel to NGINX:
 
 ```bash
 sudo nano /etc/nginx/sites-enabled/default
@@ -112,10 +139,10 @@ sudo nano /etc/nginx/sites-enabled/default
 
 Add the following configuration:
 
-```
+```nginx
 server {
     listen 8011;
-    root /opt/wexflow/Backend;
+    root /opt/wexflow/Admin;
     index index.html;
 
     access_log /var/log/nginx/wexflow.access.log;
@@ -136,11 +163,16 @@ sudo nginx -t
 sudo systemctl restart nginx.service
 ```
 
-That's it! the backend is installed and accessible from: http://\<hostname\>:8011
+That's it! the admin panel is installed and accessible from: http://\<hostname\>:8011
 
-The credentials are the same listed in Windows .NET section.
+Use the same credentials listed in the Windows section:
 
-If you want to use Apache instead of NGINX, install apache2:
+* **Username**: admin
+* **Password**: wexflow2018
+
+## Installing the Admin Panel on Apache2
+
+To use Apache instead of NGINX, install apache2:
 
 ```bash
 sudo apt update
@@ -166,9 +198,9 @@ Listen 8011
  #ServerName www.example.com
 
  ServerAdmin webmaster@localhost
- DocumentRoot /opt/wexflow/Backend
+ DocumentRoot /opt/wexflow/Admin
 
- <Directory "/opt/wexflow/Backend">
+ <Directory "/opt/wexflow/Admin">
    DirectoryIndex index.html
    AllowOverride All
    Require all granted
@@ -200,7 +232,7 @@ sudo a2ensite wexflow.conf
 sudo systemctl reload apache2
 ```
 
-If you want to install the backend on another machine, you’ll need to edit the configuration file `js/settings.js`:
+If you want to install the admin panel on another machine, you’ll need to edit the configuration file `js/settings.js`:
 
 ```js
 window.Settings = (function () {
@@ -217,7 +249,9 @@ window.Settings = (function () {
 
 Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port 8000 is open in the firewall. You can also change the `port` if Wexflow is running on a port different from 8000.
 
-If you want to use MongoDB [persistence provider](https://github.com/aelassas/wexflow/wiki/Persistence-Providers), you must update `/opt/wexflow/wexflow.service` as follows:
+## MongoDB
+
+To use MongoDB [persistence provider](https://github.com/aelassas/wexflow/wiki/Persistence-Providers), update `/opt/wexflow/wexflow.service` file as follows:
 
 ```
 [Unit]
@@ -262,9 +296,57 @@ sudo /opt/wexflow/install.sh
 
 That's it. Wexflow is updated.
 
+For SQL Server, MySQL, PostgreSQL, or Oracle, adjust the `Wants=` and `After=` fields with the corresponding service names.
+
+## Updating Wexflow
+
+To update Wexflow to a newer version, follow these steps:
+
+1. **Back up the existing `Wexflow` folder:**
+
+    ```bash
+    cp -r /opt/wexflow/Wexflow ~/Wexflow-backup
+    ```
+
+2. **Remove the current Wexflow installation:**
+
+    ```bash
+    sudo rm -rf /opt/wexflow
+    ```
+
+3. **Download and extract the latest [Wexflow .NET Core Linux package](https://github.com/aelassas/wexflow/releases/latest) into `/opt/`:**
+
+    ```bash
+    cd /opt
+    # download and extract wexflow-x.x-linux-netcore.zip
+    ```
+
+4. **Restore the backed-up `Wexflow` folder:**
+
+    ```bash
+    mv ~/Wexflow-backup /opt/wexflow/Wexflow
+    ```
+
+5. **Set the correct permissions:**
+
+    ```bash
+    sudo chown -R $USER:$USER /opt/wexflow
+    sudo chmod +x /opt/wexflow/install.sh
+    ```
+
+6. **Reinstall and restart the systemd service:**
+
+    ```bash
+    sudo /opt/wexflow/install.sh
+    ```
+
+Wexflow is now updated and running.
+
 # macOS (.NET Core)
 
-1. Download and install [ASP.NET Core 8.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+Follow these steps to run Wexflow using the .NET Core (Console App) version on macOS:
+
+1. Download and install [ASP.NET Core 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 2. Download and extract [Wexflow's .NET Core package](https://github.com/aelassas/wexflow/releases/latest) in /Applications/
 
 That's it. You can run Wexflow as follows:
@@ -274,6 +356,9 @@ cd /Applications/wexflow/Wexflow.Server
 dotnet Wexflow.Server.dll
 ```
 
-You can open the backend by opening /Applications/wexflow/Backend/index.html on a browser.
+You can open the admin panel at: http://localhost:8000/
 
-The credentials are the same listed in Windows .NET section.
+You can sign in to the admin panel using the following credentials:
+
+* **Username**: admin
+* **Password**: wexflow2018
