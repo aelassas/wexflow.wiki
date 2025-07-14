@@ -1,5 +1,6 @@
 ## Table of Contents
 
+1. [Prerequisites](#prerequisites)
 1. [.NET 4.8](#net-48)
 1. [.NET 9.0+](#net-90)
 1. [Designer](#designer)
@@ -19,6 +20,12 @@
    1. [History](#history)
    1. [Users](#users)
    1. [Profiles](#profiles)
+
+# Prerequisites
+
+Before you begin, make sure Wexflow is installed on your system.  
+
+You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
 
 # .NET 4.8
 
@@ -42,7 +49,7 @@ The logs are written in C:\Program Files\Wexflow\Wexflow.log. There is one log f
 
 # .NET 9.0+
 
-In the .NET Core version: 
+In the .NET 9.0+ version: 
 - **Windows**: The folders C:\Wexflow-dotnet-core\ and C:\WexflowTesting\ are created. The path of the main configuration file C:\Wexflow-dotnet-core\Wexflow.xml can be configured from Wexflow.Server\appsettings.json. The logs are written in Wexflow.Server\Wexflow.log.
 - **Linux**: The folders /opt/wexflow/Wexflow/ and /opt/wexflow/WexflowTesting/ are created. The path of the main configuration file /opt/wexflow/Wexflow/Wexflow.xml can be configured from /opt/wexflow/Wexflow.Server/appsettings.json. The logs are written in /opt/wexflow/Wexflow.Server/Wexflow.log.
 - **macOS**: The folders /Applications/wexflow/Wexflow/ and /Applications/wexflow/WexflowTesting/ are created. The path of the main configuration file /Applications/wexflow/Wexflow/Wexflow.xml can be configured from /Applications/wexflow/Wexflow.Server/appsettings.json. The logs are written in /Applications/wexflow/Wexflow.Server/Wexflow.log.
