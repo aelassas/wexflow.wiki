@@ -54,12 +54,12 @@ The following menus are added in the start menu:
 
 The admin panel is accessible at: http://localhost:8000/
 
-You can sign in to the admin panel or **Wexflow Manager** using the following credentials:
+You can sign in to the admin panel or [Wexflow Manager](https://github.com/aelassas/wexflow/wiki/Getting-Started#wexflow-manager) using the following credentials:
 
 * **Username**: admin
 * **Password**: wexflow2018
 
-Once logged in, you can change the password from the admin panel.
+Once logged in, you can change the password via the Admin Panel.
 
 You can choose from [6 persistence providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers):
 
@@ -98,9 +98,13 @@ window.Settings = (function () {
 1. If your Wexflow server uses a different port, update the `port` value accordingly. 
 1. If you're using HTTPS on your server, be sure to update the `Uri` value to use `https://` instead of `http://`.
 
+> **Important:**  
+> If your Wexflow backend server uses HTTPS/TLS, be sure to update the `Uri` value in `js/settings.js` to start with `"https://"` instead of `"http://"`.
+
+
 # Windows (.NET 9.0+)
 
-Follow these steps to run Wexflow using the .NET (Console App) version on Windows:
+Follow these steps to run Wexflow using the .NET 9.0+ version on Windows:
 
 1. Install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 1. Download and extract the latest [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest)
@@ -124,6 +128,8 @@ You can find detailed instructions about configuration [here](https://github.com
 ## Running Wexflow as a Windows Service using NSSM
 
 If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [NSSM (Non-Sucking Service Manager)](https://nssm.cc/), which provides better control over startup behavior and working directories.
+
+> **Note:** Running or installing Wexflow as a Windows Service requires Administrator privileges. When opening the Command Prompt to install the service with NSSM, make sure to run it as Administrator.
 
 ### Installing the Service
 
@@ -171,7 +177,9 @@ nssm remove WexflowServer confirm
 
 # Linux (.NET)
 
-Follow these steps to run Wexflow using the .NET (Console App) version on Linux:
+> **Note:** Installing systemd services, modifying permissions, and firewall rules on Linux require root or sudo privileges. Use `sudo` as needed when running commands.
+
+Follow these steps to run Wexflow using the .NET 9.0+ version on Linux:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/opt/`
@@ -180,7 +188,6 @@ Follow these steps to run Wexflow using the .NET (Console App) version on Linux:
    sudo chown -R $USER:$USER /opt/wexflow
    sudo chmod +x /opt/wexflow/install.sh
    ```
-
 1. Install wexflow systemd service:
    ```bash
    sudo /opt/wexflow/install.sh
@@ -229,7 +236,7 @@ server {
 }
 ```
 
-Check NGINX configuration and if it is successfull restart NGINX:
+Check NGINX configuration and if it is successful restart NGINX:
 
 ```bash
 sudo nginx -t
@@ -316,6 +323,9 @@ window.Settings = (function () {
 ```
 
 Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port `8000` is open. You can also change the `port` if Wexflow is running on a port different from `8000`.
+
+> **Important:**  
+> If your Wexflow backend server uses HTTPS/TLS, be sure to update the `Uri` value in `js/settings.js` to start with `"https://"` instead of `"http://"`.
 
 ## MongoDB Configuration
 
@@ -412,7 +422,7 @@ Wexflow is now updated and running.
 
 # macOS (.NET)
 
-Follow these steps to run Wexflow using the .NET (Console App) version on macOS:
+Follow these steps to run Wexflow using the .NET 9.0+ version on macOS:
 
 1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) in `/Applications/`
