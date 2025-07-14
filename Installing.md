@@ -135,9 +135,9 @@ If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended t
 nssm install WexflowServer
 ```
 1. In the NSSM GUI:
-   - **Application path**: `C:\Program Files\dotnet\dotnet.exe`
-   - **Arguments**: `Wexflow.Server.dll`
-   - **Startup directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\`
+   * **Application path**: `C:\Program Files\dotnet\dotnet.exe`
+   * **Arguments**: `Wexflow.Server.dll`
+   * **Startup directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\`
 
 1. Click **Install service**.
 
@@ -152,9 +152,9 @@ nssm start WexflowServer
 
 Once started, the Wexflow admin panel will be accessible at:
 
-- **URL**: http://localhost:8000/
-- **Username**: admin
-- **Password**: wexflow2018
+* **URL**: http://localhost:8000/
+* **Username**: admin
+* **Password**: wexflow2018
 
 ### Deleting the Wexflow Windows Service
 
