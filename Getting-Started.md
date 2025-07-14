@@ -34,7 +34,7 @@ Wexflow works out of the box with zero configuration. However, it's helpful to k
 
 ## .NET 4.8
 
-In .NET 4.8 version, after installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
+In the .NET 4.8 version, after installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are created. 
 
 The folder C:\Wexflow\ is the main configuration folder of Wexflow and contains the following elements:
 
