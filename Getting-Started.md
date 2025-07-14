@@ -118,6 +118,23 @@ This sample workflow is named **"Sample"** and is designed to **load files from 
    - **Action**: Moves the files loaded by the first task into the folder `C:\Output\`.  
    - It uses the `selectFiles` setting to reference the output of Task 1.
 
+##### Task Names
+
+Each task in a workflow must use a valid task name recognized by Wexflow. These task names correspond to built-in or custom tasks that define the specific action to be performed (e.g., file operations, database queries, sending emails, etc.).
+
+In the sample workflow above, we used two tasks:
+- `FilesLoader`: loads files from a specified folder.
+- `FilesMover`: moves files to another folder.
+
+You can find the full list of available task names, along with their descriptions, required settings, and usage examples in the official documentation:
+
+* [Wexflow Tasks Documentation](https://github.com/aelassas/wexflow/wiki/Tasks)
+
+If you're building [custom tasks](https://github.com/aelassas/wexflow/wiki/Custom-Tasks), make sure to register them properly and use unique names to avoid conflicts.
+
+> Tip: Use the `TasksNames.json` and `TasksSettings.json` files in the Wexflow configuration folder to customize task metadata used by the Designer UI.
+
+
 #### What This Workflow Does
 
 When triggered, Wexflow:
