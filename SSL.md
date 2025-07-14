@@ -75,9 +75,9 @@ window.Settings = (function () {
 If you installed .NET 4.8 version of Wexflow, the admin panel is located here: `C:\Program Files\Wexflow\Admin\`
 
 Otherwise, if you installed .NET 9.0+ version of Wexflow, the admin panel is located here:
-* Windows: `Admin\js\settings.js`
-* Linux: `/opt/wexflow/Admin/js/settings.js`
-* macOS: `/Applications/wexflow/Admin/js/settings.js`
+* Windows: `.\Admin`
+* Linux: `/opt/wexflow/Admin/`
+* macOS: `/Applications/wexflow/Admin/`
 
 The admin panel is accessible at: https://localhost:8000/
 
