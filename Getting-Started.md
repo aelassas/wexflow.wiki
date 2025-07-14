@@ -227,10 +227,6 @@ The execution graph is explained in the [samples section](https://github.com/ael
 
 To learn how to make your own workflows, you can check out the workflow samples availabe in the Designer, in the [samples](https://github.com/aelassas/Wexflow/wiki/Samples) section, and read the tasks documentation available in Configuration folder.
 
-If a new workflow is created or if an existing workflow is deleted or modified, you don't have to restart Wexflow Windows Service so that these modifications take effect. Wexflow engine will automatically detect the changes and reload, add or delete the workflow.
-
-To disable a workflow, you can set the enabled settings option of the workflow to false.
-
 ### Hot Reloading
 
 Wexflow detects changes and automatically adds, deletes, or reloads workflows. No service restart required.
