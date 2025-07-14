@@ -1,19 +1,19 @@
 # Table of Contents
 
 1. [Prerequisites](#prerequisites)
-1. [Designer](#designer)
+1. [Designer Overview](#designer-overview)
 1. [Workflow Syntax](#workflow-syntax)
    1. [Workflow Sample](#workflow-sample)
    1. [Workflow Configuration](#workflow-configuration)
    1. [Hot Reloading](#hot-reloading)
-   1. [How tasks communicate between each other?](#how-tasks-communicate-between-each-other)
+   1. [How Tasks Communicate](#how-tasks-communicate)
 1. [Wexflow Manager](#wexflow-manager)
 1. [Admin Panel](#admin-panel)
    1. [Login](#login)
-   1. [Password reset](#password-reset)
+   1. [Password Reset](#password-reset)
    1. [Dashboard](#dashboard)
-   1. [Manager](#manager)
-   1. [Designer](#designer-1)
+   1. [Workflow Manager](#workflow-manager)
+   1. [Workflow Designer](#workflow-designer)
    1. [Approval](#approval)
    1. [History](#history)
    1. [Users](#users)
@@ -28,13 +28,22 @@ Before you begin, make sure Wexflow is installed on your system.
 
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
 
-# Designer 
+# Designer Overview
 
-Workflows in Wexflow can be created using:
+Wexflow makes it easy to create automated workflows using different methods, depending on your preference or technical level.
 
-* UI Designer
-* XML
-* JSON
+You can design workflows in the following ways:
+
+- **UI Designer**  
+  This is a visual, drag-and-drop editor built into Wexflow’s web interface. It lets you create and manage workflows without writing any code. Ideal for beginners or users who prefer a user-friendly interface.
+
+- **XML**  
+  You can define workflows manually in XML files. This method gives you full control and flexibility over workflow configuration. It's great for developers or advanced users who want to customize workflows in detail.
+
+- **JSON**  
+  Similar to XML, but using JSON format. This is useful for users who are more comfortable with JSON syntax. It can also be used when integrating Wexflow into other systems or APIs that work with JSON.
+
+Whether you choose the UI Designer or go with XML/JSON files, all workflows follow the same structure and logic. If you're just getting started, the UI Designer is a great place to begin!
 
 # Workflow Syntax
 
@@ -226,6 +235,8 @@ To disable a workflow, set:
 <Setting name="enabled" value="false" />
 ```
 
+Wexflow supports hot reloading from a default folder called `Workflows` if you want to work with XML files without using the Designer. If the setting `EnableWorkflowsHotFolder` is enabled in the configuration file, any XML placed in the `Workflows` folder will be automatically picked up by Wexflow. This allows you to create, update, or remove workflows on the fly by simply editing files in that folder — no need to restart the service or reload manually.
+
 ### How tasks communicate between each other?
 
 State is transferred between tasks through selectFiles and through selectEntities settings.
@@ -322,13 +333,13 @@ To allow the admin panel sending emails, the SMPT configuration must be set in t
 
 After you sign in, you will arrive on the dashboard page. Wexflow gives you a beautiful dashboard to view real-time statistics on your workflows. Indeed, the "Dashboard" page gives you real-time statistics on workflows and will let you track your workflow server with ease and detail. From the dashboard, you can also filter the workflow entries by a keyword or by date. You can also order the workflow entries by date, by name, etc.
 
-### Manager
+### Workflow Manager
 
 ![Manager](https://wexflow.github.io/content/manager-6.1.0.png)
 
 The "Manager" page will let you manage your workflows. From this page you can start a workflow, suspend a running workflow, resume a suspended workflow, stop a running workflow and search for workflows.
 
-### Designer
+### Workflow Designer
 
 ![Designer](https://wexflow.github.io/content/designer-6.1.0.png)
 
