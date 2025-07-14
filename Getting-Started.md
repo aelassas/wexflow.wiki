@@ -4,7 +4,7 @@ After installing Wexflow, the folders C:\Wexflow\ and C:\WexflowTesting\ are cre
 
 The folder C:\Wexflow\ is the main configuration folder of Wexflow and contains the following elements:
 
-- **[Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml)** which is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config for the .NET version and from Wexflow.Server\appsettings.json for the .NET Core version.
+- **[Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml)** which is the main configuration file of Wexflow server. Its path can be configured from C:\Program Files\Wexflow\Wexflow.Server.exe.config.
 - **Database/** which contains the database of Wexflow workflow engine.
 - **Workflows/** which is workflows hot folder if hot reloading is enabled through [EnableWorkflowsHotFolder](https://github.com/aelassas/wexflow/wiki/Configuration) setting.
 - **Temp/** which is the temporary folder of Wexflow.
@@ -25,13 +25,45 @@ In the .NET Core version:
 - **Linux**: The folders /opt/wexflow/Wexflow/ and /opt/wexflow/WexflowTesting/ are created. The path of the main configuration file /opt/wexflow/Wexflow/Wexflow.xml can be configured from /opt/wexflow/Wexflow.Server/appsettings.json. The logs are written in /opt/wexflow/Wexflow.Server/Wexflow.log.
 - **macOS**: The folders /Applications/wexflow/Wexflow/ and /Applications/wexflow/WexflowTesting/ are created. The path of the main configuration file /Applications/wexflow/Wexflow/Wexflow.xml can be configured from /Applications/wexflow/Wexflow.Server/appsettings.json. The logs are written in /Applications/wexflow/Wexflow.Server/Wexflow.log.
 
+
+
 # Designer 
 
-Workflows can be designed through the UI Designer, XML or JSON.
+Workflows in Wexflow can be created using:
 
-It is recommended to understand workflows syntax (XML/JSON) in order to become familiar with this workflow engine.
+* UI Designer
+* XML
+* JSON
 
-Below is the configuration file of a workflow in XML:
+# XML Workflow
+
+Understanding XML/JSON syntax is essential to mastering Wexflow. Here is a sample workflow configuration:
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Workflow xmlns="urn:wexflow-schema" id="1" name="Sample" description="Sample workflow">
+  <Settings>
+    <Setting name="launchType" value="trigger" />
+    <Setting name="enabled" value="true" />
+    <Setting name="approval" value="false" />
+    <Setting name="enableParallelJobs" value="true" />
+    <Setting name="retryCount" value="0" />
+    <Setting name="retryTimeout" value="1500" />
+  </Settings>
+  <LocalVariables />
+  <Tasks>
+    <Task id="1" name="FilesLoader" description="Load files" enabled="true">
+      <Setting name="folder" value="C:\Input\" />
+    </Task>
+    <Task id="2" name="FilesMover" description="Move files" enabled="true">
+      <Setting name="selectFiles" value="1" />
+      <Setting name="destFolder" value="C:\Output\" />
+    </Task>
+  </Tasks>
+</Workflow>
+```
+
+Below are all the configuration options of a workflow (XML):
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -123,6 +155,16 @@ To learn how to make your own workflows, you can check out the workflow samples 
 If a new workflow is created or if an existing workflow is deleted or modified, you don't have to restart Wexflow Windows Service so that these modifications take effect. Wexflow engine will automatically detect the changes and reload, add or delete the workflow.
 
 To disable a workflow, you can set the enabled settings option of the workflow to false.
+
+### Hot Reloading
+
+Wexflow detects changes and automatically adds, deletes, or reloads workflows. No service restart required.
+
+To disable a workflow, set:
+
+```xml
+<Setting name="enabled" value="false" />
+```
 
 ### How tasks communicate between each other?
 
