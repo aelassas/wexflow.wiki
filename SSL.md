@@ -72,9 +72,9 @@ window.Settings = (function () {
 > **Important:**  
 > Make sure to update the `Uri` value to use **`"https://"`** instead of `"http://"`.
 
-If you installed Wexflow as a Windows Service, the admin panel is located here: `C:\Program Files\Wexflow\Admin\`
+If you installed .NET 4.8 version of Wexflow, the admin panel is located here: `C:\Program Files\Wexflow\Admin\`
 
-Otherwise:
+Otherwise, if you installed .NET 9.0+ version of Wexflow, the admin panel is located here:
 * Windows: `Admin\js\settings.js`
 * Linux: `/opt/wexflow/Admin/js/settings.js`
 * macOS: `/Applications/wexflow/Admin/js/settings.js`
