@@ -9,6 +9,7 @@
    1. [Wexflow Server](https://github.com/aelassas/wexflow/wiki/Configuration#wexflow-server)  
    1. [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml)  
    1. [Backend](https://github.com/aelassas/wexflow/wiki/Configuration#backend)  
+   1. [Authentication](https://github.com/aelassas/wexflow/wiki/Wexflow-Security)
 1. [Persistence Providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers)  
 1. [Getting Started](https://github.com/aelassas/wexflow/wiki/Getting-Started)  
 1. [Android App](https://github.com/aelassas/wexflow/wiki/Android-App)  
