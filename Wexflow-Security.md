@@ -1,14 +1,13 @@
 # Table of Contents
 
-1. [Wexflow Authentication Security](#wexflow-authentication-security)
+1. [Wexflow Security](#wexflow-security)
 1. [Production Security Recommendations](#production-security-recommendations)
 1. [JWT Configuration](#jwt-configuration)
     1. [.NET 4.8](#net-48)
     1. [.NET 9.0+](#net-90)
 1. [Summary](#summary)
 
-
-# Wexflow Authentication Security
+# Wexflow Security
 
 Wexflow uses a secure authentication mechanism based on:
 
