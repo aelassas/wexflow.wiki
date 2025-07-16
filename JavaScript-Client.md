@@ -1,11 +1,12 @@
 Here is a sample JavaScript client:
 ```js
+const baseUrl = 'http://localhost:8000/api/v1'
 const username = 'admin'
 const password = 'wexflow2018'
 const workflowId = 1
 
 async function login(user, pass, stayConnected = false) {
-  const res = await fetch(`http://localhost:8000/api/v1/login`, {
+  const res = await fetch(`${baseUrl}/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ username: user, password: pass, stayConnected })
@@ -19,7 +20,7 @@ async function login(user, pass, stayConnected = false) {
 
 try {
   const token = await login(username, password)
-  const res = await fetch(`http://localhost:8000/api/v1/start?w=${workflowId}`, {
+  const res = await fetch(`${baseUrl}/start?w=${workflowId}`, {
     method: 'POST',
     headers: { 'Authorization': `Bearer ${token}` }
   })
