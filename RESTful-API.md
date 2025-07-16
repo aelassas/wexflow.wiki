@@ -1,54 +1,61 @@
 Wexflow Server is a standalone language-agnostic solution that can be integrated to an app that runs PHP, NodeJS, .NET, Ruby, Python, etc. via a RESTful API.
 
-Basic access authentication is used for all API endpoints. Thus, Authorization header must be set in every API call.
+## JWT Authentication
+All Wexflow API endpoints are secured with JWT authentication. Every API request must include an `Authorization` header containing a valid Bearer token.
 
-Passwords must be hashed using the SHA256 algorithm. SHA256 is used for improved security.
-
-Here is a sample Authorization header for the user `admin`:
-
+To get a JWT token, call the following endpoint:
 ```
-Authorization Basic YWRtaW46MTdlNTc5OWRiODU4YzYyYmRhZTRhNmMwYmNkNzBiMGQzZTBlMDc2ODAyOTAyMmFhYWE1YmEzYTdhNmFjOTE1OA==
+POST http://localhost:8000/api/v1/login
 ```
 
-which corresponds to `username:sha256(password)` base64 encoded:
-
+With this JSON payload:
+```js
+{
+  'username': 'username',
+  'password': 'password',
+  'stayConnected': false,
+}
 ```
-Basic base64(admin:17e5799db858c62bdae4a6c0bcd70b0d3e0e0768029022aaaa5ba3a7a6ac9158)
+
+If the credentials are valid, you'll receive a response like:
+```js
+{
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+}
 ```
 
+Include the token in your `Authorization` header for all subsequent requests:
 ```
-Basic base64(admin:sha256(wexflow2018))
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 ```
 
-The default password of the user `admin` is `wexflow2018`. For your security, change the default password after your first login.
-
-You can access Swagger UI from: http://localhost:8000/swagger/
-
-Some api routes may not be listed here, check Swagger UI for full list.
-
-## Security Considerations
-
-For production environments, it is strongly recommended to use [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL) to encrypt all communication between clients and the Wexflow server.
-
-Currently, Wexflow RESTful API uses **Basic Access Authentication** with **SHA-256 hashed passwords**. While this provides minimal protection, it has several security limitations.
-
-To address these issues, a future update will introduce a more secure authentication mechanism based on **JWT (JSON Web Tokens)** and **PBKDF2-encrypted passwords**. This migration aims to significantly improve security by:
-
-- Eliminating the exposure risks of basic authentication headers
-- Introducing token expiration and refresh handling
-- Using stronger password hashing with salting and key stretching (PBKDF2)
-
-Until this update is released, securing Wexflow behind **HTTPS** and using strong credentials is essential for reducing potential vulnerabilities.
+The default password of the user `admin` is `wexflow2018`. For security reasons, change it after your first login.
 
 ## Sample Clients
 
-You can use the Wexflow RESTful API from any language that supports HTTP. Below are example clients provided for reference:
+You can consume the Wexflow API from any language. Below are example clients demonstrating login, token usage, and workflow interaction:
 
 - [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)
 - [JavaScript Client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)
 - [PHP Client](https://github.com/aelassas/wexflow/wiki/PHP-client)
 
 These samples demonstrate how to authenticate, trigger workflows, and interact with the Wexflow API.
+
+## Security Considerations
+
+Wexflow uses a secure authentication mechanism based on **JWT (JSON Web Tokens)**, **PBKDF2-encrypted passwords**, HttpOnly secure cookies and HTTPS/SSL. 
+
+For production environments, it is strongly recommended to use [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL) to encrypt all communication between clients and the Wexflow server.
+
+Securing Wexflow behind **HTTPS** and using strong credentials is essential for reducing potential vulnerabilities.
+
+These measures help protect against XSS, CSRF, brute force, token theft, and insecure password storage.
+
+## Swagger
+
+Wexflow provides a built-in Swagger interface for exploring and testing the API:: http://localhost:8000/swagger/
+
+Some api routes may not be listed here, check Swagger UI for full list.
 
 ## Dashboard
 **GET** http://localhost:8000/api/v1/status-count
