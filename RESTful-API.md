@@ -1,7 +1,7 @@
 Wexflow Server is a standalone language-agnostic solution that can be integrated to an app that runs PHP, NodeJS, .NET, Ruby, Python, etc. via a RESTful API.
 
 ## JWT Authentication
-All Wexflow API endpoints are secured with JWT authentication. Every API request must include an `Authorization` header containing a valid Bearer token.
+All Wexflow API endpoints are secured with JWT authentication. Every API request must include an `Authorization` header containing a valid **Bearer token**.
 
 To get a JWT token, call the following endpoint:
 ```
