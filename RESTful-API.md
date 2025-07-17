@@ -10,6 +10,8 @@
 # Introduction
 Wexflow Server is a standalone workflow engine that helps automate tasks such as file handling, data processing, report generation, and more. It is language-independent, which means you can use it with any technology—whether your app is built in PHP, Node.js, .NET, Python, Ruby, or something else. Wexflow provides a RESTful API so your application can communicate with it over HTTP.
 
+Beyond standard request-response operations, you can receive real-time workflow job status updates through **Server-Sent Events (SSE)**. For detailed instructions on how to subscribe to workflow status notifications via SSE, see the [Workflow Notifications via SSE](https://github.com/aelassas/wexflow/wiki/Workflow-Notifications-via-SSE) page.
+
 This API lets you control workflows from your own software. You can start, stop, and monitor workflows, view logs, manage users, and access system information. Wexflow handles all the execution, so you can focus on your application logic while automating background processes with ease.
 
 # JWT Authentication
@@ -68,6 +70,8 @@ These measures help protect against XSS, CSRF, brute force, token theft, and ins
 Wexflow provides a built-in Swagger interface for exploring and testing the API: http://localhost:8000/swagger/
 
 Some api routes may not be listed here, check Swagger UI for full list.
+
+# Workflow Notifications via SSE
 
 # Endpoints
 
