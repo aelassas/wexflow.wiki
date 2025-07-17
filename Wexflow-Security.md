@@ -12,7 +12,7 @@
 Wexflow uses a secure authentication mechanism based on:
 
 - **JWT (JSON Web Tokens)**
-- **PBKDF2-encrypted passwords**
+- **PBKDF2-hashed passwords**
 - **HttpOnly secure cookies**
 - **HTTPS/SSL**
 
