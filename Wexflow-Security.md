@@ -31,13 +31,12 @@ For secure deployments:
 
 These best practices help protect Wexflow from:
 
-- Cross-Site Scripting (**XSS**)
-- Cross-Site Request Forgery (**CSRF**)
-- Brute-force login attacks
+- Cross-Site Scripting (XSS)
+- Cross-Site Tracing (XST) — Wexflow disables the HTTP `TRACE` method
+- Cross-Site Request Forgery (CSRF)
+- Man-in-the-Middle (MITM) attacks
 - Token theft or misuse
 - Weak password storage
-
-
 
 ## JWT Configuration
 
