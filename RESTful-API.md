@@ -1,11 +1,11 @@
 # Table of Contents
 
 1. [Introduction](#introduction)  
-2. [JWT Authentication](#jwt-authentication)  
-3. [Sample Clients](#sample-clients)  
-4. [Security Considerations](#security-considerations)  
-5. [Swagger](#swagger)  
-6. [Endpoints](#endpoints)  
+1. [JWT Authentication](#jwt-authentication)  
+1. [Sample Clients](#sample-clients)  
+1. [Security Considerations](#security-considerations)  
+1. [Swagger](#swagger)  
+1. [Endpoints](#endpoints)  
 
 # Introduction
 Wexflow Server is a standalone workflow engine that helps automate tasks such as file handling, data processing, report generation, and more. It is language-independent, which means you can use it with any technology—whether your app is built in PHP, Node.js, .NET, Python, Ruby, or something else. Wexflow provides a RESTful API so your application can communicate with it over HTTP.
