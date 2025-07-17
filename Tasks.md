@@ -63,7 +63,7 @@ These tasks allow to create, copy, move, rename or delete files and directories 
 These tasks allow to encrypt and decrypt any type of files of any size. These tasks allow also to encrypt and decrypt text based files.
 
 - [FilesEncryptor](https://github.com/aelassas/wexflow/wiki/FilesEncryptor): This task encrypts a collection of files.
-- [FilesEncryptor](https://github.com/aelassas/wexflow/wiki/FilesEncryptor): This task decrypts the files crypted by the task FilesEncryptor.
+- [FilesDecryptor](https://github.com/aelassas/wexflow/wiki/FilesDecryptor): This task decrypts the files crypted by the task FilesEncryptor.
 - [TextsEncryptor](https://github.com/aelassas/wexflow/wiki/TextsEncryptor): This task encrypts a collection of text based files.
 - [TextsDecryptor](https://github.com/aelassas/wexflow/wiki/TextsDecryptor): This task decrypts the files crypted by the task TextsEncryptor.
 
