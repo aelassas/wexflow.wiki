@@ -1,8 +1,18 @@
+# Table of Contents
+
+1. [Introduction](#introduction)  
+2. [JWT Authentication](#jwt-authentication)  
+3. [Sample Clients](#sample-clients)  
+4. [Security Considerations](#security-considerations)  
+5. [Swagger](#swagger)  
+6. [Endpoints](#endpoints)  
+
+# Introduction
 Wexflow Server is a standalone workflow engine that helps automate tasks such as file handling, data processing, report generation, and more. It is language-independent, which means you can use it with any technology—whether your app is built in PHP, Node.js, .NET, Python, Ruby, or something else. Wexflow provides a RESTful API so your application can communicate with it over HTTP.
 
 This API lets you control workflows from your own software. You can start, stop, and monitor workflows, view logs, manage users, and access system information. Wexflow handles all the execution, so you can focus on your application logic while automating background processes with ease.
 
-## JWT Authentication
+# JWT Authentication
 All Wexflow API endpoints are secured with JWT authentication. Every API request must include an `Authorization` header containing a valid **Bearer token**.
 
 To get a JWT token, call the following endpoint:
@@ -33,7 +43,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 
 The default password of the user `admin` is `wexflow2018`. For security reasons, change it after your first login.
 
-## Sample Clients
+# Sample Clients
 
 You can consume the Wexflow API from any language. Below are example clients demonstrating login, token usage, and workflow interaction:
 
@@ -43,7 +53,7 @@ You can consume the Wexflow API from any language. Below are example clients dem
 
 These samples demonstrate how to authenticate, trigger workflows, and interact with the Wexflow API.
 
-## Security Considerations
+# Security Considerations
 
 Wexflow uses a secure authentication mechanism based on **JWT (JSON Web Tokens)**, **PBKDF2-encrypted passwords**, HttpOnly secure cookies and HTTPS/SSL. 
 
@@ -53,11 +63,13 @@ Securing Wexflow behind **HTTPS** and using strong credentials is essential for 
 
 These measures help protect against XSS, CSRF, brute force, token theft, and insecure password storage.
 
-## Swagger
+# Swagger
 
 Wexflow provides a built-in Swagger interface for exploring and testing the API: http://localhost:8000/swagger/
 
 Some api routes may not be listed here, check Swagger UI for full list.
+
+# Endpoints
 
 ## Dashboard
 **GET** http://localhost:8000/api/v1/status-count
