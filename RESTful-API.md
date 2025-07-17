@@ -73,6 +73,10 @@ Some api routes may not be listed here, check Swagger UI for full list.
 
 # Workflow Notifications via SSE
 
+You can subscribe to a Server-Sent Events (SSE) endpoint that notifies your client when a workflow job finishes or stops.
+
+For detailed instructions on how to subscribe to workflow status notifications via SSE, see the [Workflow Notifications via SSE](https://github.com/aelassas/wexflow/wiki/Workflow-Notifications-via-SSE) page.
+
 # Endpoints
 
 ## Dashboard
