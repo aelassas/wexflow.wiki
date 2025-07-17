@@ -2,6 +2,11 @@ Starting from version 9.3, Wexflow allows clients to subscribe to real-time noti
 
 You can subscribe to a Server-Sent Events (SSE) endpoint that notifies your client when a workflow job finishes or stops.
 
+SSE are available in .NET 9.0+ version of wexflow:
+* `wexflow-x.x-windows-netcore.zip`
+* `wexflow-x.x-linux-netcore.zip`
+* `wexflow-x.x-macos-netcore.zip`
+
 ## Steps to Consume the SSE Event
 
 1. **Start the workflow** using the REST API and get the `jobId`.
