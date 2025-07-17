@@ -4,7 +4,8 @@
 1. [JWT Authentication](#jwt-authentication)  
 1. [Sample Clients](#sample-clients)  
 1. [Security Considerations](#security-considerations)  
-1. [Swagger](#swagger)  
+1. [Swagger](#swagger)
+1. [Workflow Notifications via SSE](#workflow-notifications-via-sse)
 1. [Endpoints](#endpoints)  
 
 # Introduction
