@@ -12,6 +12,29 @@ GET http://localhost:8000/api/v1/sse/{workflowId}/{jobId}
 ```
 
 3. **Use this example Node.js code** with the `eventsource` package to listen for the final job status:
+
+* Initialize a new Node.js project with default settings:
+```bash
+npm init -y
+```
+
+* Open the generated package.json file and add "type": "module" to enable ES module support:
+```js
+{
+  "name": "wexflow",
+  "version": "1.0.0",
+  "type": "module",
+  ...
+}
+```
+
+* Install the `eventsource` package to handle Server-Sent Events:
+```bash
+npm install eventsource
+```
+
+* Create your main script file `index.js` and add your SSE client code:
+
 ```js
 import * as eventsource from 'eventsource'
 
@@ -91,6 +114,13 @@ try {
   console.error('Error:', err)
 }
 ```
+
+* Run your Node.js program:
+```bash
+node index.js
+```
+
+Use `Workflow_Wait` with a period of 10 secs for instance to test.
 
 ## Statuses
 
