@@ -55,7 +55,7 @@ These samples demonstrate how to authenticate, trigger workflows, and interact w
 
 # Security Considerations
 
-Wexflow uses a secure authentication mechanism based on **JWT (JSON Web Tokens)**, **PBKDF2-encrypted passwords**, HttpOnly secure cookies and HTTPS/SSL. 
+Wexflow uses a secure authentication mechanism based on **JWT (JSON Web Tokens)**, **PBKDF2-hashed passwords**, HttpOnly secure cookies and HTTPS/SSL. 
 
 For production environments, it is strongly recommended to use [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL) to encrypt all communication between clients and the Wexflow server.
 
