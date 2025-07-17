@@ -8,7 +8,7 @@
 1. [Configuration](https://github.com/aelassas/wexflow/wiki/Configuration)  
    1. [Wexflow Server](https://github.com/aelassas/wexflow/wiki/Configuration#wexflow-server-configuration)  
    1. [Wexflow.xml](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml-configuration-file)  
-   1. [Backend](https://github.com/aelassas/wexflow/wiki/Configuration#admin-panel-configuration)  
+   1. [Admin Panel](https://github.com/aelassas/wexflow/wiki/Configuration#admin-panel-configuration)  
    1. [Authentication](https://github.com/aelassas/wexflow/wiki/Wexflow-Security)
 1. [Persistence Providers](https://github.com/aelassas/wexflow/wiki/Persistence-Providers)  
 1. [Getting Started](https://github.com/aelassas/wexflow/wiki/Getting-Started)  
