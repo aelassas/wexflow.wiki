@@ -23,7 +23,7 @@ GET http://localhost:8000/api/v1/sse/{workflowId}/{jobId}
 npm init -y
 ```
 
-* Open the generated package.json file and add "type": "module" to enable ES module support:
+* Open the generated `package.json` file and add `"type": "module"` to enable ES module support:
 ```js
 {
   "name": "wexflow",
