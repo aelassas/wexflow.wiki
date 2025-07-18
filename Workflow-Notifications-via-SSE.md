@@ -154,7 +154,7 @@ Here is a list of available statuses:
 | Rejected | Job was rejected or not accepted |
 
 ## Summary
-* The SSE event sends JSON with `{ workflowId, jobId, status }`.
+* The SSE event sends JSON with `{ workflowId, jobId, status, name, description }`.
 * The connection closes automatically after the job finishes.
 * Ensure your requests include proper JWT authorization.
 
