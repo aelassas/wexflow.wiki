@@ -102,7 +102,7 @@ try {
       // Parse this string into a JavaScript object for easy access to properties.
       const data = JSON.parse(event.data)
       console.log('Received SSE JSON:', data)
-      // Access properties like data.workflowId, data.jobId, data.status
+      // Access properties like data.workflowId, data.jobId, data.status, data.name, data.description
 
       // Close connection if needed, e.g. after final status received
       es.close()
@@ -126,6 +126,17 @@ node index.js
 ```
 
 Use `Workflow_Wait` with a period of 10 secs for instance to test.
+
+Here is a sample output result:
+```js
+{
+  workflowId: 41,
+  jobId: '66aae8f4-e3ab-4fdc-8db2-a0a7692d8906',
+  status: 'Done',
+  name: 'Workflow_Wait',
+  description: 'Workflow_Wait'
+}
+```
 
 ## Statuses
 
