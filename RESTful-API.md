@@ -57,6 +57,7 @@ You can consume the Wexflow API from any language. Below are example clients dem
 - [Go Client](https://github.com/aelassas/wexflow/wiki/Go-Client)
 - [Rust Client](https://github.com/aelassas/wexflow/wiki/Rust-Client)
 - [Ruby Client](https://github.com/aelassas/wexflow/wiki/Ruby-Client)
+- [Java Client](https://github.com/aelassas/wexflow/wiki/Java-Client)
 
 These samples demonstrate how to authenticate, trigger workflows, and interact with the Wexflow API.
 
