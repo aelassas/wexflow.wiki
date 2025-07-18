@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Install [Rust](https://www.rust-lang.org/)
-* On Windows Install C++ build tools for Visual Studio and Windows 1 SDK
+* On Windows Install C++ build tools for Visual Studio and Windows 11 SDK
 
 ## Client Sample
 
