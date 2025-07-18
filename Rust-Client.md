@@ -24,7 +24,7 @@ serde = { version = "1.0", features = ["derive"] }
 tokio = { version = "1", features = ["full"] }
 ```
 
-3. Create `main.rs`:
+3. Create `src/main.rs`:
 ```rs
 use reqwest::StatusCode;
 use serde::{Deserialize, Serialize};
