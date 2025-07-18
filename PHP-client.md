@@ -1,4 +1,13 @@
-Here is a sample PHP client:
+## Prerequisites
+* Install [PHP](https://www.php.net/)
+* On Windows, enable `curl` in `php.ini`:
+```
+extension_dir = "ext"
+extension=curl
+```
+
+# Client Sample
+Here is a sample PHP client `client.php`:
 ```php
 <?php
 
@@ -91,4 +100,9 @@ try {
   echo "Error: " . $e->getMessage() . "\n";
 }
 ?>
+```
+
+To run the client, use the following command:
+```bash
+php client.php
 ```
