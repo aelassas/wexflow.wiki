@@ -4,7 +4,7 @@
 
 ## Client Sample
 
-Here is a sample Go client `WexflowClient.java`:
+Here is a sample Java client `WexflowClient.java`:
 ```java
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
