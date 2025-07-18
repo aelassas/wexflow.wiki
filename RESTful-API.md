@@ -48,19 +48,21 @@ The default password of the user `admin` is `wexflow2018`. For security reasons,
 
 # Sample Clients
 
-You can consume the Wexflow API from any language. Below are example clients demonstrating login, token usage, and workflow interaction:
+Wexflow provides a RESTful API that can be consumed from any programming language. Below are sample clients demonstrating how to authenticate, use access tokens, trigger workflows, and interact with the API:
 
-- [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)
-- [JavaScript Client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)
-- [PHP Client](https://github.com/aelassas/wexflow/wiki/PHP-client)
-- [Python Client](https://github.com/aelassas/wexflow/wiki/Python-Client)
-- [Go Client](https://github.com/aelassas/wexflow/wiki/Go-Client)
-- [Rust Client](https://github.com/aelassas/wexflow/wiki/Rust-Client)
-- [Ruby Client](https://github.com/aelassas/wexflow/wiki/Ruby-Client)
-- [Java Client](https://github.com/aelassas/wexflow/wiki/Java-Client)
+- [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)  
+- [JavaScript Client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)  
+- [PHP Client](https://github.com/aelassas/wexflow/wiki/PHP-client)  
+- [Python Client](https://github.com/aelassas/wexflow/wiki/Python-Client)  
+- [Go Client](https://github.com/aelassas/wexflow/wiki/Go-Client)  
+- [Rust Client](https://github.com/aelassas/wexflow/wiki/Rust-Client)  
+- [Ruby Client](https://github.com/aelassas/wexflow/wiki/Ruby-Client)  
+- [Java Client](https://github.com/aelassas/wexflow/wiki/Java-Client)  
 - [C++ Client](https://github.com/aelassas/wexflow/wiki/CPP-Client)
 
-These samples demonstrate how to authenticate, trigger workflows, and interact with the Wexflow API.
+You can find the source code for all these clients in the [samples/clients](https://github.com/aelassas/wexflow/tree/main/samples/clients) directory of the main Wexflow repository.
+
+These examples serve as practical starting points to integrate Wexflow into your own applications regardless of the tech stack you're using.
 
 # Security Considerations
 
