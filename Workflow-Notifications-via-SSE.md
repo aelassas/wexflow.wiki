@@ -1,4 +1,4 @@
-Starting from version 9.4, Wexflow allows clients to subscribe to real-time notifications via Server-Sent Events (SSE) for workflow job status updates. This enables your application to receive a push notification when a workflow job finishes or stops, without polling the API repeatedly.
+Wexflow allows clients to subscribe to real-time notifications via Server-Sent Events (SSE) for workflow job status updates. This enables your application to receive a push notification when a workflow job finishes or stops, without polling the API repeatedly.
 
 You can subscribe to a Server-Sent Events (SSE) endpoint that notifies your client when a workflow job finishes or stops.
 
