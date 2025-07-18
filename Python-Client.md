@@ -2,6 +2,10 @@
 
 * Install [Python](https://www.python.org/)
 * Install [pip](https://pip.pypa.io/)
+* Install `requests`:
+  ```bash
+  pip install requests
+  ```
 
 ## Client Sample
 
