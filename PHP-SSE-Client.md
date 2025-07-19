@@ -6,7 +6,7 @@ extension_dir = "ext"
 extension=curl
 ```
 
-# Client Sample
+# SSE Client Sample
 Here is a sample PHP SSE client `sse.php`:
 ```php
 <?php
