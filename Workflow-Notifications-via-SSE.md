@@ -1,5 +1,3 @@
-# Workflow Notifications via SSE
-
 ## Table of Contents
 - [Introduction](#introduction)  
 - [Prerequisites](#prerequisites)  
