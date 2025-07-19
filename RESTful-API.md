@@ -60,7 +60,7 @@ Wexflow provides a RESTful API that can be consumed from any programming languag
 - [Java Client](https://github.com/aelassas/wexflow/wiki/Java-Client)  
 - [C++ Client](https://github.com/aelassas/wexflow/wiki/CPP-Client)
 
-You can find the source code for all these clients in the [samples/clients](https://github.com/aelassas/wexflow/tree/main/samples/clients) directory of the main Wexflow repository.
+You can find the source code for all these clients in the [samples/clients](https://github.com/aelassas/wexflow/tree/main/samples/clients/client) directory of the main Wexflow repository.
 
 These examples serve as practical starting points to integrate Wexflow into your own applications regardless of the tech stack you're using.
 
