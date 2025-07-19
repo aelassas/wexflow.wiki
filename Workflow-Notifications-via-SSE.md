@@ -46,24 +46,24 @@ Ensure you are using one of these distributions. SSE is not available in the .NE
 ### 1. Start a Workflow
 
 Use the REST API to start a workflow and receive the `jobId`:
-```http
+```
     POST /api/v1/start?w={workflowId}
     Authorization: Bearer <JWT_TOKEN>
 ```
 For example:
-```http
+```
     POST http://localhost:8000/api/v1/start?w=41
 ```
 ### 2. Connect to the SSE Endpoint
 
 Connect to the following endpoint using the returned `jobId`:
-```http
+```
     GET /api/v1/sse/{workflowId}/{jobId}
     Authorization: Bearer <JWT_TOKEN>
     Accept: text/event-stream
 ```
 For example:
-```http
+```
     GET http://localhost:8000/api/v1/sse/41/66aae8f4-e3ab-4fdc-8db2-a0a7692d8906
 ```
 The server will keep the connection open until the workflow job ends.
