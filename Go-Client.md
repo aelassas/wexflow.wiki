@@ -5,7 +5,7 @@
 ## Client Sample
 
 Here is a sample Go client `client.go`:
-```py
+```go
 package main
 
 import (
