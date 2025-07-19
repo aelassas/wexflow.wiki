@@ -122,6 +122,7 @@ Here are SSE client examples in different languages:
 - [Python SSE Client](https://github.com/aelassas/wexflow/wiki/Python-SSE-Client)
 - [Go SSE Client](https://github.com/aelassas/wexflow/wiki/Go-SSE-Client)
 - [Rust SSE Client](https://github.com/aelassas/wexflow/wiki/Rust-SSE-Client)
+- [Ruby SSE Client](https://github.com/aelassas/wexflow/wiki/Ruby-SSE-Client)
 - [Java SSE Client](https://github.com/aelassas/wexflow/wiki/Java-SSE-Client)
 - [C++ SSE Client](https://github.com/aelassas/wexflow/wiki/CPP-SSE-Client)
 
