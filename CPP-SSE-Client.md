@@ -224,7 +224,7 @@ int main()
 
 ## Run the Client
 
-Download `samples/cpp` example from GitHub repo.
+Download [samples/cpp](https://github.com/aelassas/wexflow/tree/main/samples/clients/cpp) example from GitHub repo.
 
 ### Windows
 Open the MSYS2 MinGW 64-bit shell (not the default MSYS shell), and run:
