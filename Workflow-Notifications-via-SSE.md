@@ -124,3 +124,7 @@ Here are SSE client examples in different languages:
 - [Rust SSE Client](https://github.com/aelassas/wexflow/wiki/Rust-SSE-Client)
 - [Java SSE Client](https://github.com/aelassas/wexflow/wiki/Java-SSE-Client)
 - [C++ SSE Client](https://github.com/aelassas/wexflow/wiki/CPP-SSE-Client)
+
+You can find the source code for all these SSE clients in the [samples/clients/sse](https://github.com/aelassas/wexflow/tree/main/samples/clients/sse) directory of the main Wexflow repository.
+
+These examples serve as practical starting points to integrate Wexflow Push Notifications into your own applications regardless of the tech stack you're using.
