@@ -142,7 +142,7 @@ public class WorkflowSSEClient {
 }
 ```
 
-To run the client, download `samples/java` example from GitHub and run the following commands:
+To run the client, download [samples/java](https://github.com/aelassas/wexflow/tree/main/samples/clients/java) example from GitHub and run the following commands:
 ```bash
 cd java
 mvn clean package
