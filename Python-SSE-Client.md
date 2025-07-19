@@ -2,7 +2,7 @@
 
 * Install [Python](https://www.python.org/)
 * Install [pip](https://pip.pypa.io/)
-* Install `requests`:
+* Install `requests` and `sseclient-py`:
   ```bash
   pip install requests sseclient-py
   ```
