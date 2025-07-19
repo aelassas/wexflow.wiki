@@ -60,6 +60,6 @@ end
 
 To run the client, use the following command:
 ```bash
-ruby sse.rb
+ruby client.rb
 ```
 
