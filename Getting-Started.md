@@ -7,6 +7,7 @@ Wexflow is a powerful and flexible workflow engine that lets you create automate
 ## Table of Contents
 
 1. [Prerequisites](#prerequisites)
+1. [Admin Panel Login](#admin-panel-login)
 1. [Designer Overview](#designer-overview)
 1. [Workflow Syntax](#workflow-syntax)
    1. [Workflow Sample](#workflow-sample)
@@ -33,6 +34,16 @@ Wexflow is a powerful and flexible workflow engine that lets you create automate
 Before you begin, make sure Wexflow is installed on your system.  
 
 You can find detailed installation instructions [here](https://github.com/aelassas/wexflow/wiki/Installing).
+
+## Admin Panel Login
+
+Once Wexflow is installed, you can access the admin panel at:
+
+- **URL:** http://localhost:8000/  
+- **Username:** `admin`  
+- **Password:** `wexflow2018`
+
+**Important:** For your security, change the default password after your first login.
 
 ## Designer Overview
 
