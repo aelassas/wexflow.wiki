@@ -120,7 +120,6 @@ public class WorkflowSSEClient {
             @Override
             public void onClosed(EventSource eventSource) {
                 System.out.println("SSE connection closed");
-                System.exit(0);
             }
 
             @Override
