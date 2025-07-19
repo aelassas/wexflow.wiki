@@ -128,4 +128,4 @@ Here are SSE client examples in different languages:
 
 You can find the source code for all these SSE clients in the [samples/clients/sse](https://github.com/aelassas/wexflow/tree/main/samples/clients/sse) directory of the main Wexflow repository.
 
-These examples serve as practical starting points to integrate Wexflow Push Notifications into your own applications regardless of the tech stack you're using.
+These examples serve as practical starting points to integrate Wexflow Push Notifications (SSE) into your own applications regardless of the tech stack you're using.
