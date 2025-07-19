@@ -47,24 +47,24 @@ Ensure you are using one of these distributions. SSE is not available in the .NE
 
 Use the REST API to start a workflow and receive the `jobId`:
 ```
-    POST /api/v1/start?w={workflowId}
-    Authorization: Bearer <JWT_TOKEN>
+POST /api/v1/start?w={workflowId}
+Authorization: Bearer <JWT_TOKEN>
 ```
 For example:
 ```
-    POST http://localhost:8000/api/v1/start?w=41
+POST http://localhost:8000/api/v1/start?w=41
 ```
 ### 2. Connect to the SSE Endpoint
 
 Connect to the following endpoint using the returned `jobId`:
 ```
-    GET /api/v1/sse/{workflowId}/{jobId}
-    Authorization: Bearer <JWT_TOKEN>
-    Accept: text/event-stream
+GET /api/v1/sse/{workflowId}/{jobId}
+Authorization: Bearer <JWT_TOKEN>
+Accept: text/event-stream
 ```
 For example:
 ```
-    GET http://localhost:8000/api/v1/sse/41/66aae8f4-e3ab-4fdc-8db2-a0a7692d8906
+GET http://localhost:8000/api/v1/sse/41/66aae8f4-e3ab-4fdc-8db2-a0a7692d8906
 ```
 The server will keep the connection open until the workflow job ends.
 
@@ -74,17 +74,16 @@ The server will keep the connection open until the workflow job ends.
 
 Once the workflow finishes or stops, you will receive an event like:
 ```js
-    {
-      "workflowId": 41,
-      "jobId": "66aae8f4-e3ab-4fdc-8db2-a0a7692d8906",
-      "status": "Done",
-      "name": "Workflow_Wait",
-      "description": "Workflow_Wait"
-    }
+{
+  "workflowId": 41,
+  "jobId": "66aae8f4-e3ab-4fdc-8db2-a0a7692d8906",
+  "status": "Done",
+  "name": "Workflow_Wait",
+  "description": "Workflow_Wait"
+}
 ```
 
 To test SSE, try running a workflow like `Workflow_Wait` with a 10-second delay.
-
 
 
 ## Statuses
@@ -101,6 +100,7 @@ Here are the possible statuses sent by the SSE event:
 | Disabled  | Job or workflow is disabled            |
 | Stopped   | Job was manually stopped               |
 | Rejected  | Job was rejected or not accepted       |
+
 
 
 
