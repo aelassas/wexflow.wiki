@@ -30,9 +30,9 @@ On Arch Linux:
 sudo pacman -S curl
 ```
 
-## Client Sample
+## SSE Client Sample
 
-Here is a sample C++ client `sse.cpp`:
+Here is a sample C++ SSE client `sse.cpp`:
 
 ```cpp
 #include <iostream>
