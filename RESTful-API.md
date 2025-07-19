@@ -72,7 +72,7 @@ For production environments, it is strongly recommended to use [HTTPS/SSL](https
 
 Securing Wexflow behind **HTTPS** and using strong credentials is essential for reducing potential vulnerabilities.
 
-These measures help protect against XSS, CSRF, brute force, token theft, and insecure password storage.
+These measures help protect against XSS, XST, CSRF, MITM, token theft, and insecure password storage.
 
 # Swagger
 
