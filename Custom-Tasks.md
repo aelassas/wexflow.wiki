@@ -48,22 +48,35 @@ This guide walks you through everything you need to know to build, register, and
 ## General
 
 ### Creating a Custom Task
-To create a custom task MyTask for example you will need to proceed as follows:
 
-1. Create a new class library project in Visual Studio and name it `Wexflow.Tasks.MyTask`. For the legacy version, you must target .NET 4.8. For the stable version, you must target .NET 8.0+.
-2. Reference Wexflow dependencies through nuget package manager:
+To create a custom task—for example, `MyTask`—follow these steps:
 
-```
-PM> Install-Package Wexflow
-```
+1. **Create a Class Library Project**
 
-Or by using .NET CLI:
+   - For the **legacy version** (Wexflow on .NET Framework 4.8):  
+     Create a new **Class Library (.NET Framework)** project in **Visual Studio** and name it `Wexflow.Tasks.MyTask`.  
+     Make sure the target framework is set to **.NET Framework 4.8**.
 
-```
-dotnet add package Wexflow
-```
+   - For the **stable version** (Wexflow on .NET 8.0+):  
+     Use the .NET CLI to create the project:
+     ```bash
+     dotnet new classlib -n Wexflow.Tasks.MyTask
+     ```
+     Then edit the `.csproj` file to target .NET 8.0 or later:
+      ```xml
+      <TargetFramework>net8.0</TargetFramework>
+      ```
+2. **Add the Wexflow NuGet Package**  
+   You can add the Wexflow package using the NuGet Package Manager in Visual Studio:
+   ```ps1
+   PM> Install-Package Wexflow
+   ```
+   Or via the CLI:
+   ```bash
+   dotnet add package Wexflow
+   ```
+**Important:** The project name must start with `Wexflow.Tasks.` and the output DLL file **must also** begin with `Wexflow.Tasks.` for Wexflow to recognize and load it.
 
-The class library project name must start with **Wexflow.Tasks.** and the DLL filename must also start with **Wexflow.Tasks.**.
 
 ### Wexflow Task Class Example
 
