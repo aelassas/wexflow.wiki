@@ -8,6 +8,7 @@
     1. [Settings](#settings)
     1. [Loading Files](#loading-files)
     1. [Loading Entities](#loading-entities)
+    1. [Need A Starting Point?](#need-a-starting-point)
 1. [Installing Your Custom Task in Wexflow](#installing-your-custom-task-in-wexflow)
     1. [.NET Framework 4.8 (Legacy Version)](#net-framework-48-legacy-version)
     1. [.NET 8.0+ (Stable Version)](#net-80-stable-version)
