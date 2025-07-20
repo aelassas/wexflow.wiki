@@ -148,6 +148,9 @@ To retrieve settings, you can use the following methods:
 string settingValue = this.GetSetting("settingName");
 string settingValue = this.GetSetting("settingName", defaultValue);
 string[] settingValues = this.GetSettings("settingName");
+bool settingValue = GetSettingBool("settingName", defaultValue);
+int settingValue = GetSettingInt("settingName", defaultValue);
+int[] settingValues = GetSettingsInt("settingName", defaultValue);
 ```
 
 To load a file within a task, you can do it as follows:
