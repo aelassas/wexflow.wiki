@@ -68,10 +68,10 @@ The class library project name must start with **Wexflow.Tasks.** and the DLL fi
 Wexflow.Tasks.MyTask code should look like as follows:
 
 ```cs
-using System;
-using System.Threading;
 using System.Xml.Linq;
 using Wexflow.Core;
+using Task = Wexflow.Core.Task;
+using TaskStatus = Wexflow.Core.TaskStatus;
 
 namespace Wexflow.Tasks.MyTask
 {
