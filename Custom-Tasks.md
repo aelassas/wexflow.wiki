@@ -1,4 +1,48 @@
-Custom tasks are a must in a workflow engine and allow systems and applications to interact.
+## Table of Contents
+
+1. [Introduction](#introduction)
+1. [General](#general)
+    1. [Creating a Custom Task](#creating-a-custom-task)
+    1. [Wexflow Task Class Example](#wexflow-task-class-example)
+    1. [Task Status](#task-status)
+    1. [Settings](#settings)
+    1. [Loading Files](#loading-files)
+    1. [Loading Entities](#loading-entities)
+1. [Installing Your Custom Task in Wexflow](#installing-your-custom-task-in-wexflow)
+    1. [.NET Framework 4.8 (Legacy Version)](#net-framework-48-legacy-version)
+    1. [.NET 8.0+ (Stable Version)](#net-80-stable-version)
+    1. [Referenced Assemblies](#referenced-assemblies)
+    1. [Updating a Custom Task](#updating-a-custom-task)
+    1. [Using Your Custom Task](#using-your-custom-task)
+1. [Suspend/Resume](#suspendresume)
+1. [Logging](#logging)
+1. [Files](#files)
+1. [Entities](#entities)
+1. [Shared Memory](#shared-memory)
+1. [Designer Integration](#designer-integration)
+    1. [Registering the Task](#registering-the-task)
+    1. [Adding Settings](#adding-settings)
+1. [Debugging](#debugging)
+
+## Introduction
+
+Custom tasks are essential in any workflow engine, and Wexflow is no exception.
+
+They allow you to extend the capabilities of Wexflow by integrating your own logic, operations, or external system interactions directly into workflows. Whether you're calling an API, processing files, querying a database, sending notifications, or triggering other services, custom tasks give you the flexibility to automate and orchestrate exactly what your application needs.
+
+In Wexflow, tasks are modular building blocks. While Wexflow includes many built-in tasks, custom tasks empower you to build domain-specific solutions tailored to your environment or business logic.
+
+By creating your own task class that inherits from `Wexflow.Core.Task`, you can plug into Wexflow's engine and leverage features such as:
+
+- Configuration through XML settings
+- File and entity sharing across tasks
+- Cross-task communication via shared memory
+- Logging and debugging integration
+- Suspend/resume/stop support
+- Flow control using conditions and switch values
+
+This guide walks you through everything you need to know to build, register, and run your own custom tasks in Wexflow.
+
 
 ## General
 
