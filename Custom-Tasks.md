@@ -452,4 +452,4 @@ You can also clone Wexflow's repository and open Wexflow.sln in Visual Studio an
 1. Create your custom task
 2. Reference your custom task in Wexflow.Server
 3. Create a workflow using your custom task
-5. Open Wexflow Manager or the backend and trigger your workflow from there
+5. Open Wexflow Manager or the admin panel and trigger your workflow from there
