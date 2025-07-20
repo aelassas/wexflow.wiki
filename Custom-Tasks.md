@@ -401,8 +401,9 @@ To remove an object from the SharedMemory, simply proceed as follows:
 this.SharedMemory.Remove("myKey");
 ```
 
-## Designer
+## Designer Integration
 
+### Registering the Task
 To make your custom task MyTask appear in the available tasks in the designer, simply open the file `C:\Wexflow\TasksNames.json` and add `MyTask` in it as follows:
 
 ```js
@@ -417,6 +418,8 @@ If you use the .NET 8.0+ version of Wexflow, you need to edit this file:
 * **Windows**: `C:\Wexflow-netcore\TasksNames.json`
 * **Linux**: `/opt/wexflow/Wexflow/TasksNames.json`
 * **macOS**: `/Applications/wexflow/Wexflow/TasksNames.json`
+
+### Adding Settings
 
 You must also add the settings by opening the file `C:\Wexflow\TasksSettings.json` and adding your custom settings as follows:
 
