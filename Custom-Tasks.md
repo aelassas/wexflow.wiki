@@ -23,7 +23,8 @@ The class library project name must start with **Wexflow.Tasks.** and the DLL fi
 
 Wexflow.Tasks.MyTask code should look like as follows:
 
-```csharp
+```cs
+using System;
 using System.Threading;
 using System.Xml.Linq;
 using Wexflow.Core;
@@ -34,7 +35,8 @@ namespace Wexflow.Tasks.MyTask
     {
         public MyTask(XElement xe, Workflow wf) : base(xe, wf)
         {
-            // Task settings goes here
+            // Initialize task settings from the XML element if needed
+            // Example: string settingValue = GetSetting("mySetting");
         }
 
         public override TaskStatus Run()
@@ -42,12 +44,25 @@ namespace Wexflow.Tasks.MyTask
             try
             {
                 // Task logic goes here
+                Info("Running my custom task...");
 
+                // WaitOne() enables suspend/resume support in .NET 8.0+.
+                // Call this to pause the task when the workflow is suspended.
+                WaitOne();
+
+                // Return success when the task completes successfully
                 return new TaskStatus(Status.Success);
             }
-            catch (ThreadAbortException)
+            catch (ThreadInterruptedException)
             {
+                // Required for proper stop handling (do not swallow this exception)
                 throw;
+            }
+            catch (Exception ex)
+            {
+                // Log unexpected errors and return error status
+                ErrorFormat("An error occurred while executing the task.", ex);
+                return new TaskStatus(Status.Error);
             }
         }
     }
