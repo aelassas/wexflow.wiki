@@ -444,8 +444,11 @@ The available types are:
 * `password`
 * `list`
 * `user`
+* `record`
 
 `user` type refers to registered users in Wexflow.
+
+`record` type refers to registered records in Wexflow.
 
 If you choose `list` type, you have to set the available list options. Here is an example:
 
