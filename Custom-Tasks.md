@@ -48,7 +48,7 @@ This guide walks you through everything you need to know to build, register, and
 
 To create a custom task MyTask for example you will need to proceed as follows:
 
-1. Create a new class library project in Visual Studio and name it Wexflow.Tasks.MyTask. For the legacy version, you must target .NET 4.8. For the stable version, you must target .NET 8.0+.
+1. Create a new class library project in Visual Studio and name it `Wexflow.Tasks.MyTask`. For the legacy version, you must target .NET 4.8. For the stable version, you must target .NET 8.0+.
 2. Reference Wexflow dependencies through nuget package manager:
 
 ```
