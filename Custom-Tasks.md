@@ -69,7 +69,7 @@ To create a custom task—for example, `MyTask`—follow these steps:
 2. **Add the Wexflow NuGet Package**  
    You can add the Wexflow package using the NuGet Package Manager in Visual Studio:
    ```ps1
-   PM> Install-Package Wexflow
+   Install-Package Wexflow
    ```
    Or via the CLI:
    ```bash
