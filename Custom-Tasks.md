@@ -4,14 +4,14 @@ Custom tasks are a must in a workflow engine and allow systems and applications
 
 To create a custom task MyTask for example you will need to proceed as follows:
 
-1. Create a new class library project in Visual Studio and name it Wexflow.Tasks.MyTask. For .NET, you must target .NET 4.8. For .NET Core, you must target .NET 8.0.
+1. Create a new class library project in Visual Studio and name it Wexflow.Tasks.MyTask. For the legacy version, you must target .NET 4.8. For the stable version, you must target .NET 8.0+.
 2. Reference Wexflow dependencies through nuget package manager:
 
 ```
 PM> Install-Package Wexflow
 ```
 
-Or by using .NET CLI (.NET Core version):
+Or by using .NET CLI:
 
 ```
 dotnet add package Wexflow
@@ -118,70 +118,92 @@ To load an entity within a task, you can do it as follows:
 this.Entities.Add(myEntity);
 ```
 
-Finally if you finished coding your custom task, compile the class library project and copy the assembly Wexflow.Tasks.MyTask.dll in `C:\Program Files\Wexflow\` or in `C:\Wexflow\Tasks\` if you use the .NET version. The path of the folder `C:\Wexflow\Tasks\` can be configured from `tasksFolder` setting in the configuration file C:\Wexflow\Wexflow.xml. If you use the .NET Core version, check out the next section.
+## Installing Your Custom Task in Wexflow
 
-The custom task namespace and filename must start with **Wexflow.Tasks**.
+### .NET Framework 4.8 (Legacy Version)
 
-Your custom task is then ready to be used as follows:
+Once you've finished coding your custom task, compile the class library project and copy the `Wexflow.Tasks.MyTask.dll` assembly into one of the following folders:
 
+- `C:\Program Files\Wexflow\`
+- `C:\Wexflow\Tasks\` *(default for Wexflow .NET 4.8 version)*
+
+The `Tasks` folder path can be configured via the `tasksFolder` setting in the configuration file:  `C:\Wexflow\Wexflow.xml`
+
+**Important:** The namespace and DLL filename of your task **must start with `Wexflow.Tasks`**.
+
+### .NET 8.0+ (Stable Version)
+
+If you're using the .NET 8.0+ version of Wexflow, copy `Wexflow.Tasks.MyTask.dll` to the appropriate platform-specific folder:
+
+- **Windows**:
+  - `C:\Wexflow-netcore\Tasks`
+  - `.\Wexflow.Server`
+- **Linux**:
+  - `/opt/wexflow/Wexflow/Tasks`
+  - `/opt/wexflow/Wexflow.Server`
+- **macOS**:
+  - `/Applications/wexflow/Wexflow/Tasks`
+  - `/Applications/wexflow/Wexflow.Server`
+
+
+
+### Referenced Assemblies
+
+If your custom task depends on additional assemblies (DLLs), copy them as follows:
+
+- **.NET 4.8**: `C:\Program Files\Wexflow\`
+- **.NET 8.0+**:
+  - **Windows**: `C:\Wexflow-netcore\Tasks` or `.\Wexflow.Server`
+  - **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
+  - **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
+
+
+
+### Updating a Custom Task
+
+To update an existing custom task:
+
+1. Replace the old DLL and its referenced assemblies with the new versions in the correct folder.
+2. Restart the Wexflow server:
+
+- **.NET 4.8**: Restart the **Wexflow Windows Service**
+- **.NET 8.0+**:
+  - **Windows**: Run `.\run.bat`
+  - **Linux**: Run `sudo systemctl restart wexflow`
+  - **macOS**: Run `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
+
+
+
+### Using Your Custom Task
+
+Once installed, your task can be used in workflows like this:
 ```xml
 <Task id="$int" name="MyTask" description="My task description" enabled="true">
     <Setting name="settingName" value="settingValue" />
 </Task>
 ```
+You can then test your custom task by creating a new workflow using either the **Designer** or the **XML editor**.
 
-That's it. That's all the things you need to know to start coding your own custom tasks.
-
-To test the custom task, create a new workflow (new XML file) and put the configuration of the custom task in it as follows:
-
+Example using the XML editor:
 ```xml
 <Workflow xmlns="urn:wexflow-schema" id="99" name="Workflow_MyWorkflow" description="Workflow_MyWorkflow">
-	<Settings>
-		<Setting name="launchType" value="trigger" /> <!-- startup|trigger|periodic|cron -->
-		<Setting name="enabled" value="true" /> <!-- true|false -->
-	</Settings>
-	<Tasks>
+    <Settings>
+        <Setting name="launchType" value="trigger" /> <!-- startup | trigger | periodic | cron -->
+        <Setting name="enabled" value="true" />       <!-- true | false -->
+    </Settings>
+    <Tasks>
         <Task id="1" name="MyTask" description="My task description" enabled="true">
             <Setting name="settingName" value="settingValue" />
         </Task>
-	</Tasks>
+    </Tasks>
 </Workflow>
 ```
+This workflow will appear in the Wexflow Manager. You can launch and monitor it from there.
 
-Then, place that XML file in C:\Wexflow\Workflows\\.
-
-The workflow will then appear in the list of workflows in Wexflow Manager. You can then launch it from there.
-
-## .NET Core
-
-If you use the .NET Core version of Wexflow, once you create your custom task Wexflow.Tasks.MyTask, place Wexflow.Tasks.MyTask.dll in:
-
-* **Windows**: `C:\Wexflow-netcore\Tasks` or `.\Wexflow.Server`
-* **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
-* **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
-
-## Referenced Assemblies
-
-If your custom task has referenced assemblies, you must copy them in `C:\Program Files\Wexflow\` if you use the .NET version.
-
-If you use the .NET Core version, you must copy them in:
-
-* **Windows**: `C:\Wexflow-netcore\Tasks` or `.\Wexflow.Server`
-* **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
-* **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
-
-## Update
-
-If you want to update a custom task, copy paste the custom task and its references as stated in the documentation then restart Wexflow server:
-
-* **.NET**: Restart Wexflow Windows Service
-* **.NET Core**:
-  * **Windows**: `.\run.bat`
-  * **Linux**: `sudo systemctl restart wexflow`
-  * **macOS**: `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
+That's it! You're now ready to create, install, and run your own custom tasks in Wexflow.
 
 ## Suspend/Resume
-For .NET Core, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne();` in your custom task. Here is an example:
+For .NET 8.0+, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne();` in your custom task. Here is an example:
 
 ```cs
 using System.Threading;
@@ -323,7 +345,7 @@ To make your custom task MyTask appear in the available tasks in the designer, s
 ]
 ```
 
-If you use the .NET Core version of Wexflow, you need to edit this file:
+If you use the .NET 8.0+ version of Wexflow, you need to edit this file:
 
 * **Windows**: `C:\Wexflow-netcore\TasksNames.json`
 * **Linux**: `/opt/wexflow/Wexflow/TasksNames.json`
@@ -338,7 +360,7 @@ You must also add the settings by opening the file `C:\Wexflow\TasksSettings.jso
 }
 ```
 
-If you use the .NET Core version of Wexflow, you need to edit this file:
+If you use the .NET 8.0+ version of Wexflow, you need to edit this file:
 
 * **Windows**: `C:\Wexflow-netcore\TasksSettings.json`
 * **Linux**: `/opt/wexflow/Wexflow/TasksSettings.json`
