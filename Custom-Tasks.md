@@ -67,9 +67,9 @@ The class library project name must start with **Wexflow.Tasks.** and the DLL fi
 
 ### Wexflow Task Class Example
 
-Create a public class MyTask that implements the abstract class Wexflow.Core.Task.
+Create a public class `MyTask` that implements the abstract class `Wexflow.Core.Task`.
 
-Wexflow.Tasks.MyTask code should look like as follows:
+`Wexflow.Tasks.MyTask` code should look like as follows:
 
 ```cs
 using System.Xml.Linq;
