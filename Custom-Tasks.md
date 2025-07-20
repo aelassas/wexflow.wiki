@@ -156,9 +156,9 @@ To retrieve settings, you can use the following methods:
 string settingValue = this.GetSetting("settingName");
 string settingValue = this.GetSetting("settingName", defaultValue);
 string[] settingValues = this.GetSettings("settingName");
-bool settingValue = GetSettingBool("settingName", defaultValue);
-int settingValue = GetSettingInt("settingName", defaultValue);
-int[] settingValues = GetSettingsInt("settingName", defaultValue);
+bool settingValue = this.GetSettingBool("settingName", defaultValue);
+int settingValue = this.GetSettingInt("settingName", defaultValue);
+int[] settingValues = this.GetSettingsInt("settingName", defaultValue);
 ```
 
 ### Loading Files
