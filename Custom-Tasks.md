@@ -46,6 +46,7 @@ This guide walks you through everything you need to know to build, register, and
 
 ## General
 
+### Creating a Custom Task
 To create a custom task MyTask for example you will need to proceed as follows:
 
 1. Create a new class library project in Visual Studio and name it `Wexflow.Tasks.MyTask`. For the legacy version, you must target .NET 4.8. For the stable version, you must target .NET 8.0+.
@@ -63,7 +64,9 @@ dotnet add package Wexflow
 
 The class library project name must start with **Wexflow.Tasks.** and the DLL filename must also start with **Wexflow.Tasks.**.
 
-3. Create a public class MyTask that implements the abstract class Wexflow.Core.Task.
+### Wexflow Task Class Example
+
+Create a public class MyTask that implements the abstract class Wexflow.Core.Task.
 
 Wexflow.Tasks.MyTask code should look like as follows:
 
@@ -113,6 +116,8 @@ namespace Wexflow.Tasks.MyTask
 }
 ```
 
+### Task Status
+
 Each task returns a TaskStatus object when it finishes performing its job. TaskStatus is composed of the following elements:
 
 ```csharp
@@ -142,6 +147,8 @@ The SwitchValue is designed to be used by Switch flowchart nodes. If you set a v
 
 You can use the TaskStatus constructor that suits your needs.
 
+### Settings
+
 To retrieve settings, you can use the following methods:
 
 ```csharp
@@ -153,11 +160,15 @@ int settingValue = GetSettingInt("settingName", defaultValue);
 int[] settingValues = GetSettingsInt("settingName", defaultValue);
 ```
 
+### Loading Files
+
 To load a file within a task, you can do it as follows:
 
 ```csharp
 this.Files.Add(new FileInf(path, this.Id));
 ```
+
+### Loading Entities
 
 To load an entity within a task, you can do it as follows:
 
@@ -165,7 +176,7 @@ To load an entity within a task, you can do it as follows:
 this.Entities.Add(myEntity);
 ```
 
-**Need a starting point?**
+### Need a starting point?
 
 - For **.NET Framework 4.8 (Legacy Version)**, you can find a complete example of a custom task here:  
   [Wexflow.Tasks.Template (.NET 4.8)](https://github.com/aelassas/wexflow/tree/main/src/net/Wexflow.Tasks.Template)
