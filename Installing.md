@@ -3,10 +3,9 @@
 Wexflow is easy to install and requires zero configuration. It can be installed and configured in just a few minutes.
 
 This section explains how to install Wexflow on Windows, Linux, and macOS.
-
 ## Table of Contents
 
-1. [Windows (.NET 4.8)](#windows-net-48)  
+1. [Windows (.NET 4.8 - Legacy Version)](#windows-net-48---legacy-version)  
    1. [Installation Instructions](#installation-instructions)  
 1. [Windows (.NET 9.0+)](#windows-net-90)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
