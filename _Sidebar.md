@@ -15,7 +15,6 @@
    1. [Installing the Admin Panel on a Web Server](https://github.com/aelassas/wexflow/wiki/Installing#installing-the-admin-panel-on-a-web-server)  
       1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48)  
       1. [.NET 8.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-80)
-
 1. [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL)
 1. [Screenshots](https://github.com/aelassas/wexflow/wiki/Screenshots)  
 1. [Docker](https://github.com/aelassas/wexflow/wiki/Docker)  
