@@ -8,7 +8,6 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
 
 1. [Windows (.NET 4.8)](#windows-net-48)  
    1. [Installation Instructions](#installation-instructions)  
-   1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
 1. [Windows (.NET 9.0+)](#windows-net-90)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
    1. [Configuration](#configuration)  
@@ -20,6 +19,9 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
    1. [MongoDB Configuration](#mongodb-configuration)  
    1. [Updating Wexflow](#updating-wexflow)  
 1. [macOS (.NET 9.0+)](#macos-net-90)  
+1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
+   1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48)
+   1. [.NET 8.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-80)
 
 ## Windows (.NET 4.8)
 
@@ -70,107 +72,6 @@ You can choose from [6 persistence providers](https://github.com/aelassas/wexflo
 * LiteDB
 
 See [configuration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
-
-### Installing the Admin Panel on a Web Server
-
-You can also host Wexflow Admin Panel on any web server.
-
-#### .NET 4.8
-
-To install the admin panel on a web server: 
-1. Copy the contents of the folder `C:\Program Files\Wexflow\Admin\` to your web server's root or desired directory.
-1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
-
-```js
-window.Settings = (function () {
-    // Get the current hostname or fallback to 'localhost'
-    const hostname = window.location.hostname === "" ? "localhost" : window.location.hostname;
-
-    // Default Wexflow backend port
-    const port = 8000;
-
-    // Use current protocol (http or https)
-    const protocol = `${window.location.protocol}//`;
-
-    return {
-        Hostname: hostname,
-        Port: port,
-        Uri: `${protocol}${hostname}:${port}/api/v1/`,
-
-        /**
-         * To enable Server-Sent Events (SSE), set `SSE` to true
-         * and ensure `Version` is set to "netcore"
-         */
-        SSE: false,
-
-        /**
-         * Version of the Wexflow server: "net48" for .NET Framework 4.8,
-         * or "netcore" for .NET Core / .NET 5+.
-         */
-        Version: "net48",
-
-        /**
-         * Debounce delay in milliseconds for real-time updates.
-         */
-        DebounceDelay: 300,
-    };
-})();
-```
-
-1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
-1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
-1. If your Wexflow server uses a different port, update the `port` value accordingly. 
-1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
-
-#### .NET 8.0+
-
-To install the admin panel on a web server: 
-1. Copy the contents of the folder `Admin` to your web server's root or desired directory:
-   * Windows: `.\Admin\`
-   * Linux: `/opt/wexflow/Admin/`
-   * macOS: `/Applications/wexflow/Admin/`
-1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
-
-```js
-window.Settings = (function () {
-    // Get the current hostname or fallback to 'localhost'
-    const hostname = window.location.hostname === "" ? "localhost" : window.location.hostname;
-
-    // Default Wexflow backend port
-    const port = 8000;
-
-    // Use current protocol (http or https)
-    const protocol = `${window.location.protocol}//`;
-
-    return {
-        Hostname: hostname,
-        Port: port,
-        Uri: `${protocol}${hostname}:${port}/api/v1/`,
-
-        /**
-         * To enable Server-Sent Events (SSE), set `SSE` to true
-         * and ensure `Version` is set to "netcore"
-         */
-        SSE: true,
-
-        /**
-         * Version of the Wexflow server: "net48" for .NET Framework 4.8,
-         * or "netcore" for .NET Core / .NET 5+.
-         */
-        Version: "netcore",
-
-        /**
-         * Debounce delay in milliseconds for real-time updates.
-         */
-        DebounceDelay: 300,
-    };
-})();
-```
-
-1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
-1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
-1. If your Wexflow server uses a different port, update the `port` value accordingly. 
-1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
 
 ## Windows (.NET 9.0+)
 
@@ -510,3 +411,104 @@ You can sign in using the following credentials:
 
 * **Username**: admin
 * **Password**: wexflow2018
+
+## Installing the Admin Panel on a Web Server
+
+You can also host Wexflow Admin Panel on any web server.
+
+### .NET 4.8
+
+To install the admin panel on a web server: 
+1. Copy the contents of the folder `C:\Program Files\Wexflow\Admin\` to your web server's root or desired directory.
+1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
+
+```js
+window.Settings = (function () {
+    // Get the current hostname or fallback to 'localhost'
+    const hostname = window.location.hostname === "" ? "localhost" : window.location.hostname;
+
+    // Default Wexflow backend port
+    const port = 8000;
+
+    // Use current protocol (http or https)
+    const protocol = `${window.location.protocol}//`;
+
+    return {
+        Hostname: hostname,
+        Port: port,
+        Uri: `${protocol}${hostname}:${port}/api/v1/`,
+
+        /**
+         * To enable Server-Sent Events (SSE), set `SSE` to true
+         * and ensure `Version` is set to "netcore"
+         */
+        SSE: false,
+
+        /**
+         * Version of the Wexflow server: "net48" for .NET Framework 4.8,
+         * or "netcore" for .NET Core / .NET 5+.
+         */
+        Version: "net48",
+
+        /**
+         * Debounce delay in milliseconds for real-time updates.
+         */
+        DebounceDelay: 300,
+    };
+})();
+```
+
+1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
+1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
+1. If your Wexflow server uses a different port, update the `port` value accordingly. 
+1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
+
+### .NET 8.0+
+
+To install the admin panel on a web server: 
+1. Copy the contents of the folder `Admin` to your web server's root or desired directory:
+   * Windows: `.\Admin\`
+   * Linux: `/opt/wexflow/Admin/`
+   * macOS: `/Applications/wexflow/Admin/`
+1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
+
+```js
+window.Settings = (function () {
+    // Get the current hostname or fallback to 'localhost'
+    const hostname = window.location.hostname === "" ? "localhost" : window.location.hostname;
+
+    // Default Wexflow backend port
+    const port = 8000;
+
+    // Use current protocol (http or https)
+    const protocol = `${window.location.protocol}//`;
+
+    return {
+        Hostname: hostname,
+        Port: port,
+        Uri: `${protocol}${hostname}:${port}/api/v1/`,
+
+        /**
+         * To enable Server-Sent Events (SSE), set `SSE` to true
+         * and ensure `Version` is set to "netcore"
+         */
+        SSE: true,
+
+        /**
+         * Version of the Wexflow server: "net48" for .NET Framework 4.8,
+         * or "netcore" for .NET Core / .NET 5+.
+         */
+        Version: "netcore",
+
+        /**
+         * Debounce delay in milliseconds for real-time updates.
+         */
+        DebounceDelay: 300,
+    };
+})();
+```
+
+1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
+1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
+1. If your Wexflow server uses a different port, update the `port` value accordingly. 
+1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
