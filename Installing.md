@@ -5,24 +5,24 @@ Wexflow is easy to install and requires zero configuration. It can be installed 
 This section explains how to install Wexflow on Windows, Linux, and macOS.
 ## Table of Contents
 
-1. [Windows (.NET 4.8 - Legacy Version)](#windows-net-48---legacy-version)  
+1. [Windows (.NET 4.8 - Legacy)](#windows-net-48---legacy)  
    1. [Installation Instructions](#installation-instructions)  
-1. [Windows (.NET 9.0+ - Stable Version)](#windows-net-90)  
+1. [Windows (.NET 9.0+ - Stable)](#windows-net-90---stable)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
    1. [Configuration](#configuration)  
    1. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
    1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
-1. [Linux (.NET 9.0+ - Stable Version)](#linux-net-90)  
+1. [Linux (.NET 9.0+ - Stable)](#linux-net-90---stable)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
    1. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
    1. [MongoDB Configuration](#mongodb-configuration)  
    1. [Updating Wexflow](#updating-wexflow)  
-1. [macOS (.NET 9.0+ - Stable Version)](#macos-net-90)  
+1. [macOS (.NET 9.0+ - Stable)](#macos-net-90---stable)  
 1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
-   1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48)
-   1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90)
+   1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48-legacy)
+   1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90-stable)
 
-## Windows (.NET 4.8 - Legacy Version)
+## Windows (.NET 4.8 - Legacy)
 
 You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-x64.exe (64-bit)
@@ -72,7 +72,7 @@ You can choose from [6 persistence providers](https://github.com/aelassas/wexflo
 
 See [configuration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
 
-## Windows (.NET 9.0+)
+## Windows (.NET 9.0+ - Stable)
 
 Follow these steps to run Wexflow using the .NET 9.0+ version on Windows:
 
@@ -99,7 +99,7 @@ You can find detailed instructions about configuration [here](https://github.com
 
 If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [NSSM (Non-Sucking Service Manager)](https://nssm.cc/), which provides better control over startup behavior and working directories.
 
-> **Note:** Running or installing Wexflow as a Windows Service requires Administrator privileges. When opening the Command Prompt to install the service with NSSM, make sure to run it as Administrator.
+**Note:** Running or installing Wexflow as a Windows Service requires Administrator privileges. When opening the Command Prompt to install the service with NSSM, make sure to run it as Administrator.
 
 #### Installing the Service
 
@@ -145,9 +145,9 @@ nssm stop WexflowServer
 nssm remove WexflowServer confirm
 ```
 
-## Linux (.NET 9.0+)
+## Linux (.NET 9.0+ - Stable)
 
-> **Note:** Installing systemd services, modifying permissions, and firewall rules on Linux require root or sudo privileges. Use `sudo` as needed when running commands.
+**Note:** Installing systemd services, modifying permissions, and firewall rules on Linux require root or sudo privileges. Use `sudo` as needed when running commands.
 
 Follow these steps to run Wexflow using the .NET 9.0+ version on Linux:
 
@@ -277,25 +277,7 @@ sudo a2ensite wexflow.conf
 sudo systemctl reload apache2
 ```
 
-If you want to install the admin panel on another machine, you’ll need to edit the configuration file `js/settings.js`:
-
-```js
-window.Settings = (function () {
-    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
-    const port = 8000;
-
-    return {
-        Hostname: hostname,
-        Port: port,
-        Uri: "http://" + hostname + ":" + port + "/api/v1/"
-    };
-})();
-```
-
-Instead of `hostname`, put the IP or the DNS of the machine where Wexflow server is installed. Check that the port `8000` is open. You can also change the `port` if Wexflow is running on a port different from `8000`.
-
-> **Important:**  
-> If your Wexflow backend server uses HTTPS/TLS, be sure to update the `Uri` value in `js/settings.js` to start with `"https://"` instead of `"http://"`.
+If you want to install the admin panel on a web server, you'll need to edit the configuration file `js/settings.js`. Check out this [section](#installing-the-admin-panel-on-a-web-server) for full guideline.
 
 ### MongoDB Configuration
 
@@ -390,7 +372,7 @@ To update Wexflow to a newer version, follow these steps:
 
 Wexflow is now updated and running.
 
-## macOS (.NET 9.0+)
+## macOS (.NET 9.0+ - Stable)
 
 Follow these steps to run Wexflow using the .NET 9.0+ version on macOS:
 
@@ -415,7 +397,7 @@ You can sign in using the following credentials:
 
 You can also host Wexflow Admin Panel on any web server.
 
-### .NET 4.8
+### .NET 4.8 - Legacy
 
 To install the admin panel on a web server: 
 1. Copy the contents of the folder `C:\Program Files\Wexflow\Admin\` to your web server's root or desired directory.
@@ -462,7 +444,7 @@ window.Settings = (function () {
 1. If your Wexflow server uses a different port, update the `port` value accordingly. 
 1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
 
-### .NET 9.0+
+### .NET 9.0+ - Stable
 
 To install the admin panel on a web server: 
 1. Copy the contents of the folder `Admin` to your web server's root or desired directory:
