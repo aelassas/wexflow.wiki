@@ -310,7 +310,7 @@ namespace Wexflow.Tasks.MyTask
     {
         public MyTask(XElement xe, Workflow wf) : base(xe, wf)
         {
-            // Task settings goes here
+            // Task settings go here
         }
 
         public override TaskStatus Run()
