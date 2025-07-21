@@ -192,10 +192,10 @@ this.Entities.Add(myEntity);
 
 ### Need a starting point?
 
-- For **.NET Framework 4.8 (Legacy Version)**, you can find a complete example of a custom task here:  
+- For **.NET Framework 4.8 (Legacy)**, you can find a complete example of a custom task here:  
   [Wexflow.Tasks.Template (.NET 4.8)](https://github.com/aelassas/wexflow/tree/main/src/net/Wexflow.Tasks.Template)
 
-- For **.NET 8.0+ (Stable Version)**, check out the full example here:  
+- For **.NET 8.0+ (Stable)**, check out the full example here:  
   [Wexflow.Tasks.Template (.NET 8.0+)](https://github.com/aelassas/wexflow/tree/main/src/netcore/Wexflow.Tasks.Template)
 
 ## Installing Your Custom Task in Wexflow
