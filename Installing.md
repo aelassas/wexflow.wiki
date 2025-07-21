@@ -23,7 +23,7 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
    1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48)
    1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90)
 
-## Windows (.NET 4.8)
+## Windows (.NET 4.8 - Legacy Version)
 
 You can install Wexflow as a Windows Service (targeting .NET Framework 4.8) using one of the following [installers](https://github.com/aelassas/wexflow/releases/latest):
 * wexflow-x.x-windows-x64.exe (64-bit)
