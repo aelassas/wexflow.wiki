@@ -52,31 +52,11 @@ You can test with the following endpoint: https://localhost:8000/api/v1/hello
 
 # Admin Panel
 
-Update Wexflow Service Uri in `Admin/js/settings.js` as follows:
-```js
-window.Settings = (function () {
-    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
-    const port = 8000;
+No configuration is required to use the admin panel.
 
-    return {
-        Hostname: hostname,
-        Port: port,
-        Uri: "https://" + hostname + ":" + port + "/api/v1/"
-    };
-})();
-```
+If you plan to host the admin panel on a different web server and use **HTTPS** for the Wexflow server, make sure the web server hosting the admin panel also uses **HTTPS**. This is necessary to avoid mixed content issues in modern browsers.
 
-> **Important:**  
-> Make sure to update the `Uri` value to use **`"https://"`** instead of `"http://"`.
-
-If you installed .NET 4.8 version of Wexflow, the admin panel is located here: `C:\Program Files\Wexflow\Admin\`
-
-Otherwise, if you installed .NET 9.0+ version of Wexflow, the admin panel is located here:
-* Windows: `.\Admin`
-* Linux: `/opt/wexflow/Admin/`
-* macOS: `/Applications/wexflow/Admin/`
-
-The admin panel is accessible at: https://localhost:8000/
+By default, the admin panel is available at: https://localhost:8000/
 
 # .NET 9.0+
 
