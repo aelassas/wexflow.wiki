@@ -75,19 +75,44 @@ See [configuration page](https://github.com/aelassas/wexflow/wiki/Configuration#
 
 You can also host Wexflow Admin Panel on any web server.
 
+#### .NET 4.8
+
 To install the admin panel on a web server: 
 1. Copy the contents of the folder `C:\Program Files\Wexflow\Admin\` to your web server's root or desired directory.
 1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
 
 ```js
 window.Settings = (function () {
-    const hostname = (window.location.hostname === "" ? "localhost" : window.location.hostname);
+    // Get the current hostname or fallback to 'localhost'
+    const hostname = window.location.hostname === "" ? "localhost" : window.location.hostname;
+
+    // Default Wexflow backend port
     const port = 8000;
+
+    // Use current protocol (http or https)
+    const protocol = `${window.location.protocol}//`;
 
     return {
         Hostname: hostname,
         Port: port,
-        Uri: "http://" + hostname + ":" + port + "/api/v1/"
+        Uri: `${protocol}${hostname}:${port}/api/v1/`,
+
+        /**
+         * To enable Server-Sent Events (SSE), set `SSE` to true
+         * and ensure `Version` is set to "netcore"
+         */
+        SSE: false,
+
+        /**
+         * Version of the Wexflow server: "net48" for .NET Framework 4.8,
+         * or "netcore" for .NET Core / .NET 5+.
+         */
+        Version: "net48",
+
+        /**
+         * Debounce delay in milliseconds for real-time updates.
+         */
+        DebounceDelay: 300,
     };
 })();
 ```
@@ -95,11 +120,57 @@ window.Settings = (function () {
 1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
 1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
 1. If your Wexflow server uses a different port, update the `port` value accordingly. 
-1. If you're using HTTPS on your server, be sure to update the `Uri` value to use `https://` instead of `http://`.
+1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
 
-> **Important:**  
-> If your Wexflow backend server uses HTTPS/TLS, be sure to update the `Uri` value in `js/settings.js` to start with `"https://"` instead of `"http://"`.
+#### .NET 8.0+
 
+To install the admin panel on a web server: 
+1. Copy the contents of the folder `Admin` to your web server's root or desired directory:
+   * Windows: `.\Admin\`
+   * Linux: `/opt/wexflow/Admin/`
+   * macOS: `/Applications/wexflow/Admin/`
+1. If you're hosting the backend (Wexflow server) on a different machine, update the configuration file `js/settings.js` as follows:
+
+```js
+window.Settings = (function () {
+    // Get the current hostname or fallback to 'localhost'
+    const hostname = window.location.hostname === "" ? "localhost" : window.location.hostname;
+
+    // Default Wexflow backend port
+    const port = 8000;
+
+    // Use current protocol (http or https)
+    const protocol = `${window.location.protocol}//`;
+
+    return {
+        Hostname: hostname,
+        Port: port,
+        Uri: `${protocol}${hostname}:${port}/api/v1/`,
+
+        /**
+         * To enable Server-Sent Events (SSE), set `SSE` to true
+         * and ensure `Version` is set to "netcore"
+         */
+        SSE: true,
+
+        /**
+         * Version of the Wexflow server: "net48" for .NET Framework 4.8,
+         * or "netcore" for .NET Core / .NET 5+.
+         */
+        Version: "netcore",
+
+        /**
+         * Debounce delay in milliseconds for real-time updates.
+         */
+        DebounceDelay: 300,
+    };
+})();
+```
+
+1. Replace `hostname` with the IP address or domain name of the machine where the Wexflow server is installed. 
+1. Ensure that port 8000 (or the port you're using) is open in the firewall and accessible from the client machine. 
+1. If your Wexflow server uses a different port, update the `port` value accordingly. 
+1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
 
 ## Windows (.NET 9.0+)
 
