@@ -21,7 +21,7 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
 1. [macOS (.NET 9.0+)](#macos-net-90)  
 1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
    1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48)
-   1. [.NET 8.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-80)
+   1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90)
 
 ## Windows (.NET 4.8)
 
@@ -463,7 +463,7 @@ window.Settings = (function () {
 1. If your Wexflow server uses a different port, update the `port` value accordingly. 
 1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
 
-### .NET 8.0+
+### .NET 9.0+
 
 To install the admin panel on a web server: 
 1. Copy the contents of the folder `Admin` to your web server's root or desired directory:
