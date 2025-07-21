@@ -299,9 +299,10 @@ That's it! You're now ready to create, install, and run your own custom tasks in
 For .NET 8.0+, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne();` in your custom task. Here is an example:
 
 ```cs
-using System.Threading;
 using System.Xml.Linq;
 using Wexflow.Core;
+using Task = Wexflow.Core.Task;
+using TaskStatus = Wexflow.Core.TaskStatus;
 
 namespace Wexflow.Tasks.MyTask
 {
@@ -316,10 +317,12 @@ namespace Wexflow.Tasks.MyTask
         {
             try
             {
-                foreach(var file in SelectFiles())
+                foreach(var file in this.SelectFiles())
                 {
                     // process file...
-                    WaitOne();
+
+                    // Call this to pause the task when the workflow is suspended.
+                    this.WaitOne();
                 }
 
                 return new TaskStatus(Status.Success);
