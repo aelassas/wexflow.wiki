@@ -19,8 +19,8 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
    1. [Updating Wexflow](#updating-wexflow)  
 1. [macOS (.NET 9.0+ - Stable)](#macos-net-90---stable)  
 1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
-   1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48-legacy)
-   1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90-stable)
+   1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48---legacy)
+   1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90---stable)
 
 ## Windows (.NET 4.8 - Legacy)
 
