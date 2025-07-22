@@ -80,9 +80,69 @@ To create a custom task—for example, `MyTask`—follow these steps:
 
 ### Wexflow Task Class Example
 
-Create a public class `MyTask` that implements the abstract class `Wexflow.Core.Task`.
+To define your own task, inherit from the `Task` class and override either `RunAsync` (asynchronous) or`Run` (synchronous).
 
-`Wexflow.Tasks.MyTask` code should look like as follows:
+#### Example using `RunAsync`
+
+If you want to use async/await functionality, override `RunAsync` instead of `Run`. Here's a simple example of a custom task:
+```cs
+using System;
+using System.Xml.Linq;
+using Wexflow.Core;
+
+namespace Wexflow.Tasks.MyTask
+{
+    public class MyTask : Task
+    {
+        public MyTask(XElement xe, Workflow wf) : base(xe, wf)
+        {
+            // Initialize task settings from the XML element if needed.
+            // Example: string settingValue = GetSetting("mySetting");
+        }
+
+        public async override System.Threading.Tasks.Task<TaskStatus> RunAsync()
+        {
+            try
+            {
+                // Check for workflow cancellation at the start of execution.
+                // Always include this check in any long-running or looped logic.
+                Workflow.CancellationTokenSource.Token.ThrowIfCancellationRequested();
+
+                // Main task logic goes here.
+                Info("Running my custom task...");
+
+                // Simulate work using asynchronous delay.
+                await System.Threading.Tasks.Task.Delay(2000);
+
+                // Support workflow suspension. This call will block if the workflow is paused.
+                // Only call WaitOne if cancellation hasn't already been requested.
+                if (!Workflow.CancellationTokenSource.Token.IsCancellationRequested)
+                {
+                    WaitOne();
+                }
+
+                // Return success when the task completes successfully
+                return new TaskStatus(Status.Success);
+            }
+            catch (OperationCanceledException)
+            {
+                // Don't suppress this exception; it allows proper workflow stop handling.
+                throw;
+            }
+            catch (Exception ex)
+            {
+                // Log unexpected errors and return error status.
+                ErrorFormat("An error occurred while executing the task.", ex);
+                return new TaskStatus(Status.Error);
+            }
+        }
+    }
+}
+```
+
+#### Example using `Run`
+
+If you don't need async functionality, you can use the synchronous `Run` method instead. Here's how the same task would look using `Run`:
 
 ```cs
 using System.Xml.Linq;
@@ -104,7 +164,12 @@ namespace Wexflow.Tasks.MyTask
         {
             try
             {
-                // Task logic goes here
+                // Check for workflow cancellation at the start of execution.
+                // Always include this check in any long-running or looped logic.
+                // Required for .NET 8.0+ stable version.
+                Workflow.CancellationTokenSource.Token.ThrowIfCancellationRequested();
+
+                // Main task logic goes here.
                 Info("Running my custom task...");
 
                 // WaitOne() enables suspend/resume support in .NET 8.0+.
@@ -116,12 +181,19 @@ namespace Wexflow.Tasks.MyTask
             }
             catch (ThreadInterruptedException)
             {
-                // Required for proper stop handling (do not swallow this exception)
+                // Required for .NET 4.8 legacy version.
+                // Don't suppress this exception; it allows proper workflow stop handling.
+                throw;
+            }
+            catch (OperationCanceledException)
+            {
+                // Required for .NET 8.0+ stable version.
+                // Don't suppress this exception; it allows proper workflow stop handling.
                 throw;
             }
             catch (Exception ex)
             {
-                // Log unexpected errors and return error status
+                // Log unexpected errors and return error status.
                 ErrorFormat("An error occurred while executing the task.", ex);
                 return new TaskStatus(Status.Error);
             }
