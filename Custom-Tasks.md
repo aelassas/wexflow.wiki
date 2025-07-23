@@ -208,7 +208,7 @@ namespace Wexflow.Tasks.MyTask
 
 ### Task Status
 
-Each task returns a TaskStatus object when it finishes performing its job. TaskStatus is composed of the following elements:
+Each task returns a `TaskStatus` object when it finishes performing its job. `TaskStatus` is composed of the following elements:
 
 ```csharp
 public Status Status { get; set; }
@@ -216,7 +216,7 @@ public bool Condition { get; set; }
 public string SwitchValue { get; set; }
 ```
 
-The Status can be one of the followings:
+The `Status` can be one of the followings:
 
 ```csharp
 public enum Status
@@ -227,15 +227,15 @@ public enum Status
 }
 ```
 
-For example, if a task performs an opetation on a collection of files and if this operation succeeds for all the files then its Status should be Success. Otherwise if this operation succeeds for some files and fails for others then its Status should be Warning. Otherwise if this operation fails for all the files then its Status should be Error.
+For example, if a task performs an opetation on a collection of files and if this operation succeeds for all the files then its `Status` should be `Success`. Otherwise if this operation succeeds for some files and fails for others then its `Status` should be `Warning`. Otherwise if this operation fails for all the files then its `Status` should be Error.
 
-The Condition property is designed for flowchart tasks. In addition to the Status of the task, a flowchart task returns either true or false after performing its operation.
+The `Condition` property is designed for flowchart tasks. In addition to the `Status` of the task, a flowchart task returns either `true` or `false` after performing its operation.
 
-The Condition property should always be set to false for sequential tasks.
+The `Condition` property should always be set to `false` for sequential tasks.
 
-The SwitchValue is designed to be used by Switch flowchart nodes. If you set a value in the SwitchValue property and use this task in a Switch flowchart node, the case corresponding to the value will be executed. Otherwise, if the Default case is set, it will be executed.
+The `SwitchValue` is designed to be used by `Switch` flowchart nodes. If you set a value in the `SwitchValue` property and use this task in a `Switch` flowchart node, the case corresponding to the value will be executed. Otherwise, if the `Default` case is set, it will be executed.
 
-You can use the TaskStatus constructor that suits your needs.
+You can use the `TaskStatus` constructor that suits your needs.
 
 ### Settings
 
