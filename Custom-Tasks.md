@@ -292,15 +292,14 @@ The `Tasks` folder path can be configured via the `tasksFolder` setting in the c
 If you're using the .NET 8.0+ version of Wexflow, copy `Wexflow.Tasks.MyTask.dll` to the appropriate platform-specific folder:
 
 - **Windows**:
-  - `C:\Wexflow-netcore\Tasks`
   - `.\Wexflow.Server`
+  - `C:\Wexflow-netcore\Tasks`
 - **Linux**:
-  - `/opt/wexflow/Wexflow/Tasks`
   - `/opt/wexflow/Wexflow.Server`
+  - `/opt/wexflow/Wexflow/Tasks`
 - **macOS**:
-  - `/Applications/wexflow/Wexflow/Tasks`
   - `/Applications/wexflow/Wexflow.Server`
-
+  - `/Applications/wexflow/Wexflow/Tasks`
 
 
 ### Referenced Assemblies
@@ -309,23 +308,23 @@ If your custom task depends on additional assemblies (DLLs), copy them as follow
 
 - **.NET 4.8**: `C:\Program Files\Wexflow\`
 - **.NET 8.0+**:
-  - **Windows**: `C:\Wexflow-netcore\Tasks` or `.\Wexflow.Server`
-  - **Linux**: `/opt/wexflow/Wexflow/Tasks` or `/opt/wexflow/Wexflow.Server`
-  - **macOS**: `/Applications/wexflow/Wexflow/Tasks` or `/Applications/wexflow/Wexflow.Server`
-
+  - **Windows**: `.\Wexflow.Server` or `C:\Wexflow-netcore\Tasks`
+  - **Linux**: `/opt/wexflow/Wexflow.Server` or `/opt/wexflow/Wexflow/Tasks`
+  - **macOS**: `/Applications/wexflow/Wexflow.Server` or `/Applications/wexflow/Wexflow/Tasks`
 
 
 ### Updating a Custom Task
 
 To update an existing custom task:
 
+1. Stop Wexflow Server
 1. Replace the old DLL and its referenced assemblies with the new versions in the correct folder.
-2. Restart the Wexflow server:
+1. Start the Wexflow Server:
 
-- **.NET 4.8**: Restart the **Wexflow Windows Service**
+- **.NET 4.8**: Start the **Wexflow Windows Service**
 - **.NET 8.0+**:
   - **Windows**: Run `.\run.bat`
-  - **Linux**: Run `sudo systemctl restart wexflow`
+  - **Linux**: Run `sudo systemctl start wexflow`
   - **macOS**: Run `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
 
 
@@ -357,8 +356,8 @@ Example using the XML editor:
 ```xml
 <Workflow xmlns="urn:wexflow-schema" id="99" name="Workflow_MyWorkflow" description="Workflow_MyWorkflow">
     <Settings>
-        <Setting name="launchType" value="trigger" /> <!-- startup | trigger | periodic | cron -->
-        <Setting name="enabled" value="true" />       <!-- true | false -->
+        <Setting name="launchType" value="trigger" />
+        <Setting name="enabled" value="true" />
     </Settings>
     <Tasks>
         <Task id="1" name="MyTask" description="My task description" enabled="true">
@@ -375,10 +374,9 @@ That's it! You're now ready to create, install, and run your own custom tasks in
 For .NET 8.0+, if you want to enable suspend/resume for your custom task you need to use `this.WaitOne();` in your custom task. Here is an example:
 
 ```cs
+using System;
 using System.Xml.Linq;
 using Wexflow.Core;
-using Task = Wexflow.Core.Task;
-using TaskStatus = Wexflow.Core.TaskStatus;
 
 namespace Wexflow.Tasks.MyTask
 {
@@ -386,26 +384,44 @@ namespace Wexflow.Tasks.MyTask
     {
         public MyTask(XElement xe, Workflow wf) : base(xe, wf)
         {
-            // Task settings go here
+            // Initialize task settings from the XML element if needed.
+            // Example: string settingValue = GetSetting("mySetting");
         }
 
-        public override TaskStatus Run()
+        public async override System.Threading.Tasks.Task<TaskStatus> RunAsync()
         {
             try
             {
-                foreach(var file in this.SelectFiles())
-                {
-                    // process file...
+                // Check for workflow cancellation at the start of execution.
+                // Always include this check in any long-running or looped logic.
+                Workflow.CancellationTokenSource.Token.ThrowIfCancellationRequested();
 
-                    // Call this to pause the task when the workflow is suspended.
-                    this.WaitOne();
+                // Main task logic goes here.
+                Info("Running my custom task...");
+
+                // Simulate work using asynchronous delay.
+                await System.Threading.Tasks.Task.Delay(2000);
+
+                // Support workflow suspension. This call will block if the workflow is paused.
+                // Only call WaitOne if cancellation hasn't already been requested.
+                if (!Workflow.CancellationTokenSource.Token.IsCancellationRequested)
+                {
+                    WaitOne();
                 }
 
+                // Return success when the task completes successfully
                 return new TaskStatus(Status.Success);
             }
-            catch (ThreadAbortException)
+            catch (OperationCanceledException)
             {
+                // Don't suppress this exception; it allows proper workflow stop handling.
                 throw;
+            }
+            catch (Exception ex)
+            {
+                // Log unexpected errors and return error status.
+                ErrorFormat("An error occurred while executing the task.", ex);
+                return new TaskStatus(Status.Error);
             }
         }
     }
@@ -428,20 +444,20 @@ public void ErrorFormat(string msg, Exception e, params object[] args);
 
 ## Files
 
-Files can be loaded in a task by calling the methods Add or AddRange:
+Files can be loaded in a task by calling the methods `Add` or `AddRange`:
 
 ```cs
 this.Files.Add(myFile);
 this.Files.AddRange(myFiles);
 ```
 
-Then the files loaded can be selected in other tasks by their task Id as follows:
+Then the files loaded can be selected in other tasks by their task `Id` as follows:
 
 ```xml
 <Setting name="selectFiles" value="$taskId" />
 ```
 
-To select the files loaded by the running instance of a workflow through the selectFiles settings option, you can do it as follows:
+To select the files loaded by the running instance of a workflow through the `selectFiles` settings option, you can do it as follows:
 
 ```csharp
 FileInf[] files = this.SelectFiles();
@@ -449,7 +465,7 @@ FileInf[] files = this.SelectFiles();
 
 ## Entities
 
-Entity is an abstract class having the Id of the task as property:
+Entity is an abstract class having the `Id` of the task as property:
 
 ```cs
 namespace Wexflow.Core
@@ -461,14 +477,14 @@ namespace Wexflow.Core
 }
 ```
 
-The entity class is designed to be inherited by other classes such as objects retrieved from a database or a web service or an API or whatever. Then, these objects can be loaded in a task by calling the methods Add or AddRange:
+The `Entity` class is designed to be inherited by other classes such as objects retrieved from a database or a web service or an API or whatever. Then, these objects can be loaded in a task by calling the methods `Add` or `AddRange`:
 
 ```cs
 this.Entities.Add(myEntity);
 this.Entities.AddRange(myEntities);
 ```
 
-Then, the entities loaded can be selected in other tasks by their task Id as follows:
+Then, the entities loaded can be selected in other tasks by their task `Id` as follows:
 
 ```xml
 <Setting name="selectEntities" value="$taskId" />
@@ -476,31 +492,31 @@ Then, the entities loaded can be selected in other tasks by their task Id as fol
 
 Entities are designed to be used in custom tasks.
 
-To select entities loaded by the running instance of a workflow through the selectEntities settings option, you can do it as follows:
+To select entities loaded by the running instance of a workflow through the `selectEntities` settings option, you can do it as follows:
 
 ```csharp
 Entity[] entities = this.SelectEntities();
 ```
 
-The Entity class could be very useful when working with custom tasks that manipulate objects from a database or Web Services for example.
+The `Entity` class could be very useful when working with custom tasks that manipulate objects from a database or Web Services for example.
 
 ## Shared Memory
 
-Tasks contains a Hashtable that can be used as a shared memory between them. 
+Tasks contains a `Hashtable` that can be used as a shared memory between them. 
 
-To add an object to the SharedMemory, simply proceed as follows:
+To add an object to the `SharedMemory`, simply proceed as follows:
 
 ```cs
 this.SharedMemory.Add("myKey", myObject);
 ```
 
-To retrieve an object from the SharedMemory, simply proceed as follows:
+To retrieve an object from the `SharedMemory`, simply proceed as follows:
 
 ```cs
 var myObject = this.SharedMemory["myKey"];
 ```
 
-To remove an object from the SharedMemory, simply proceed as follows:
+To remove an object from the `SharedMemory`, simply proceed as follows:
 
 ```cs
 this.SharedMemory.Remove("myKey");
@@ -509,7 +525,7 @@ this.SharedMemory.Remove("myKey");
 ## Designer Integration
 
 ### Registering the Task
-To make your custom task MyTask appear in the available tasks in the designer, simply open the file `C:\Wexflow\TasksNames.json` and add `MyTask` in it as follows:
+To make your custom task `MyTask` appear in the available tasks in the designer, simply open the file `C:\Wexflow\TasksNames.json` and add `MyTask` in it as follows:
 
 ```js
 [
@@ -564,7 +580,7 @@ If you choose `list` type, you have to set the available list options. Here is a
 }
 ```
 
-That's it. MyTask will show up in the designer and when selected its settings will show up as well.
+That's it. `MyTask` will show up in the designer and when selected its settings will show up as well.
 
 ## Debugging
 
