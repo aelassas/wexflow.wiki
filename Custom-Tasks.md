@@ -323,7 +323,7 @@ To update an existing custom task:
 
 - **.NET 4.8**: Start the **Wexflow Windows Service**
 - **.NET 8.0+**:
-  - **Windows**: Run `.\run.bat`
+  - **Windows**: Run `.\run.bat` or start Wexflow Service if you installed it as a Windows Service
   - **Linux**: Run `sudo systemctl start wexflow`
   - **macOS**: Run `dotnet /Applications/wexflow/Wexflow.Server/Wexflow.Server.dll`
 
