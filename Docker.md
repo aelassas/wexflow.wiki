@@ -1,3 +1,15 @@
+You can run Wexflow using Docker from the official image on Docker Hub:
+```bash
+docker run -d -p 8000:8000 --name wexflow aelassas/wexflow:latest
+```
+
+Then access the Wexflow Admin Panel at: http://localhost:8000
+- **Username:** `admin`  
+- **Password:** `wexflow2018`
+
+For full Docker usage and options, see the [Docker Hub page](https://hub.docker.com/r/aelassas/wexflow).
+
+<!--
 This section describes how build and run Wexflow Docker image.
 
 * Download and unzip the latest version of [wexflow-linux-netcore.zip](https://github.com/aelassas/wexflow/releases/latest):
@@ -30,3 +42,4 @@ docker compose up
 ```
 
 If you want to use MongoDB instead of SQLite, follow the instructions in [docker-compose.yml](https://github.com/aelassas/wexflow/blob/main/src/docker/docker-compose.yml) file.
+-->
