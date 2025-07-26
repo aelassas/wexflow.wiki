@@ -14,7 +14,7 @@ For full Docker usage and options, see the [Docker Hub page](https://hub.docker.
 
 This section describes how build and run Wexflow Docker image.
 
-* Download and unzip the latest version of [wexflow-linux-netcore.zip](https://github.com/aelassas/wexflow/releases/latest):
+* Download and unzip the latest version of [wexflow-x.x-linux-netcore.zip](https://github.com/aelassas/wexflow/releases/latest):
 
 ```bash
 unzip wexflow-linux-netcore.zip
