@@ -17,7 +17,7 @@ This section describes how build and run Wexflow Docker image.
 * Download and unzip the latest version of [wexflow-x.x-linux-netcore.zip](https://github.com/aelassas/wexflow/releases/latest):
 
 ```bash
-unzip wexflow-linux-netcore.zip
+unzip wexflow-x.x-linux-netcore.zip
 ```
 The folder **./wexflow/** will be created on your current folder.
 
