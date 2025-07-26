@@ -10,7 +10,7 @@ Then access the Wexflow Admin Panel at: http://localhost:8000
 
 For full Docker usage and options, see the [Docker Hub page](https://hub.docker.com/r/aelassas/wexflow).
 
-## Build Docker Image
+## Build and Run Docker Image Locally
 
 This section describes how build and run Wexflow Docker image.
 
