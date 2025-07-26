@@ -23,10 +23,10 @@ The folder **./wexflow/** will be created on your current folder.
 
 * Download [Dockerfile and docker-compose.yml](https://github.com/aelassas/wexflow/tree/main/src/docker) files and copy them on your current folder (next to wexflow folder). The folder structure should be like this:
 ```
-|-- ./
-|-- ./wexflow/
-|-- ./Dockerfile
-|-- ./docker-compose.yml
+./
+├── wexflow/
+├── Dockerfile
+├── docker-compose.yml
 ```
 * Run the following command on your current folder:
 ```bash
@@ -37,7 +37,7 @@ The folder **./wexflow/** will be mounted during the compose at runtime so you c
 
 That's it Wexflow will start and the backend will be accessible from: http://localhost:8011/
 
-If you have already deployed Wexflow image and want to upgrade to another version, run the following commands to make sure you get all features updated:
+If you've already deployed the Wexflow image and want to upgrade to a newer version, run the following commands to ensure you get all the latest updates:
 ```bash
 docker compose build --no-cache
 docker compose up
