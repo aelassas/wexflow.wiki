@@ -4,9 +4,7 @@
 </p>
 -->
 
-Wexflow is a cross-platform workflow engine and automation platform that aims to automate recurring tasks. With the help of Wexflow, building automation and workflow processes become easy.
-
-​Wexflow provides a workflow server, a backend for designing, managing and tracking workflows, sequential workflows, flowchart workflows, and approval workflows on generic business objects called records.
+Wexflow is a cross-platform workflow automation engine designed to streamline and automate recurring tasks. It comes with a powerful workflow server, a modern admin panel for managing workflows, and supports both sequential and flowchart-based workflows.
 
 With over 100 built-in activities, Wexflow supports a wide range of tasks out of the box—from file operations and system processes to scripting, networking, and more. You can also extend its capabilities by creating custom activities or integrating with external systems via the Wexflow API.
 
@@ -22,6 +20,7 @@ Wexflow targets both developers and technical users who need automation (file op
 * 6+ database engines supported
 * Extensible architecture for custom activities
 * [Push Notifications via SSE - Get real-time workflow job updates without polling](https://github.com/aelassas/wexflow/wiki/Workflow-Notifications-via-SSE)
+* Asynchronous workflow execution for improved concurrency and performance
 
 ### UI & Visualization
 * Powerful web dashboard
