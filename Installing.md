@@ -397,9 +397,9 @@ You can sign in using the following credentials:
 
 ## Installing the Admin Panel on a Web Server
 
-the admin panel is by default accessible at: http://localhost:8000/
+The admin panel is self-hosted and by default accessible at: http://localhost:8000/
 
-You can also host Wexflow it on any web server.
+You can also host it on any web server.
 
 ### .NET 4.8 - Legacy
 
