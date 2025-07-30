@@ -124,3 +124,4 @@
    1. [Notification tasks](https://github.com/aelassas/wexflow/wiki/Tasks#notification-tasks)  
    1. [SMS tasks](https://github.com/aelassas/wexflow/wiki/Tasks#sms-tasks)  
 1. [Run from Source](https://github.com/aelassas/wexflow/wiki/Run-From-Source)
+1. [Fork, Customize, and Sync](https://github.com/aelassas/wexflow/wiki/Fork,-Customize,-and-Sync)
