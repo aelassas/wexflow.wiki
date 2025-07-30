@@ -35,7 +35,7 @@ Wexflow targets both developers and technical users who need automation (file op
 ### Internationalization & APIs
 * Multiple language support (English, French, Danish)
 * RESTful API for integration with external systems
-* [REST API Clients – Official examples for popular languages (C#, JS, PHP, Python, Go, Rust, Ruby, Java, C++)](https://github.com/aelassas/wexflow/wiki/RESTful-API#sample-clients)
+* [REST API Clients](https://github.com/aelassas/wexflow/wiki/RESTful-API#sample-clients): Official examples for popular languages (C#, JS, PHP, Python, Go, Rust, Ruby, Java, C++)
 * Extensible with Custom Activities via NuGet
 
 ### Security & Performance
