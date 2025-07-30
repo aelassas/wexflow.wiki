@@ -172,7 +172,9 @@ You can sign in to the admin panel using the following credentials:
 
 ### Installing the Admin Panel on NGINX
 
-To install the admin panel on NGINX, follow these steps:
+The admin panel is self-hosted and directly accessible at http://localhost:8000/ when you install wexflow. 
+
+However, if you want to install it on NGINX, follow these steps:
 
 First, install NGINX:
 
@@ -217,7 +219,7 @@ That's it! the admin panel is installed and accessible from: http://\<hostname\>
 
 ### Installing the Admin Panel on Apache2
 
-To use Apache instead of NGINX, install apache2:
+To install the admin panel on Apache instead of NGINX, install apache2:
 
 ```bash
 sudo apt update
@@ -326,7 +328,7 @@ sudo /opt/wexflow/install.sh
 
 That's it. Wexflow is updated.
 
-For SQL Server, MySQL, PostgreSQL, or Oracle, adjust the `Wants=` and `After=` fields with the corresponding service names.
+For SQL Server, MySQL, or PostgreSQL adjust the `Wants=` and `After=` fields with the corresponding service names.
 
 ## Updating Wexflow
 
