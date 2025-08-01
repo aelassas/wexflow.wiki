@@ -551,7 +551,7 @@ This workflow starts every 24 hours. On Monday, it uploads files to an FTP serve
     <Switch id="100" parent="-1" switch="1">
       <Case value="Monday">
         <Task id="2"><Parent id="-1" /></Task>
-		<Task id="3"><Parent id="2" /></Task>
+	<Task id="3"><Parent id="2" /></Task>
       </Case>
       <Case value="Wednesday">
         <Task id="4"><Parent id="-1" /></Task>
