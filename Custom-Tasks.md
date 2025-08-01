@@ -588,12 +588,12 @@ If you choose `list` type, you have to set the available list options. Here is a
 
 That's it. `MyTask` will show up in the designer and when selected its settings will show up as well.
 
-## Debugging
+## How to Debug a custom task?
 
 ### 1. Build Your Task DLL in Debug Mode
 * Compile your custom task project with Debug configuration.
 * Make sure the .pdb symbol files are generated alongside the .dll.
-* Copy both .dll and .pdb files to the Wexflow Tasks folder (e.g. C:\Wexflow\Tasks).
+* Copy both .dll and .pdb files to the Wexflow Tasks folder (e.g. C:\Wexflow-netcore\Tasks).
 
 ### 2. Attach Visual Studio Debugger to Wexflow Process
 * Launch Wexflow server.
