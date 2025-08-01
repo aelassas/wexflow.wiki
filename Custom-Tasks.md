@@ -526,6 +526,8 @@ To remove an object from the `SharedMemory`, simply proceed as follows:
 this.SharedMemory.Remove("myKey");
 ```
 
+**Important:** Always access `this.SharedMemory` in `RunAsync` or `Run` method of a task to get updated values at runtime.
+
 ## Designer Integration
 
 ### Registering the Task
