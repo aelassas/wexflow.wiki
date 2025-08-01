@@ -590,35 +590,33 @@ That's it. `MyTask` will show up in the designer and when selected its settings 
 
 ## Debugging
 
-1. Build Your Task DLL in Debug Mode
+### 1. Build Your Task DLL in Debug Mode
 * Compile your custom task project with Debug configuration.
 * Make sure the .pdb symbol files are generated alongside the .dll.
 * Copy both .dll and .pdb files to the Wexflow Tasks folder (e.g. C:\Wexflow\Tasks).
 
-2. Attach Visual Studio Debugger to Wexflow Process
-
+### 2. Attach Visual Studio Debugger to Wexflow Process
 * Launch Wexflow server.
 * In Visual Studio, go to Debug → Attach to Process...
 * Find and select the Wexflow process: Wexflow.Server.exe
 * Click Attach.
 
-3. Ensure Symbols (.pdb) Are Loaded
-
+### 3. Ensure Symbols (.pdb) Are Loaded
 * After attaching, open Modules window (Debug → Windows → Modules).
 * Locate your custom DLL (e.g. Wexflow.Tasks.MyTask.dll).
 * Check if symbols are loaded:
   * If not loaded, right-click the module → Load Symbols and browse to your .pdb file.
   * Confirm the symbol path is correct and matches your DLL.
 
-4. Set Breakpoints in Your Task Code
+### 4. Set Breakpoints in Your Task Code
 * Open your custom task source code in Visual Studio as Admin.
 * Set breakpoints inside the `RunAsync` or `Run` methods or anywhere you want to debug.
 
-5. Trigger Your Workflow
+### 5. Trigger Your Workflow
 * Run the workflow that uses your custom task (via Designer or API).
 * When execution reaches your breakpoint, Visual Studio will break.
 
-6. Additional Tips
+### 6. Additional Tips
 * Make sure your DLL in the Tasks folder is the same version you built and debugged.
 * If debugging symbols don’t load automatically, try deleting older DLLs and PDBs before copying new ones.
 * You can enable detailed logging inside your task with `Info()`, `Debug()`, and `Error()` calls for extra insights.
