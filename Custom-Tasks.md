@@ -23,7 +23,7 @@
 1. [Designer Integration](#designer-integration)
     1. [Registering the Task](#registering-the-task)
     1. [Adding Settings](#adding-settings)
-1. [Debugging](#debugging)
+1. [How to Debug a custom task?](#debugging)
 
 ## Introduction
 
