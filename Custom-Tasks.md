@@ -23,7 +23,7 @@
 1. [Designer Integration](#designer-integration)
     1. [Registering the Task](#registering-the-task)
     1. [Adding Settings](#adding-settings)
-1. [How to Debug a custom task?](#how-to-debug-a-custom-task)
+1. [How to Debug a Custom Task?](#how-to-debug-a-custom-task)
 
 ## Introduction
 
@@ -588,7 +588,7 @@ If you choose `list` type, you have to set the available list options. Here is a
 
 That's it. `MyTask` will show up in the designer and when selected its settings will show up as well.
 
-## How to Debug a custom task?
+## How to Debug a Custom Task?
 
 ### 1. Build Your Task DLL in Debug Mode
 * Compile your custom task project with Debug configuration.
