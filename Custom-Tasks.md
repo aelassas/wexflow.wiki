@@ -598,7 +598,11 @@ That's it. `MyTask` will show up in the designer and when selected its settings 
 ### 2. Attach Visual Studio Debugger to Wexflow Process
 * Launch Wexflow server.
 * In Visual Studio, go to Debug → Attach to Process...
-* Find and select the Wexflow process: Wexflow.Server.exe
+* Find and select the Wexflow process:
+  * Enable **Show processes from all users**
+  * If you're running Wexflow as a Windows Service (legacy), make sure the service is started and select: `Wexflow.Server.exe`
+  * If you're running Wexflow as a Windows Service (stable via NSSM), make sure the service is started and select: `dotnet.exe` process that's running `Wexflow.Server.dll`.
+  * If you're running Wexflow from the command prompt using `dotnet Wexflow.Server.dll`, Find and select the `dotnet.exe` process that's running `Wexflow.Server.dll`.
 * Click Attach.
 
 ### 3. Ensure Symbols (.pdb) Are Loaded
