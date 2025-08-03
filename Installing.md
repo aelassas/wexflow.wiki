@@ -10,7 +10,7 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
 1. [Windows (.NET 9.0+ - Stable)](#windows-net-90---stable)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
    1. [Configuration](#configuration)  
-   1. [Running Wexflow as a Windows Service using NSSM](#running-wexflow-as-a-windows-service-using-nssm)  
+   1. [Running Wexflow as a Windows Service using NSSM/Servy](#running-wexflow-as-a-windows-service-using-nssm)  
    1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
 1. [Linux (.NET 9.0+ - Stable)](#linux-net-90---stable)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
@@ -103,8 +103,18 @@ If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended t
 
 #### Installing the Service
 
-1. [Download NSSM](https://nssm.cc/download), extract it to `C:\Program Files\nssm` and add `C:\Program Files\nssm\win64\` to your `PATH` environment variable
+1. [Download NSSM](https://nssm.cc/download), extract it to `C:\Program Files\nssm` and add `C:\Program Files\nssm\win64\` to your `PATH` environment variable or [Servy](https://servy-win.github.io/)
 1. [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`
+
+##### Servy
+1. Open Servy
+1. In the Servy GUI:
+   * **Application path**: `C:\Program Files\dotnet\dotnet.exe`
+   * **Arguments**: `Wexflow.Server.dll`
+   * **Startup directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\` 
+1. Click **Install**
+
+##### NSSM
 1. Open an elevated Command Prompt (Run as Administrator).
 1. Run the following command to install the service:
 ```cmd
