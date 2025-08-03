@@ -95,7 +95,7 @@ You can sign in to the admin panel using the following credentials:
 
 You can find detailed instructions about configuration [here](https://github.com/aelassas/wexflow/wiki/Configuration#net-core).
 
-### Running Wexflow as a Windows Service using NSSM
+### Running Wexflow as a Windows Service using NSSM/Servy
 
 If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [NSSM (Non-Sucking Service Manager)](https://nssm.cc/), which provides better control over startup behavior and working directories.
 
