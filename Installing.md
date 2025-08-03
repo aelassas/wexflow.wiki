@@ -103,18 +103,21 @@ If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended t
 
 #### Installing the Service
 
-1. [Download NSSM](https://nssm.cc/download), extract it to `C:\Program Files\nssm` and add `C:\Program Files\nssm\win64\` to your `PATH` environment variable or [Servy](https://servy-win.github.io/)
-1. [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`
+First, [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`.
 
 ##### Servy
+1. Download and install [Servy](https://servy-win.github.io/)
 1. Open Servy
 1. In the Servy GUI:
-   * **Application path**: `C:\Program Files\dotnet\dotnet.exe`
-   * **Arguments**: `Wexflow.Server.dll`
-   * **Startup directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\` 
+   * **Service Name**: Wexflow Server
+   * **Service Description**: Wexflow Workflow Automation Engine
+   * **Process path**: `C:\Program Files\dotnet\dotnet.exe`
+   * **Startup Directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\` 
+   * **Process Parameters**: `Wexflow.Server.dll`
 1. Click **Install**
 
 ##### NSSM
+1. [Download NSSM](https://nssm.cc/download), extract it to `C:\Program Files\nssm` and add `C:\Program Files\nssm\win64\` to your `PATH` environment variable
 1. Open an elevated Command Prompt (Run as Administrator).
 1. Run the following command to install the service:
 ```cmd
