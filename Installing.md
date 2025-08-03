@@ -97,9 +97,7 @@ You can find detailed instructions about configuration [here](https://github.com
 
 ### Running Wexflow as a Windows Service using Servy/NSSM
 
-If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [NSSM (Non-Sucking Service Manager)](https://nssm.cc/), which provides better control over startup behavior and working directories.
-
-**Note:** Running or installing Wexflow as a Windows Service requires Administrator privileges. When opening the Command Prompt to install the service with NSSM, make sure to run it as Administrator.
+If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [Servy](https://servy-win.github.io/) or [NSSM (Non-Sucking Service Manager)](https://nssm.cc/). Both tools offer improved control over service startup behavior and working directories.
 
 #### Installing the Service
 
