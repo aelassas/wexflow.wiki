@@ -143,7 +143,7 @@ Once started, the Wexflow admin panel will be accessible at:
 * **Username**: admin
 * **Password**: wexflow2018
 
-#### Deleting the Wexflow Windows Service
+##### Deleting the Wexflow Windows Service
 
 To remove the Wexflow Windows service installed with NSSM:
 
