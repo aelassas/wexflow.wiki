@@ -109,7 +109,7 @@ First, [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/
 1. Download and install [Servy](https://servy-win.github.io/)
 1. Open Servy
 1. In the Servy GUI:
-   * **Service Name**: Wexflow Server
+   * **Service Name**: WexflowServer
    * **Service Description**: Wexflow Workflow Automation Engine
    * **Process path**: `C:\Program Files\dotnet\dotnet.exe`
    * **Startup Directory**: `C:\Program Files\Wexflow Server\Wexflow.Server\` 
