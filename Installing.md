@@ -10,7 +10,7 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
 1. [Windows (.NET 9.0+ - Stable)](#windows-net-90---stable)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
    1. [Configuration](#configuration)  
-   1. [Running Wexflow as a Windows Service using NSSM/Servy](#running-wexflow-as-a-windows-service-using-servynssm)  
+   1. [Running Wexflow as a Windows Service using Servy/NSSM](#running-wexflow-as-a-windows-service-using-servynssm)  
    1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
 1. [Linux (.NET 9.0+ - Stable)](#linux-net-90---stable)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
