@@ -206,27 +206,27 @@ Here is a sample workflow:
 </Workflow>
 ```
 
-**POST** http://localhost:8000/api/v1/stop?w={id}
+**POST** http://localhost:8000/api/v1/stop?w={id}&i={jobId}
 <br>
 Stops a workflow.
 
 
-**POST** http://localhost:8000/api/v1/suspend?w={id}
+**POST** http://localhost:8000/api/v1/suspend?w={id}&i={jobId}
 <br>
 Suspends a workflow.
 
 
-**POST** http://localhost:8000/api/v1/resume?w={id}
+**POST** http://localhost:8000/api/v1/resume?w={id}&i={jobId}
 <br>
 Resumes a workflow.
 
 
-**POST** http://localhost:8000/api/v1/approve?w={id}
+**POST** http://localhost:8000/api/v1/approve?w={id}&i={jobId}
 <br>
 Approves a workflow.
 
 
-**POST** http://localhost:8000/api/v1/disapprove?w={id}
+**POST** http://localhost:8000/api/v1/disapprove?w={id}&i={jobId}
 <br>
 Disapproves a workflow.
 
