@@ -10,6 +10,8 @@ With over 100 built-in activities, Wexflow supports a wide range of tasks out of
 
 Wexflow targets both developers and technical users who need automation (file ops, tasks, scheduling, alerts, etc.). Wexflow is more like a task automation and scheduling platform. It focuses on automating technical jobs like moving or uploading files, sending emails, running scripts, or scheduling batch processes. It's great when you want to automate system tasks easily without writing much code. For more complex scenarios, you can create your own custom activities, install them, and use them within Wexflow to extend its capabilities.
 
+Use the sidebar to browse installation guides, configuration options, and more.
+
 ## Features
 
 ### Workflow Engine
