@@ -76,7 +76,7 @@ These measures help protect against XSS, XST, CSRF, MITM, token theft, and insec
 
 # Swagger
 
-Wexflow provides a built-in Swagger interface for exploring and testing the API: http://localhost:8000/swagger/
+Wexflow provides a built-in Swagger interface for exploring and testing the API: http://localhost:8000/swagger-ui/
 
 Some api routes may not be listed here, check Swagger UI for full list.
 
