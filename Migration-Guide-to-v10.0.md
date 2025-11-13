@@ -58,6 +58,6 @@ To migrate from Wexflow 9.0 and below to v10.0, follow these instructions.
    * Password: `wexflow2018`
 
 # Wexflow API
-The authentication has changed to JWT. You need to update all your previous client to use JWT:
+The authentication has changed to JWT. You need to update all your clients to use JWT:
 * [Authentication](https://github.com/aelassas/wexflow/wiki/RESTful-API#authentication)
 * [Sample Clients](https://github.com/aelassas/wexflow/wiki/RESTful-API#sample-clients)
