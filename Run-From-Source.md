@@ -4,7 +4,7 @@ To run Wexflow from source on Windows, proceed as follows:
   ```
   git clone https://github.com/aelassas/wexflow.git
   ```
-- Install Visual Studio 2022 >= 17.8.0.
+- Install Visual Studio 2026.
 - **.NET Framework 4.8 (legacy)**: Copy the folders `Wexflow` and `WexflowTesting` in C:\\. You can download them from [here](https://wexflow.github.io/content/net.zip).
 - **.NET 9.0+ (stable)**: Copy the folders `Wexflow-netcore` and `WexflowTesting` in C:\\. You can download them from [here](https://wexflow.github.io/content/netcore.zip).
 - If you installed Wexflow, make sure that Wexflow Windows Service is stopped and that the port 8000 is available. Othewise, you can change the port from the settings.
