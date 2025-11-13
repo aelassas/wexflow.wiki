@@ -1,5 +1,3 @@
-# Wexflow Installation Guide
-
 Wexflow is easy to install and requires zero configuration. It can be installed and configured in just a few minutes.
 
 This section explains how to install Wexflow on Windows, Linux, and macOS.
@@ -7,20 +5,20 @@ This section explains how to install Wexflow on Windows, Linux, and macOS.
 
 1. [Windows (.NET 4.8 - Legacy)](#windows-net-48---legacy)  
    1. [Installation Instructions](#installation-instructions)  
-1. [Windows (.NET 9.0+ - Stable)](#windows-net-90---stable)  
+1. [Windows (.NET 10.0+ - Stable)](#windows-net-90---stable)  
    1. [Accessing the Admin Panel](#accessing-the-admin-panel)  
    1. [Configuration](#configuration)  
    1. [Running Wexflow as a Windows Service using Servy/NSSM](#running-wexflow-as-a-windows-service-using-servynssm)  
    1. [Deleting the Wexflow Windows Service](#deleting-the-wexflow-windows-service)  
-1. [Linux (.NET 9.0+ - Stable)](#linux-net-90---stable)  
+1. [Linux (.NET 10.0+ - Stable)](#linux-net-90---stable)  
    1. [Installing the Admin Panel on NGINX](#installing-the-admin-panel-on-nginx)  
    1. [Installing the Admin Panel on Apache2](#installing-the-admin-panel-on-apache2)  
    1. [MongoDB Configuration](#mongodb-configuration)  
    1. [Updating Wexflow](#updating-wexflow)  
-1. [macOS (.NET 9.0+ - Stable)](#macos-net-90---stable)  
+1. [macOS (.NET 10.0+ - Stable)](#macos-net-90---stable)  
 1. [Installing the Admin Panel on a Web Server](#installing-the-admin-panel-on-a-web-server)  
    1. [.NET 4.8](https://github.com/aelassas/wexflow/wiki/Installing#net-48---legacy)
-   1. [.NET 9.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90---stable)
+   1. [.NET 10.0+](https://github.com/aelassas/wexflow/wiki/Installing#net-90---stable)
 
 ## Windows (.NET 4.8 - Legacy)
 
@@ -72,12 +70,12 @@ You can choose from [6 persistence providers](https://github.com/aelassas/wexflo
 
 See [configuration page](https://github.com/aelassas/wexflow/wiki/Configuration#wexflowxml) to see how to change the persistence provider.
 
-## Windows (.NET 9.0+ - Stable)
+## Windows (.NET 10.0+ - Stable)
 
-Follow these steps to run Wexflow using the .NET 9.0+ version on Windows:
+Follow these steps to run Wexflow using the .NET 10.0+ version on Windows:
 
-1. Install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-1. Download and extract the latest [Wexflow's .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip)
+1. Install [ASP.NET 10.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+1. Download and extract the latest [Wexflow's .NET 10.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip)
 1. Double-click on `install.bat` to install the configuration files (the database will **not** be overwritten).
 
 That's it! To start the Wexflow workflow server, simply double-click on `run.bat`.
@@ -97,11 +95,11 @@ You can find detailed instructions about configuration [here](https://github.com
 
 ### Running Wexflow as a Windows Service using Servy/NSSM
 
-If you want to run Wexflow as a Windows Service (.NET 9.0+), it is recommended to use [Servy](https://servy-win.github.io/) or [NSSM (Non-Sucking Service Manager)](https://nssm.cc/). Both tools offer improved control over service startup behavior and working directories.
+If you want to run Wexflow as a Windows Service (.NET 10.0+), it is recommended to use [Servy](https://servy-win.github.io/) or [NSSM (Non-Sucking Service Manager)](https://nssm.cc/). Both tools offer improved control over service startup behavior and working directories.
 
 #### Installing the Service
 
-First, [Download Wexflow .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`.
+First, [Download Wexflow .NET 10.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-netcore.zip), extract it to `C:\Program Files\Wexflow Server\`.
 
 ##### Servy
 1. Download and install [Servy](https://servy-win.github.io/)
@@ -156,14 +154,14 @@ nssm stop WexflowServer
 nssm remove WexflowServer confirm
 ```
 
-## Linux (.NET 9.0+ - Stable)
+## Linux (.NET 10.0+ - Stable)
 
 **Note:** Installing systemd services, modifying permissions, and firewall rules on Linux require root or sudo privileges. Use `sudo` as needed when running commands.
 
-Follow these steps to run Wexflow using the .NET 9.0+ version on Linux:
+Follow these steps to run Wexflow using the .NET 10.0+ version on Linux:
 
-1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
-1. Download and extract [Wexflow's .NET 9.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-linux.zip) in `/opt/`
+1. Download and install [ASP.NET 10.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+1. Download and extract [Wexflow's .NET 10.0+ package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-windows-linux.zip) in `/opt/`
 1. Add permissions:
    ```bash
    sudo chown -R $USER:$USER /opt/wexflow
@@ -385,11 +383,11 @@ To update Wexflow to a newer version, follow these steps:
 
 Wexflow is now updated and running.
 
-## macOS (.NET 9.0+ - Stable)
+## macOS (.NET 10.0+ - Stable)
 
-Follow these steps to run Wexflow using the .NET 9.0+ version on macOS:
+Follow these steps to run Wexflow using the .NET 10.0+ version on macOS:
 
-1. Download and install [ASP.NET 9.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+1. Download and install [ASP.NET 10.0 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 1. Download and extract [Wexflow's .NET package](https://github.com/aelassas/wexflow/releases/latest) (wexflow-x.x-macos-netcore.zip) in `/Applications/`
 
 That's it. You can run Wexflow as follows:
@@ -459,7 +457,7 @@ window.Settings = (function () {
 1. If your Wexflow server uses a different port, update the `port` value accordingly. 
 1. If you're using HTTPS in Wexflow Server, be sure to use HTTPS on your web server as well.
 
-### .NET 9.0+ - Stable
+### .NET 10.0+ - Stable
 
 To install the admin panel on a web server: 
 1. Copy the contents of the folder `Admin` to your web server's root or desired directory:
