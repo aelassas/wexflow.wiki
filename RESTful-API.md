@@ -15,7 +15,7 @@ Beyond standard request-response operations, you can receive real-time workflow 
 
 This API lets you control workflows from your own software. You can start, stop, and monitor workflows, view logs, manage users, and access system information. Wexflow handles all the execution, so you can focus on your application logic while automating background processes with ease.
 
-# JWT Authentication
+# Authentication
 All Wexflow API endpoints are secured with JWT authentication. Every API request must include an `Authorization` header containing a valid **Bearer token**.
 
 To get a JWT token, call the following endpoint:
@@ -51,6 +51,7 @@ The default password of the user `admin` is `wexflow2018`. For security reasons,
 Wexflow provides a RESTful API that can be consumed from any programming language. Below are sample clients demonstrating how to authenticate, use access tokens, trigger workflows, and interact with the API:
 
 - [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)  
+- [PowerShell Client](https://github.com/aelassas/wexflow/wiki/PowerShell-Client)
 - [JavaScript Client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)  
 - [PHP Client](https://github.com/aelassas/wexflow/wiki/PHP-client)  
 - [Python Client](https://github.com/aelassas/wexflow/wiki/Python-Client)  
