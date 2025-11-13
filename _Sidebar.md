@@ -39,6 +39,7 @@
    1. [JWT Authentication](https://github.com/aelassas/wexflow/wiki/RESTful-API#jwt-authentication)
    1. [Sample Clients](https://github.com/aelassas/wexflow/wiki/RESTful-API#sample-clients)
       1. [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)  
+      1. [PowerShell Client](https://github.com/aelassas/wexflow/wiki/PowerShell-Client)
       1. [JavaScript Client](https://github.com/aelassas/wexflow/wiki/JavaScript-Client)  
       1. [PHP Client](https://github.com/aelassas/wexflow/wiki/PHP-client)
       1. [Python Client](https://github.com/aelassas/wexflow/wiki/Python-Client)
