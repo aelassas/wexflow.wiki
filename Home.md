@@ -37,7 +37,7 @@ Use the sidebar to browse installation guides, configuration options, and more.
 ### Internationalization & APIs
 * Multiple language support (English, French, Danish)
 * RESTful API for integration with external systems
-* REST API Clients: Official examples for popular languages (C#, JS, PHP, Python, Go, Rust, Ruby, Java, C++)
+* REST API Clients: Official examples for popular languages (C#, PowerShell, JS, PHP, Python, Go, Rust, Ruby, Java, C++)
 * Extensible with Custom Activities via NuGet
 
 ### Security & Performance
