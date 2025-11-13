@@ -18,13 +18,24 @@ $headers = @{
     "Content-Type" = "application/json"
 }
 
-# Start workflow with variables
+# Start workflow
 $workflowId=1
-Invoke-WebRequest -Uri "http://localhost:8000/api/v1/start?w=$workflowId" -Method Post -Headers $headers -Body $jsonPayload
+$res = Invoke-WebRequest -Uri "http://localhost:8000/api/v1/start?w=$workflowId" -Method Post -Headers $headers
+
+# Parse JSON response
+$jobId = ($res.Content | ConvertFrom-Json)
+
+Write-Host "Workflow $workflowId started successfully. Job ID: $jobId"
 ```
 
 # Client Sending XML as rest variable
 ```powershell
+$xmlFile = "C:\WexflowTesting\Xml\Products.xml"
+
+# Explicitly read the file as plain text with no PowerShell object wrapping
+$WorkflowXMLString = [System.IO.File]::ReadAllText($xmlFile)
+
+# Build JSON payload
 $xmlFile = "C:\WexflowTesting\Xml\Products.xml"
 
 # Explicitly read the file as plain text with no PowerShell object wrapping
@@ -58,5 +69,10 @@ $headers = @{
 }
 
 # Start workflow with variables
-Invoke-WebRequest -Uri "http://localhost:8000/api/v1/start-with-variables" -Method Post -Headers $headers -Body $jsonPayload
+$res = Invoke-WebRequest -Uri "http://localhost:8000/api/v1/start-with-variables" -Method Post -Headers $headers -Body $jsonPayload
+
+# Parse JSON response
+$jobId = ($res.Content | ConvertFrom-Json)
+
+Write-Host "Workflow $workflowId started successfully. Job ID: $jobId"
 ```
