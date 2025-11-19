@@ -13,6 +13,7 @@ Then access the Wexflow Admin Panel at: http://localhost:8000
 * [Set up SSL in the Docker image](https://github.com/aelassas/wexflow/blob/main/src/docker/ssl-image.md)
 * [Set up SSL with Docker Compose](https://github.com/aelassas/wexflow/blob/main/src/docker/ssl-compose.md)
 * [Set up SSL with a gateway or reverse proxy](https://github.com/aelassas/wexflow/blob/main/src/docker/ssl-gateway.md)
+* [Run Wexflow inside a Docker container](https://github.com/aelassas/wexflow/blob/main/src/docker/windows.md)
 
 For full Docker usage and available options, see the [Docker Hub page](https://hub.docker.com/r/aelassas/wexflow).
 
