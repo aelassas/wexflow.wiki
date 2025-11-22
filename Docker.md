@@ -8,6 +8,27 @@ Then access the Wexflow Admin Panel at: http://localhost:8000
 - **Username:** `admin`  
 - **Password:** `wexflow2018`
 
+Using compose, here's a sample `docker-compose.yml`:
+```yml
+services:
+  wexflow:
+    image: aelassas/wexflow:latest
+    container_name: wexflow
+    ports:
+      - "8338:8000"
+    volumes:
+      # - ./wexflow-config/Wexflow.xml:/opt/wexflow/Wexflow/Wexflow.xml
+      # - ./wexflow-config/Database:/opt/wexflow/Wexflow/Database
+      # - ./wexflow-config/appsettings.json:/opt/wexflow/Wexflow.Server/appsettings.json
+      # - ./wexflow-config/settings.js:/opt/wexflow/Admin/js/settings.js
+    restart: unless-stopped
+```
+
+To run the compose:
+```bash
+docker compose up
+```
+
 For full Docker usage and available options, see the [Docker Hub page](https://hub.docker.com/r/aelassas/wexflow).
 
 ## Walkthroughs
@@ -15,8 +36,8 @@ For full Docker usage and available options, see the [Docker Hub page](https://h
 * [Set up SSL in the Docker image](https://github.com/aelassas/wexflow/blob/main/src/docker/ssl-image.md)
 * [Set up SSL with Docker Compose](https://github.com/aelassas/wexflow/blob/main/src/docker/ssl-compose.md)
 * [Set up SSL with a gateway or reverse proxy](https://github.com/aelassas/wexflow/blob/main/src/docker/ssl-gateway.md)
-* [Run Wexflow inside a Docker container](https://github.com/aelassas/wexflow/blob/main/src/docker/windows.md)
-
+* [Run Wexflow inside a Windows container](https://github.com/aelassas/wexflow/blob/main/src/docker/windows.md)
+* [Change the default port](https://github.com/aelassas/wexflow/blob/main/src/docker/change-port.md)
 
 ## Build and Run Docker Image Locally
 
