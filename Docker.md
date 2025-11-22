@@ -15,7 +15,7 @@ services:
     image: aelassas/wexflow:latest
     container_name: wexflow
     ports:
-      - "8338:8000"
+      - "8000:8000"
     volumes:
       # - ./wexflow-config/Wexflow.xml:/opt/wexflow/Wexflow/Wexflow.xml
       # - ./wexflow-config/Database:/opt/wexflow/Wexflow/Database
