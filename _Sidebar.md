@@ -53,6 +53,7 @@
    1. [Swagger](https://github.com/aelassas/wexflow/wiki/RESTful-API#swagger)
    1. [Workflow Notifications via SSE](https://github.com/aelassas/wexflow/wiki/Workflow-Notifications-via-SSE)
       1. [C# SSE Client](https://github.com/aelassas/wexflow/wiki/C%23-SSE-Client)  
+      1. [PowerShell SSE Client](https://github.com/aelassas/wexflow/wiki/PowerShell-SSE-Client)
       1. [JavaScript SSE Client](https://github.com/aelassas/wexflow/wiki/JavaScript-SSE-Client)  
       1. [PHP SSE Client](https://github.com/aelassas/wexflow/wiki/PHP-SSE-Client)
       1. [Python SSE Client](https://github.com/aelassas/wexflow/wiki/Python-SSE-Client)
