@@ -117,6 +117,7 @@ Here are the possible statuses sent by the SSE event:
 Here are SSE client examples in different languages:
 
 - [C# SSE Client](https://github.com/aelassas/wexflow/wiki/C%23-SSE-Client)
+- [PowerShell SSE Client](https://github.com/aelassas/wexflow/wiki/PowerShell-SSE-Client)
 - [JavaScript SSE Client](https://github.com/aelassas/wexflow/wiki/JavaScript-SSE-Client)
 - [PHP SSE Client](https://github.com/aelassas/wexflow/wiki/PHP-SSE-Client)
 - [Python SSE Client](https://github.com/aelassas/wexflow/wiki/Python-SSE-Client)
