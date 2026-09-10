@@ -28,7 +28,7 @@ Even with a persistent token, HTTP connections across local networks or the inte
 
 * **Automatic Re-authentication:** If the server returns `401 Unauthorized` during a reconnection attempt, the script automatically calls `Get-WexflowToken` to fetch a fresh JWT token before retrying.
 * **Idle Read Timeouts:** Uses a 5-minute timeout window via `CancellationTokenSource`. If an intermediate network proxy silently drops the connection without sending a TCP disconnect frame, the script detects the quiet socket and re-establishes the SSE stream seamlessly.
-* **Terminal Status Detection:** The client stays connected through transient non-terminal states (`Pending`, `Running`) and only terminates the loop when a final status frame (`Done`, `Failed`, `Warning`, `Disabled`, `Stopped`, or `Rejected`) is received.
+* **Terminal Status Detection:** The client stays connected through transient non-terminal states (`Pending`, `Running`) and only terminates the loop when a final status frame (`Done`, `Failed`, `Warning`, `Stopped`, or `Rejected`) is received.
 
 ## SSE Client Sample
 
