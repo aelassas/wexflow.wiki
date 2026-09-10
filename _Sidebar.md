@@ -37,7 +37,7 @@
 1. [Command Line Interface (CLI)](https://github.com/aelassas/wexflow/wiki/Command-Line-Client)  
 1. [REST API Reference](https://github.com/aelassas/wexflow/wiki/RESTful-API)  
    1. [Introduction](https://github.com/aelassas/wexflow/wiki/RESTful-API#introduction)
-   1. [JWT Authentication](https://github.com/aelassas/wexflow/wiki/RESTful-API#jwt-authentication)
+   1. [Authentication](https://github.com/aelassas/wexflow/wiki/RESTful-API#authentication)
    1. [Sample Clients](https://github.com/aelassas/wexflow/wiki/RESTful-API#sample-clients)
       1. [C# Client](https://github.com/aelassas/wexflow/wiki/C%23-Client)  
       1. [PowerShell Client](https://github.com/aelassas/wexflow/wiki/PowerShell-Client)
