@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [Introduction](#introduction)  
-1. [JWT Authentication](#jwt-authentication)  
+1. [Authentication](#authentication)  
 1. [Sample Clients](#sample-clients)  
 1. [Security Considerations](#security-considerations)  
 1. [Swagger](#swagger)
