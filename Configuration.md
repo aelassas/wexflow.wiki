@@ -105,7 +105,7 @@ You can configure Wexflow Server from Wexflow.Server/appsettings.json:
 ```
 
 > [!NOTE]
-> To change wexflow's server and API port, change `WexflowServicePort` and `port` in `Admin\js\settings.js`.
+> To change Wexflow's server and API port, change `WexflowServicePort` and `port` in `Admin\js\settings.js`. Then restart Wexflow server to apply changes.
 
 
 ## Wexflow.xml Configuration File
