@@ -16,6 +16,7 @@
       1. [.NET 4.8 - Legacy](https://github.com/aelassas/wexflow/wiki/Installing#net-48---legacy)  
       1. [.NET 9.0+ - Stable](https://github.com/aelassas/wexflow/wiki/Installing#net-90---stable)
 -->
+1. [Home](https://github.com/aelassas/wexflow/wiki)
 1. [Install Guide](https://github.com/aelassas/wexflow/wiki/Installing)
 1. [Migration Guide to v10.0](https://github.com/aelassas/wexflow/wiki/Migration-Guide-to-v10.0)
 1. [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL)
