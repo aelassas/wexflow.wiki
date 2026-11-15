@@ -54,8 +54,8 @@ Add or update these entries under `<appSettings>`:
 
 ```xml
 <appSettings>
-  <!-- Use a securely generated key (recommended 32+ bytes hex) -->
-  <add key="JwtSecret" value="b7a3c04f10e84c3f95a3f3497bda8e32" />
+  <!-- Use a securely generated key (32+ bytes hex) -->
+  <add key="JwtSecret" value="" />
   <add key="JwtExpireAtMinutes" value="1440" />
 </appSettings>
 ```
@@ -77,7 +77,7 @@ And set:
 
 ```json
 {
-  "JwtSecret": "b7a3c04f10e84c3f95a3f3497bda8e32",
+  "JwtSecret": "",
   "JwtExpireAtMinutes": 1440
 }
 ```
