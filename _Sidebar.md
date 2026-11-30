@@ -19,6 +19,7 @@
 1. [Home](https://github.com/aelassas/wexflow/wiki)
 1. [Install Guide](https://github.com/aelassas/wexflow/wiki/Installing)
 1. [Migration Guide to v10.0](https://github.com/aelassas/wexflow/wiki/Migration-Guide-to-v10.0)
+1. [Authentication Rate Limiting](https://github.com/aelassas/wexflow/wiki/Authentication-Rate-Limiting)
 1. [HTTPS/SSL](https://github.com/aelassas/wexflow/wiki/SSL)
 1. [Screenshots](https://github.com/aelassas/wexflow/wiki/Screenshots)  
 1. [Docker](https://github.com/aelassas/wexflow/wiki/Docker)  
