@@ -1,5 +1,3 @@
-# Authentication Rate Limiting
-
 Wexflow includes a built-in, in-memory rate limiter (`AuthRateLimiter`) to protect authentication and password recovery endpoints against brute-force attacks, credential stuffing, and email flooding.
 
 When a client or account exceeds the configured threshold, the server responds with **HTTP 429 Too Many Requests** along with a `Retry-After` header indicating how many seconds remain before the lockout or quota window resets.
