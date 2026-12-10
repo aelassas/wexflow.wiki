@@ -201,9 +201,9 @@ This task allows to send or fetch a collection of emails.
 
 These tasks allow to generate reports in PDF format from HTML or XML or TXT files.
 
-- [TextToPdf*](https://github.com/aelassas/wexflow/wiki/TextToPdf): This task generates PDF files from TEXT files.
-- [HtmlToPdf*](https://github.com/aelassas/wexflow/wiki/HtmlToPdf): This task generates PDF files from HTML files.
-- [PdfToText*](https://github.com/aelassas/wexflow/wiki/PdfToText): This task extracts TEXT from PDF files.
+- [TextToPdf](https://github.com/aelassas/wexflow/wiki/TextToPdf): This task generates PDF files from TEXT files.
+- [HtmlToPdf](https://github.com/aelassas/wexflow/wiki/HtmlToPdf): This task generates PDF files from HTML files.
+- [PdfToText](https://github.com/aelassas/wexflow/wiki/PdfToText): This task extracts TEXT from PDF files.
 
 The task Xslt can be used to generate HTML reports from XML files. Then, the HTML reports can be transformed into PDF reports through HtmlToPdf task.
 
